@@ -1,7 +1,3 @@
-﻿Place genuine screenshots here after capturing:
-- Landing page
-- Demo Scenario 1 results
-- 7D radar + probabilities
-- Why this insight / TEDA-ESI-ABRE
-- AI Transparency page
-Do not manufacture screenshots.
+﻿Genuine local demo captures (30-31 Dec 2026). Filenames reflect page content.
+NexusCode IDE screenshots: place under docs/NexusCode_Development_Evidence/ when captured in NexusCode.
+Do not fabricate IDE receipts.

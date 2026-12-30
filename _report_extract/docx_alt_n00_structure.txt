@@ -1,0 +1,555 @@
+file=final team n00.5.docx
+paragraphs=468
+tables=13
+sections=2
+
+=== HEADINGS / STRUCTURE ===
+65|Normal|1	INTRODUCTION	1
+66|Normal|1.1  General	1
+67|Normal|1.2  Background and Motivation	2
+68|Normal|1.3  Scope of the Project	2
+69|Normal|1.4  Implementation Status	3
+70|Normal|1.5  Organisation of the Report	4
+71|Normal|2	LITERATURE REVIEW	4
+72|Normal|2.1  General	4
+73|Normal|2.2  Academic Burnout and its Measurement	5
+74|Normal|2.3  Categorical and Dimensional Views of Emotion	5
+75|Normal|2.4  Transformer-Based Emotion Recognition	6
+76|Normal|2.5  Explainable Artificial Intelligence	7
+77|Normal|2.6  Summary of the Foundational Works	7
+78|Normal|2.7  Research Gap	8
+79|Normal|3	PROBLEM IDENTIFICATION	9
+80|Normal|3.1  General	9
+81|Normal|3.2  Problem Statement	9
+82|Normal|3.3  Limitations of Current Practice	9
+83|Normal|3.4  Challenges	10
+84|Normal|4	OBJECTIVE	10
+85|Normal|4.1  General	10
+86|Normal|4.2  Main Objective	10
+87|Normal|4.3  Specific Objectives	11
+88|Normal|4.4  Scope and Boundaries	11
+89|Normal|5	PROBLEM SOLUTION	12
+90|Normal|5.1  General	12
+91|Normal|5.2  Overview of the Proposed Solution	12
+92|Normal|5.3  Seven-Dimensional Emotional Representation	12
+93|Normal|5.4  Temporal Emotion Drift Analysis	14
+94|Normal|5.5  Academic Burnout-Risk Estimation	15
+95|Normal|5.6  Explainability	16
+96|Normal|5.7  Wellness Recommendations	16
+97|Normal|5.8  Ethical and Privacy Considerations	16
+98|Normal|6	BLOCK DIAGRAM	16
+99|Normal|6.1  General	17
+100|Normal|6.2  Overall Block Diagram	17
+101|Normal|6.3  Description of the Blocks	18
+102|Normal|6.4  Explanation and Recommendation Flow	19
+103|Normal|7	METHODOLOGY	20
+104|Normal|7.1  General	21
+105|Normal|7.2  Overall Methodology	21
+106|Normal|7.3  Data Collection and Pre-processing	22
+107|Normal|7.4  Emotion Classification Using RoBERTa-Large	22
+108|Normal|7.5  Evaluation Metrics	22
+109|Normal|7.6  Previously Reported Results	23
+110|Normal|7.7  Seven-Dimensional Vector Model, Drift and Risk Estimation	24
+111|Normal|7.8  Validation Plan (Proposed)	24
+112|Normal|7.9  Pending Work and Items Requiring Verification	25
+113|Normal|8	CONCLUSION	25
+114|Normal|8.1  General	26
+115|Normal|8.2  Summary	26
+116|Normal|8.3  Limitations	26
+117|Normal|8.4  Future Work	27
+118|Normal|9	REFERENCES	27
+119|Normal|10	APPENDICES	29
+120|Normal|11	SDG MAPPING	30
+124|Normal|1.1	Implementation status of the project components	3
+125|Normal|2.1	Foundational works reviewed and their relevance to the project	7
+126|Normal|5.1	Dimensions of the emotional representation	13
+130|Normal|5.1	Seven-dimensional emotional representation of the project	13
+131|Normal|5.2	Schematic of temporal emotion drift computation for one dimension	15
+132|Normal|6.1	KURAL overall system architecture	—
+133|Normal|6.2	KURAL explanation and recommendation flow	—
+134|Normal|6.3	Proposed student conversational interface UI mock-up	—
+135|Normal|6.4	Proposed advisor dashboard UI mock-up	—
+136|Normal|7.1	KURAL methodology workflow	—
+137|Normal|7.2	RoBERTa-based emotion classification pipeline	—
+138|Normal|7.3	Preliminary training and validation loss curve	—
+139|Normal|7.4	Preliminary 7-class emotion confusion matrix	—
+140|Normal|7.5	Simulated TEDA and ESI session trajectory	—
+141|Normal|7.6	Illustrative ABRE explainability output	—
+144|Normal|CHAPTER 1
+146|Heading 2|1.1  General
+150|Heading 2|1.2  Background and Motivation
+153|Heading 2|1.3  Scope of the Project
+161|Heading 2|1.4  Implementation Status
+164|Heading 2|1.5  Organisation of the Report
+166|Normal|CHAPTER 2
+168|Heading 2|2.1  General
+170|Heading 2|2.2  Academic Burnout and its Measurement
+173|Heading 2|2.3  Categorical and Dimensional Views of Emotion
+176|Heading 2|2.4  Transformer-Based Emotion Recognition
+179|Heading 2|2.5  Explainable Artificial Intelligence
+181|Heading 2|2.6  Summary of the Foundational Works
+184|Heading 2|2.7  Research Gap
+187|Normal|CHAPTER 3
+189|Heading 2|3.1  General
+191|Heading 2|3.2  Problem Statement
+196|Heading 2|3.3  Limitations of Current Practice
+203|Heading 2|3.4  Challenges
+214|Normal|CHAPTER 4
+216|Heading 2|4.1  General
+218|Heading 2|4.2  Main Objective
+222|Heading 2|4.3  Specific Objectives
+237|Heading 2|4.4  Scope and Boundaries
+241|Normal|CHAPTER 5
+243|Heading 2|5.1  General
+245|Heading 2|5.2  Overview of the Proposed Solution
+247|Heading 2|5.3  Seven-Dimensional Emotional Representation
+268|Heading 2|5.4  Temporal Emotion Drift Analysis
+288|Heading 2|5.5  Academic Burnout-Risk Estimation
+293|Heading 2|5.6  Explainability
+295|Heading 2|5.7  Wellness Recommendations
+297|Heading 2|5.8  Ethical and Privacy Considerations
+299|Heading 1|CHAPTER 6
+301|Heading 2|6.1  General
+303|Heading 2|6.2  Overall Block Diagram
+324|Heading 2|6.3  Description of the Blocks
+346|Heading 2|6.4  Explanation and Recommendation Flow
+367|Heading 1|CHAPTER 7
+369|Heading 2|7.1  General
+371|Heading 2|7.2  Overall Methodology
+392|Heading 2|7.3  Data Collection and Pre-processing
+394|Heading 2|7.4  Emotion Classification Using RoBERTa-Large
+396|Heading 2|7.5  Evaluation Metrics
+401|Heading 2|7.6  Previously Reported Results
+408|Heading 2|7.7  Seven-Dimensional Vector Model, Drift and Risk Estimation
+416|Heading 2|7.8  Validation Plan (Proposed)
+419|Heading 2|7.9  Pending Work and Items Requiring Verification
+428|Heading 1|CHAPTER 8
+430|Heading 2|8.1  General
+432|Heading 2|8.2  Summary
+434|Heading 2|8.3  Limitations
+440|Heading 2|8.4  Future Work
+442|Heading 1|CHAPTER 9
+460|Heading 1|CHAPTER 10
+462|Heading 2|Appendix A — Glossary of Terms and Abbreviations
+464|Heading 1|CHAPTER 11
+
+=== ALL NON-EMPTY PARAS (truncated 250) ===
+1|Normal|A MULTIMODAL EMOTION-AWARE CONVERSATIONAL AGENT
+2|Normal|A PROJECT WORK PHASE - I REPORT
+3|Normal|Submitted by
+4|Normal|NASHIFA N                         –   727823TUAD105
+5|Normal|NEELA RATHNAM K U          –   727823TUAD107
+6|Normal|THARUN MITHRAN S K          –   727823TUAD155
+7|Normal|in partial fulfilment for the award of the degree
+8|Normal|of
+9|Normal|BACHELOR OF TECHNOLOGY
+10|Normal|in
+11|Normal|ARTIFICIAL INTELLIGENCE AND DATA SCIENCE
+12|Normal|SRI KRISHNA COLLEGE OF TECHNOLOGY
+13|Normal|(An Autonomous Institution)
+14|Normal|(Approved by AICTE and Affiliated to Anna University, Chennai)
+15|Normal|Accredited by NAAC with 'A' Grade
+16|Normal|Coimbatore – 641 042
+17|Normal|ANNA UNIVERSITY :: CHENNAI 600 025
+18|Normal|OCTOBER 2026
+20|Normal|SRI KRISHNA COLLEGE OF TECHNOLOGY
+21|Normal|(An Autonomous Institution)
+22|Normal|(Approved by AICTE and Affiliated to Anna University, Chennai)
+23|Normal|Accredited by NAAC with 'A' Grade
+24|Normal|Coimbatore – 641 042
+25|Normal|BONAFIDE CERTIFICATE
+26|Normal|Certified that this project report “A MULTIMODAL EMOTION-AWARE CONVERSATIONAL AGENT” is the bonafide work of “NASHIFA N, NEELA RATHNAM K U and THARUN MITHRAN S K” who carried out the project work – Phase I under my supervision.
+30|Normal|Submitted for the Project Viva-Voce Examination held on ________________.
+33|Normal|SRI KRISHNA COLLEGE OF TECHNOLOGY
+34|Normal|(An Autonomous Institution)
+35|Normal|(Approved by AICTE and Affiliated to Anna University, Chennai)
+36|Normal|Accredited by NAAC with 'A' Grade
+37|Normal|Coimbatore – 641 042
+38|Normal|DECLARATION
+39|Normal|We affirm that the project report titled “A MULTIMODAL EMOTION-AWARE CONVERSATIONAL AGENT” being submitted in partial fulfilment for the award of BACHELOR OF TECHNOLOGY in ARTIFICIAL INTELLIGENCE AND DATA SCIENCE is the original work carried out by u
+42|Normal|I certify that the declaration made by the above candidates is true to the best of my knowledge.
+45|Normal|Name and Signature of the Supervisor with Date
+47|Normal|ACKNOWLEDGEMENT
+48|Normal|We express our sincere gratitude to our beloved Principal, Dr. M. G. Sumithra, for providing all the facilities necessary for the successful completion of this project.
+49|Normal|With a grateful heart, we extend our sincere thanks to our Head of the Department, Dr. S. Venkata Lakshmi, Department of Artificial Intelligence and Data Science, for the constant motivation and support extended to us throughout the course of this wo
+50|Normal|We are deeply thankful to our project supervisor, Dr. K. Vimala, Department of Artificial Intelligence and Data Science, for the valuable guidance, patient review, and constructive suggestions in every aspect that aided us in improving both the techn
+51|Normal|We are thankful to all the Teaching and Non-Teaching Staff of the Department of Artificial Intelligence and Data Science, and to all those who have directly and indirectly extended their help to us in completing this project work successfully.
+52|Normal|We extend our sincere thanks to our family members and our beloved friends, who have strongly supported and encouraged us throughout this endeavour.
+54|Normal|ABSTRACT
+55|Normal|Academic burnout develops gradually and is difficult to detect from a single snapshot of a student's mood. This project presents an explainable, emotion-aware conversational agent for multimodal emotion understanding and academic burnout-risk estimat
+56|Normal|Keywords: Academic burnout, emotion classification, RoBERTa, temporal emotion drift, explainable AI, multimodal conversational agent
+58|Normal|TABLE OF CONTENTS
+59|Normal|CHAPTER NO.	TITLE	PAGE NO.
+60|Normal|ACKNOWLEDGEMENT	iv
+61|Normal|ABSTRACT	v
+62|Normal|LIST OF TABLES	x
+63|Normal|LIST OF FIGURES	xi
+64|Normal|LIST OF SYMBOLS AND ABBREVIATIONS	xii
+65|Normal|1	INTRODUCTION	1
+66|Normal|1.1  General	1
+67|Normal|1.2  Background and Motivation	2
+68|Normal|1.3  Scope of the Project	2
+69|Normal|1.4  Implementation Status	3
+70|Normal|1.5  Organisation of the Report	4
+71|Normal|2	LITERATURE REVIEW	4
+72|Normal|2.1  General	4
+73|Normal|2.2  Academic Burnout and its Measurement	5
+74|Normal|2.3  Categorical and Dimensional Views of Emotion	5
+75|Normal|2.4  Transformer-Based Emotion Recognition	6
+76|Normal|2.5  Explainable Artificial Intelligence	7
+77|Normal|2.6  Summary of the Foundational Works	7
+78|Normal|2.7  Research Gap	8
+79|Normal|3	PROBLEM IDENTIFICATION	9
+80|Normal|3.1  General	9
+81|Normal|3.2  Problem Statement	9
+82|Normal|3.3  Limitations of Current Practice	9
+83|Normal|3.4  Challenges	10
+84|Normal|4	OBJECTIVE	10
+85|Normal|4.1  General	10
+86|Normal|4.2  Main Objective	10
+87|Normal|4.3  Specific Objectives	11
+88|Normal|4.4  Scope and Boundaries	11
+89|Normal|5	PROBLEM SOLUTION	12
+90|Normal|5.1  General	12
+91|Normal|5.2  Overview of the Proposed Solution	12
+92|Normal|5.3  Seven-Dimensional Emotional Representation	12
+93|Normal|5.4  Temporal Emotion Drift Analysis	14
+94|Normal|5.5  Academic Burnout-Risk Estimation	15
+95|Normal|5.6  Explainability	16
+96|Normal|5.7  Wellness Recommendations	16
+97|Normal|5.8  Ethical and Privacy Considerations	16
+98|Normal|6	BLOCK DIAGRAM	16
+99|Normal|6.1  General	17
+100|Normal|6.2  Overall Block Diagram	17
+101|Normal|6.3  Description of the Blocks	18
+102|Normal|6.4  Explanation and Recommendation Flow	19
+103|Normal|7	METHODOLOGY	20
+104|Normal|7.1  General	21
+105|Normal|7.2  Overall Methodology	21
+106|Normal|7.3  Data Collection and Pre-processing	22
+107|Normal|7.4  Emotion Classification Using RoBERTa-Large	22
+108|Normal|7.5  Evaluation Metrics	22
+109|Normal|7.6  Previously Reported Results	23
+110|Normal|7.7  Seven-Dimensional Vector Model, Drift and Risk Estimation	24
+111|Normal|7.8  Validation Plan (Proposed)	24
+112|Normal|7.9  Pending Work and Items Requiring Verification	25
+113|Normal|8	CONCLUSION	25
+114|Normal|8.1  General	26
+115|Normal|8.2  Summary	26
+116|Normal|8.3  Limitations	26
+117|Normal|8.4  Future Work	27
+118|Normal|9	REFERENCES	27
+119|Normal|10	APPENDICES	29
+120|Normal|11	SDG MAPPING	30
+122|Normal|LIST OF TABLES
+123|Normal|Table No.	Title	Page No.
+124|Normal|1.1	Implementation status of the project components	3
+125|Normal|2.1	Foundational works reviewed and their relevance to the project	7
+126|Normal|5.1	Dimensions of the emotional representation	13
+128|Normal|LIST OF FIGURES
+129|Normal|Figure No.	Title	Page No.
+130|Normal|5.1	Seven-dimensional emotional representation of the project	13
+131|Normal|5.2	Schematic of temporal emotion drift computation for one dimension	15
+132|Normal|6.1	KURAL overall system architecture	—
+133|Normal|6.2	KURAL explanation and recommendation flow	—
+134|Normal|6.3	Proposed student conversational interface UI mock-up	—
+135|Normal|6.4	Proposed advisor dashboard UI mock-up	—
+136|Normal|7.1	KURAL methodology workflow	—
+137|Normal|7.2	RoBERTa-based emotion classification pipeline	—
+138|Normal|7.3	Preliminary training and validation loss curve	—
+139|Normal|7.4	Preliminary 7-class emotion confusion matrix	—
+140|Normal|7.5	Simulated TEDA and ESI session trajectory	—
+141|Normal|7.6	Illustrative ABRE explainability output	—
+142|Normal|LIST OF SYMBOLS AND ABBREVIATIONS
+144|Normal|CHAPTER 1
+145|Normal|INTRODUCTION
+146|Heading 2|1.1  General
+147|Normal|Higher education places sustained academic, social and personal demands on students. When these demands continue without adequate recovery, students may experience academic burnout, which is commonly described in terms of exhaustion caused by study d
+148|Normal|Students continuously express their emotional state in written form, for example in journals, reflections, feedback forms and messages. Natural language processing (NLP) provides a way to analyse such text at scale, and transformer-based language mod
+149|Normal|This project is an emotion-aware academic wellness system that addresses this difference. It combines text-based emotion classification, a seven-dimensional emotional representation, temporal emotion drift analysis, academic burnout-risk estimation, 
+150|Heading 2|1.2  Background and Motivation
+151|Normal|Burnout in students is usually assessed with self-report instruments such as the student version of the Maslach Burnout Inventory [8], [9]. Such instruments are validated and valuable, but they are completed at a particular moment and depend on stude
+152|Normal|Text written by students during ordinary academic life is a complementary source of information. If the emotional content of this text can be measured consistently, the sequence of measurements can reveal a trend, such as rising stress accompanied by
+153|Heading 2|1.3  Scope of the Project
+154|Normal|The scope of the project comprises the following components:
+155|List Paragraph|text-based emotion classification using the RoBERTa-Large language model;
+156|List Paragraph|a seven-dimensional emotional representation consisting of stress, anxiety, depressive affect, positive affect, cognitive clarity, social connectedness and motivation;
+157|List Paragraph|temporal emotion drift analysis, which examines how these dimensions change across successive time windows;
+158|List Paragraph|academic burnout-risk estimation based on the level and drift of the emotional dimensions; and
+159|List Paragraph|explainable artificial intelligence (XAI) and wellness recommendations that accompany the risk estimate.
+160|Normal|The project is intended to support early awareness and timely referral to counselling. It is not a clinical diagnostic tool, and its outputs are not to be interpreted as a medical or psychological diagnosis.
+161|Heading 2|1.4  Implementation Status
+162|Normal|This report distinguishes clearly between what has already been implemented and reported and what is proposed. Two components have previously been reported with evaluation results: the text-based emotion classification model based on RoBERTa-Large, a
+163|Normal|Table 1.1  Implementation status of the project components
+164|Heading 2|1.5  Organisation of the Report
+165|Normal|The remaining chapters are organised as follows. Chapter 2 reviews the literature on burnout, emotion representation, transformer-based emotion recognition and explainability. Chapter 3 identifies the problem addressed by the project, and Chapter 4 s
+166|Normal|CHAPTER 2
+167|Normal|LITERATURE REVIEW
+168|Heading 2|2.1  General
+169|Normal|This chapter reviews literature directly relevant to KURAL: multimodal and conversational emotion recognition, academic burnout detection, transformer-based emotion modelling, temporal emotion analysis, and explainable risk estimation. The review is 
+170|Heading 2|2.2  Academic Burnout and its Measurement
+171|Normal|Research on student and occupational burnout shows that burnout is associated with sustained psychological and academic demands and can be studied using machine-learning approaches. The base work, “A Chatbot to Promote Students' Mental Health through
+172|Normal|The reviewed burnout studies also indicate the need to distinguish an indicative computational risk signal from a clinical diagnosis. KURAL therefore defines ABRE as a bounded, explainable and non-clinical score. The system is intended to support ear
+173|Heading 2|2.3  Categorical and Dimensional Views of Emotion
+174|Normal|Emotion-recognition research includes both categorical labels and richer representations of affect. The multimodal emotion-recognition survey identified in the Third Review (2025) highlights the growing use of multiple modalities and the challenges o
+175|Normal|The Third Review design extends single-point emotion recognition into a temporal representation. For each session, KURAL produces a seven-dimensional vector Vt and computes the Euclidean displacement between consecutive vectors as Temporal Emotion Dr
+176|Heading 2|2.4  Transformer-Based Emotion Recognition
+177|Normal|Transformer architectures provide the language-modelling foundation for the emotion encoder used in KURAL. Vaswani et al. introduced the Transformer architecture, while Devlin et al. established the BERT pre-training and fine-tuning paradigm. Liu et 
+178|Normal|The Third Review results also show why continuous representation is important for the downstream temporal pipeline. The preliminary seven-class classifier reaches an aggregate F1 of 0.75 on the held-out split, with the largest confusions occurring be
+179|Heading 2|2.5  Explainable Artificial Intelligence
+180|Normal|Explainability is essential because ABRE produces an output concerning a student's emotional well-being. The Third Review identifies Explainable Transformer Models for Human Emotion Recognition as a recent reference for multi-method explanation. LIME
+181|Heading 2|2.6  Summary of the Foundational Works
+182|Normal|Table 2.1 summarises the foundational works reviewed above and the way in which each is relevant to the project.
+183|Normal|Table 2.1  Foundational works reviewed and their relevance to the project
+184|Heading 2|2.7  Research Gap
+185|Normal|The reviewed works and the Third Review design indicate a clear gap. Existing conversational emotion systems can recognise emotion from individual utterances, and burnout studies can use machine-learning models to estimate risk-related outcomes, but 
+186|Normal|The Third Review presentation states that the literature survey was expanded to 16 peer-reviewed sources, including recent IEEE, Springer Nature and ScienceDirect work and systematic surveys. The reference list below includes the sources explicitly i
+187|Normal|CHAPTER 3
+188|Normal|PROBLEM IDENTIFICATION
+189|Heading 2|3.1  General
+190|Normal|This chapter identifies the problem that the project is intended to address, the limitations of current practice, and the challenges that any solution must overcome.
+191|Heading 2|3.2  Problem Statement
+192|Normal|The problem is therefore not limited to identifying whether a single utterance expresses stress, anxiety, depressive affect, or a positive state. The central requirement is to construct a time-aware representation that preserves the direction and mag
+193|Normal|The Third Review formalises the intended pipeline as a mapping from learner utterances to a seven-dimensional state vector, followed by causal drift and stability analysis and an explainable risk function. The design is constrained to short, informal
+194|Normal|The output of the proposed risk component is deliberately bounded as an awareness signal. It is not intended to establish a medical or psychological diagnosis. The problem therefore includes a communication requirement: every risk indication should b
+195|Normal|Academic burnout develops gradually and is usually identified only when a student reports difficulty or when academic performance has already declined. The problem addressed by this project is how the emotional content of students' written text can b
+196|Heading 2|3.3  Limitations of Current Practice
+197|Normal|The following limitations are identified in current practice and in typical emotion-recognition approaches:
+198|List Paragraph|periodic questionnaires provide snapshots and can miss changes that occur between assessments;
+199|List Paragraph|emotion classifiers usually assign a label to each text independently and do not describe the direction or speed of change in a student's emotional state;
+200|List Paragraph|discrete emotion labels are not directly related to wellbeing-oriented dimensions such as stress, motivation or social connectedness;
+201|List Paragraph|predictions are frequently presented without an explanation of the evidence behind them; and
+202|List Paragraph|a prediction alone does not tell the student or the counsellor what supportive action would be appropriate.
+203|Heading 2|3.4  Challenges
+204|Normal|Emotion ambiguity and semantic overlap: Short conversational utterances may contain mixed emotions, implicit emotion, sarcasm, or context-dependent meanings. Stress and anxiety, for example, can be difficult to separate reliably in short informal tex
+205|Normal|Temporal noise and drift estimation: Emotional measurements can fluctuate from one session to another without representing a meaningful change in wellbeing. The proposed TEDA and ESI stages must distinguish sustained directional movement from short-t
+206|Normal|Longitudinal data availability: Temporal analysis requires repeated observations from the same learner across multiple sessions. Such data are more difficult to collect than a static labelled corpus because participation must be voluntary, consent mu
+207|Normal|Mapping emotion classes to wellbeing dimensions: The project uses Stress, Anxiety, Depressive Affect, Positive Affect, Cognitive Clarity, Social Connectedness and Motivation as the seven dimensions. Some of these dimensions are not direct emotion cla
+208|Normal|Risk calibration and explainability: The ABRE component must be calibrated so that its output remains interpretable and bounded. A risk score without an explanation could be difficult for a student or counsellor to act upon. The proposed XRE componen
+209|Normal|Multimodal and system-integration challenges: The Third Review architecture includes speech and text input, speech-to-text conversion, transformer-based emotion modelling, a temporal analysis layer, a backend API, database storage and an advisor-faci
+210|Normal|Deployment and privacy constraints: The project processes sensitive emotional content. The planned deployment therefore requires consent, secure transmission, controlled access and pseudonymised storage. The system must also make its non-clinical pur
+211|Normal|User-interface communication: The student interface should communicate emotion and risk information without creating unnecessary alarm, while an advisor-facing view should present trajectories and contributing factors clearly. Since the frontend and 
+212|Normal|Validation and false-alarm control: A system intended for early awareness must avoid both false reassurance and false alarms. The proposed components therefore require validation against suitable reference measures and review of the clarity and appro
+213|Normal|The problem involves several challenges. Emotion in text is ambiguous and subjective, so the accuracy of classification is inherently limited. The relationship between emotion categories and wellbeing dimensions must be defined and validated rather t
+214|Normal|CHAPTER 4
+215|Normal|OBJECTIVE
+216|Heading 2|4.1  General
+217|Normal|The objectives of the project follow directly from the problem identified in the previous chapter.
+218|Heading 2|4.2  Main Objective
+219|Normal|The objective is broader than emotion classification alone. The system is intended to transform individual conversational observations into a longitudinal emotional representation and then use the observed trajectory to support an explainable, non-cl
+220|Normal|The objective is constrained by the current implementation status. The RoBERTa-Large emotion classifier and the seven-dimensional emotional representation are the previously reported components, while TEDA, ESI, ABRE, XRE and the complete conversatio
+221|Normal|The main objective of the project is to design an explainable, emotion-aware conversational agent that estimates the risk of academic burnout from the temporal drift of emotions expressed in students' written text, and that provides wellness recommen
+222|Heading 2|4.3  Specific Objectives
+223|Normal|to support both speech and text as planned input modalities, using speech-to-text conversion before downstream language processing;
+224|Normal|to maintain causal session-wise records containing the learner identifier, timestamp, input text, class probabilities and seven-dimensional state values required for temporal analysis;
+225|Normal|to compute Temporal Emotion Drift Analysis (TEDA) from successive seven-dimensional states and derive an Emotional Stability Index (ESI) over a sliding observation window;
+226|Normal|to formulate the Academic Burnout Risk Estimation (ABRE) component as an explainable, bounded, non-clinical scoring mechanism;
+227|Normal|to design an Explainable Recommendation Engine (XRE) that identifies the emotional dimensions and temporal factors contributing to the risk indication;
+228|Normal|to provide an advisor-facing view of the learner's trajectory so that the output can be interpreted in context rather than as an isolated score;
+229|Normal|to validate the proposed temporal, risk, explanation and recommendation components using appropriate evaluation procedures before treating them as completed results;
+230|Normal|to incorporate privacy, consent and secure-data handling requirements into the proposed end-to-end system design.
+231|List Paragraph|to classify emotions in student-written text using a fine-tuned RoBERTa-Large model and to evaluate the classifier using accuracy, macro F1-score and weighted F1-score;
+232|List Paragraph|to represent the emotional state of a student in a seven-dimensional space consisting of stress, anxiety, depressive affect, positive affect, cognitive clarity, social connectedness and motivation;
+233|List Paragraph|to analyse the drift of these dimensions across successive time windows;
+234|List Paragraph|to estimate academic burnout risk from the levels and drift of the dimensions;
+235|List Paragraph|to explain the classifier outputs and the risk estimate in terms that a student or counsellor can understand; and
+236|List Paragraph|to link the risk estimate to wellness recommendations and to counselling referral where appropriate.
+237|Heading 2|4.4  Scope and Boundaries
+238|Normal|The current report primarily evaluates the text-based emotion-classification pathway and records the previously reported results for the RoBERTa-Large classifier and the seven-dimensional vector model. The multimodal speech pathway, temporal drift an
+239|Normal|The project is also bounded by the available data and ethical constraints. The Third Review identifies English-language input as the current limitation and notes that sarcasm and mixed-emotion utterances remain difficult to score reliably. The projec
+240|Normal|The project analyses text only. It is designed to support awareness and referral and does not replace a counsellor, a clinician or a validated assessment instrument. The objectives concerning classification and the seven-dimensional representation co
+241|Normal|CHAPTER 5
+242|Normal|PROBLEM SOLUTION
+243|Heading 2|5.1  General
+244|Normal|This chapter presents the solution proposed by the project. The emotion classification and the 7D Emotional Vector model are the previously reported implementations, and the remaining components are described as the proposed design. Parameters that a
+245|Heading 2|5.2  Overview of the Proposed Solution
+246|Normal|The proposed solution treats burnout risk as a property of a sequence of emotional measurements and not of a single text. Each text entry written by a student is analysed by the RoBERTa-Large classifier, which produces a probability for each emotion 
+247|Heading 2|5.3  Seven-Dimensional Emotional Representation
+248|Normal|The emotional state of a student at a given time is represented by seven dimensions, shown in Figure 5.1: stress, anxiety, depressive affect, positive affect, cognitive clarity, social connectedness and motivation. The first three are adverse in natu
+263|Normal|Figure 5.1  Seven-dimensional emotional representation of the project
+264|Normal|Table 5.1  Dimensions of the emotional representation
+265|Normal|In the design, sₖ(t) denotes the k-th component of the vector produced by the 7D Emotional Vector model for the text entry at time t. The architecture and training data of the 7D Emotional Vector model, and how its target scores were obtained, remain
+266|Normal|sₖ(t) = Σᶜ₌₁ᶜ Mᶜ,ₖ pᶜ(t)	(5.1)
+267|Normal|Here Mc,k is the contribution of emotion class c to dimension k. Some dimensions, such as cognitive clarity and motivation, are not emotion classes in themselves, so the entries of M would have to be defined carefully and validated. This aggregation 
+268|Heading 2|5.4  Temporal Emotion Drift Analysis
+269|Normal|Temporal emotion drift analysis measures how each dimension changes over time. As shown schematically in Figure 5.2, the sequence of scores of a dimension is divided into windows of w successive entries. The window mean of dimension k at time t is gi
+270|Normal|μₖ(t) = (1/w) Σᵢ₌₀^(w−1) sₖ(t−i)	(5.2)
+271|Normal|Dₖ(t) = μₖ(t) − μₖ(t−w)	(5.3)
+272|Normal|A positive drift of an adverse dimension, such as stress, indicates worsening, whereas a negative drift of a protective dimension, such as motivation, also indicates worsening. The window length w is a design parameter that has not yet been fixed.
+287|Normal|Figure 5.2  Schematic of temporal emotion drift computation for one dimension
+288|Heading 2|5.5  Academic Burnout-Risk Estimation
+289|Normal|The burnout risk at time t is proposed to be estimated from the window means and the drifts of the seven dimensions, as given in Equation 5.4, where σ is the logistic function of Equation 5.5.
+290|Normal|R(t) = σ( b + Σₖ₌₁⁷ αₖμₖ(t) + Σₖ₌₁⁷ βₖDₖ(t) )	(5.4)
+291|Normal|σ(z) = 1 / (1 + e⁻ᶻ)	(5.5)
+292|Normal|The coefficients b, αk and βk are to be determined from data or calibrated against validated instruments, and the thresholds that divide the estimate into risk levels are likewise to be calibrated. No values have been assigned to these quantities in 
+293|Heading 2|5.6  Explainability
+294|Normal|Two levels of explanation are proposed. At the level of the classifier, token-level attribution methods such as LIME (Ribeiro et al.) or SHAP (Lundberg and Lee) can indicate which words in a text influenced the predicted emotion. At the level of the 
+295|Heading 2|5.7  Wellness Recommendations
+296|Normal|The recommendation component is proposed to link the risk level and the contributing dimensions to supportive suggestions, such as planning study workload, taking structured breaks, seeking peer support or contacting the college counselling service. 
+297|Heading 2|5.8  Ethical and Privacy Considerations
+298|Normal|Because the system processes personal text about emotional wellbeing, participation must be voluntary and based on informed consent, and the data must be stored in a pseudonymised form with restricted access. The system must communicate clearly that 
+299|Heading 1|CHAPTER 6
+300|Normal|BLOCK DIAGRAM
+301|Heading 2|6.1  General
+302|Normal|This chapter presents the architectural design of KURAL, the proposed multimodal emotion-aware conversational agent. The architecture is described at the level of functional blocks, showing how student input is progressively transformed into an emoti
+303|Heading 2|6.2  Overall Block Diagram
+304|Normal|The overall block diagram of KURAL captures the end-to-end flow of information through the system, beginning with student input and concluding with a conversational, explainable, wellness-oriented response. At a high level, the workflow proceeds thro
+323|Normal|Figure 6.1  Overall Block Diagram of KURAL
+324|Heading 2|6.3  Description of the Blocks
+325|Normal|Each functional block shown in the overall block diagram performs a distinct role within the KURAL pipeline. The purpose of each block is described below.
+326|Normal|Student Input Block:
+327|Normal|This block represents the point at which the student interacts with the conversational agent. The student's textual input forms the basis for downstream emotion analysis.
+328|Normal|Pre-processing Block:
+329|Normal|This block prepares the raw input for the emotion classification model, bringing it into a form suitable for processing by RoBERTa-Large.
+330|Normal|Emotion Classification Block (RoBERTa-Large):
+331|Normal|This is a previously reported and implemented block. It applies the fine-tuned RoBERTa-Large model to the pre-processed input and produces an emotion classification output, previously reported at an accuracy of 65.13%.
+332|Normal|Seven-Dimensional Emotional Representation Block:
+333|Normal|This is also a previously reported and implemented block. It maps the classified emotional content onto seven emotional dimensions — Stress, Anxiety, Depressive Affect, Positive Affect, Cognitive Clarity, Social Connectedness, and Motivation — previo
+334|Normal|Temporal Emotion Drift Analysis Block (Proposed):
+335|Normal|This proposed block observes the seven-dimensional emotional profile of a student across successive interactions and identifies drift — that is, directional change — in one or more dimensions over time.
+336|Normal|Academic Burnout-Risk Estimation Block (Proposed):
+337|Normal|This proposed block interprets the temporal drift patterns to form an indicative estimate of academic burnout-risk. It is designed strictly as an awareness mechanism and not as a diagnostic instrument.
+338|Normal|Explainability Block (Proposed):
+339|Normal|This proposed block generates a human-readable explanation of the factors that contributed to the system's emotional assessment and burnout-risk indication, so that the student and, where appropriate, a counsellor can understand the basis of the outp
+340|Normal|Wellness Recommendation Block (Proposed):
+341|Normal|This proposed block formulates supportive, non-clinical wellness suggestions and, where warranted, a recommendation to seek counselling referral, based on the explained assessment.
+342|Normal|Conversational Output Block:
+343|Normal|This block delivers the explanation and wellness recommendation back to the student in natural, conversational form, completing the interaction cycle.
+345|Normal|Figure 6.3 Proposed Student Conversational Interface UI Mock-up
+346|Heading 2|6.4  Explanation and Recommendation Flow
+347|Normal|The explanation and recommendation flow describes how the outputs of the burnout-risk estimation stage are converted into a response that is both transparent and supportive. Once an indicative burnout-risk signal is formed from the observed temporal 
+348|Normal|[ SPACE RESERVED FOR ACTUAL FIGURE ]
+364|Normal|Figure 6.2  Explanation and Recommendation Flow in KURAL
+366|Normal|Figure 6.4 Proposed Advisor Dashboard UI Mock-up
+367|Heading 1|CHAPTER 7
+368|Normal|METHODOLOGY
+369|Heading 2|7.1  General
+370|Normal|This chapter describes the methodology adopted for KURAL, connecting the previously implemented emotion-classification components with the proposed temporal-analysis and burnout-risk-awareness components. The methodology is presented as a sequential 
+371|Heading 2|7.2  Overall Methodology
+372|Normal|The overall methodology follows the sequence of blocks introduced in Chapter 6. Student text input is first pre-processed and passed to the fine-tuned RoBERTa-Large model for emotion classification. The classification output is then translated into t
+373|Normal|[ SPACE RESERVED FOR ACTUAL FIGURE ]
+389|Normal|Figure 7.1  Stage-wise Methodology Workflow of KURAL
+391|Normal|Figure 7.2 RoBERTa-Based Emotion Classification Pipeline
+392|Heading 2|7.3  Data Collection and Pre-processing
+393|Normal|Data collection and pre-processing form the foundation of the emotion-classification pipeline. Student-authored text constitutes the primary form of input used for emotion classification within KURAL. Prior to classification, the input text is pre-pr
+394|Heading 2|7.4  Emotion Classification Using RoBERTa-Large
+395|Normal|RoBERTa-Large is employed as the core text-based emotion classification model within KURAL. As a previously reported and implemented component, RoBERTa-Large receives the pre-processed student text and produces an emotion classification that forms th
+396|Heading 2|7.5  Evaluation Metrics
+397|Normal|The following evaluation metrics were used to assess the previously reported models. For the RoBERTa-Large emotion classifier, classification accuracy was used as the primary evaluation metric. For the seven-dimensional emotional vector model, three 
+398|Normal|Table 7.1  Evaluation Metrics Used for Previously Reported Models
+400|Normal|Figure 7.3 Preliminary Training and Validation Loss Curve
+401|Heading 2|7.6  Previously Reported Results
+402|Normal|The results presented in this section are previously reported results, obtained from the RoBERTa-Large emotion classifier and the seven-dimensional emotional vector model. They are reported here for completeness and to establish the baseline upon whi
+403|Normal|Table 7.2  Previously Reported Results — RoBERTa-Large Emotion Classifier
+404|Normal|Table 7.3  Previously Reported Results — Seven-Dimensional Emotional Vector Model
+405|Normal|These previously reported results establish that the RoBERTa-Large model provides a workable baseline for text-based emotion classification, and that the seven-dimensional vector model is able to approximate the reference dimensional profile with a r
+407|Normal|Figure 7.4 Preliminary 7-Class Emotion Confusion Matrix
+408|Heading 2|7.7  Seven-Dimensional Vector Model, Drift and Risk Estimation
+410|Normal|Figure 7.5 Simulated TEDA and ESI Session Trajectory
+411|Normal|The seven-dimensional emotional representation expresses a student's emotional state as a vector across seven dimensions: Stress, Anxiety, Depressive Affect, Positive Affect, Cognitive Clarity, Social Connectedness, and Motivation. This representatio
+412|Normal|Building on this previously reported representation, the proposed temporal emotion drift analysis component observes how the seven-dimensional profile of an individual student changes across successive interactions. Rather than treating each interact
+413|Normal|The proposed academic burnout-risk estimation component uses these observed drift patterns as an indicative signal of burnout-risk. It is important to emphasise that this component is a proposed design element and has not yet been validated; it is de
+415|Normal|Figure 7.6 Illustrative ABRE Explainability Output (Synthetic Example)
+416|Heading 2|7.8  Validation Plan (Proposed)
+417|Normal|As the temporal emotion drift analysis and academic burnout-risk estimation components are proposed design elements, their evaluation has not yet been carried out and is presented here as a proposed validation plan rather than as completed results. T
+418|Normal|Table 7.4  Proposed Validation Plan for Temporal Drift and Burnout-Risk Components (Not Yet Executed)
+419|Heading 2|7.9  Pending Work and Items Requiring Verification
+420|Normal|The following items remain pending or require verification before the system can be considered complete:
+421|List Paragraph|Implementation of the temporal emotion drift analysis component, currently at the design stage.
+422|List Paragraph|Implementation and calibration of the academic burnout-risk estimation component, currently at the design stage.
+423|List Paragraph|Implementation of the explainability component that links burnout-risk output to the contributing emotional dimensions.
+424|List Paragraph|Implementation of the wellness recommendation and conversational output generation components.
+425|List Paragraph|Execution of the proposed validation plan described in Section 7.8, including verification of drift-detection consistency and recommendation appropriateness.
+426|List Paragraph|Verification that the burnout-risk estimation output is consistently presented as an awareness indicator and not as a diagnostic or clinical claim, across all system outputs.
+427|Normal|These items are carried forward as the principal focus of work for the subsequent phase of the project.
+428|Heading 1|CHAPTER 8
+429|Normal|CONCLUSION
+430|Heading 2|8.1  General
+431|Normal|This chapter concludes Phase I of the KURAL project by summarising what has been established, identifying the limitations of the work in its current form, and outlining the direction of future work.
+432|Heading 2|8.2  Summary
+433|Normal|Phase I of this project has established a text-based emotion classification component using a fine-tuned RoBERTa-Large model, previously reported with a classification accuracy of 65.13%, and a seven-dimensional emotional vector model that expresses 
+434|Heading 2|8.3  Limitations
+435|List Paragraph|The temporal emotion drift analysis component is a proposed design and has not yet been implemented or validated.
+436|List Paragraph|The academic burnout-risk estimation component is likewise proposed and has not yet been validated; its output should be understood as an indicative awareness signal rather than a validated prediction.
+437|List Paragraph|The explainability and wellness recommendation components remain at the design stage and require implementation and evaluation.
+438|List Paragraph|KURAL is designed strictly as an awareness and support tool. It does not diagnose burnout, depression, anxiety, or any other medical or psychological condition, and its outputs must not be interpreted as a clinical or diagnostic assessment.
+439|List Paragraph|Further validation, as outlined in the proposed validation plan in Section 7.8, is required before any claims of reliability can be made regarding the proposed components.
+440|Heading 2|8.4  Future Work
+441|Normal|Future work on KURAL will focus on the implementation of the temporal emotion drift analysis, academic burnout-risk estimation, explainability, and wellness recommendation components described in Chapters 6 and 7, followed by execution of the propose
+442|Heading 1|CHAPTER 9
+443|Normal|REFERENCES
+444|Normal|[1] A Chatbot to Promote Students' Mental Health through Emotion Recognition. IEEE (2021). doi:10.1109/ICIRCA51532.2021.9544838.
+445|Normal|[2] Multimodal Emotion Recognition in Conversations: A Survey of Methods, Trends, Challenges and Prospects. arXiv:2505.20511 (2025).
+446|Normal|[3] Explainable Transformer Models for Human Emotion Recognition: A Multi-Method Explainability Study. Information (2026). doi:10.3390/info17050496.
+447|Normal|[4] G. Feher et al., “Mental Issues, Internet Addiction and Quality of Life Predict Burnout Among Teachers: A Machine Learning Analysis,” BMC Public Health, vol. 24, Art. 2322, 2024.
+448|Normal|[5] R. Tapio, “Predicting Burnout in College Students: A Machine Learning Approach Using Decision Tree and Psychometric Data,” Asian Journal of Probability & Statistics, vol. 27, no. 5, pp. 50–60, 2025.
+449|Normal|[6] R. K. Sinha et al., “Facial Emotion Analysis for Burnout Prediction,” IEEE AI in Education, 2024. doi:10.1109/11031490.
+450|Normal|[7] A. L. Mackey, B. I. Cuevas, and S. Gauch, “TraceERC: Tracking Relational Awareness of Contextual, Character, and Emotional States in ERC,” ScienceDirect (2025).
+451|Normal|[8] C. Maslach and S. E. Jackson, “The measurement of experienced burnout,” Journal of Occupational Behaviour, vol. 2, no. 2, pp. 99–113, 1981.
+452|Normal|[9] W. B. Schaufeli et al., “Burnout and engagement in university students: A cross-national study,” Journal of Cross-Cultural Psychology, vol. 33, no. 5, pp. 464–481, 2002.
+453|Normal|[10] A. Vaswani et al., “Attention Is All You Need,” in Advances in Neural Information Processing Systems, 2017.
+454|Normal|[11] J. Devlin et al., “BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,” in Proceedings of NAACL-HLT, 2019.
+455|Normal|[12] Y. Liu et al., “RoBERTa: A Robustly Optimized BERT Pretraining Approach,” arXiv:1907.11692, 2019.
+456|Normal|[13] E. Demszky et al., “GoEmotions: A Dataset of Fine-Grained Emotions,” in Proceedings of ACL, 2020.
+457|Normal|[14] M. T. Ribeiro, S. Singh, and C. Guestrin, “Why Should I Trust You? Explaining the Predictions of Any Classifier,” in Proceedings of KDD, 2016.
+458|Normal|[15] S. M. Lundberg and S.-I. Lee, “A Unified Approach to Interpreting Model Predictions,” in Advances in Neural Information Processing Systems, 2017.
+459|Normal|[16] K. Kroenke, R. L. Spitzer, and J. B. W. Williams, “The PHQ-9: Validity of a Brief Depression Severity Measure,” Journal of General Internal Medicine, vol. 16, pp. 606–613, 2001.
+460|Heading 1|CHAPTER 10
+461|Normal|APPENDICES
+462|Heading 2|Appendix A — Glossary of Terms and Abbreviations
+463|Normal|The following terms and abbreviations, established for the KURAL project, are used throughout this report.
+464|Heading 1|CHAPTER 11
+465|Normal|SDG MAPPING
+466|Normal|The KURAL project's Third Review design focuses on early, non-clinical awareness of academic burnout-risk through multimodal emotion recognition, temporal emotion drift analysis, explainable risk estimation and supportive recommendations. Based on th
+467|Normal|The mapping reflects the intended purpose and technical scope of the project and does not claim measured social impact. Any effectiveness of the proposed TEDA, ESI, ABRE and XRE components remains subject to the validation work described in the repor
+
+=== TABLES SUMMARY ===
+T0: 2x2
+  SIGNATURE | SIGNATURE
+  Dr. S. Venkata Lakshmi Head of the Depar | Dr. K. Vimala Supervisor Assistant Profe
+T1: 2x2
+  INTERNAL EXAMINER | EXTERNAL EXAMINER
+   | 
+T2: 4x3
+  Name | Reg. No. | Signature
+  NASHIFA N | 727823TUAD105 | 
+  NEELA RATHNAM K U | 727823TUAD107 | 
+T3: 11x2
+  Abbreviation | Expansion
+  AI | Artificial Intelligence
+  BERT | Bidirectional Encoder Representations fr
+T4: 7x3
+  Component | Description | Status
+  Emotion classification | RoBERTa-Large classifier for emotion rec | Previously reported
+  Seven-dimensional representation | 7D Emotional Vector model producing scor | Previously reported
+T5: 12x3
+  Work | Contribution | Relevance to the project
+  A Chatbot to Promote Students' Mental He | Conversational mental-health support usi | Base work directly motivating KURAL's co
+  Multimodal Emotion Recognition in Conver | Reviews multimodal conversational emotio | Supports KURAL's speech/text input and c
+T6: 8x3
+  Dimension | Intended meaning | Intended interpretation
+  Stress | Perceived pressure or strain arising fro | Higher value is adverse
+  Anxiety | Worry or apprehension about academic or  | Higher value is adverse
+T7: 5x3
+  Component | Metric | Purpose
+  RoBERTa-Large Classifier | Accuracy | Overall correctness of emotion classific
+  Seven-Dimensional Vector Model | Tolerance Accuracy (±0.15) | Proportion of predictions within toleran
+T8: 2x2
+  Metric | Previously Reported Value
+  Classification Accuracy | 65.13%
+T9: 4x2
+  Metric | Previously Reported Value
+  Tolerance Accuracy (±0.15) | 89.18%
+  RMSE | 0.0944
+T10: 5x3
+  Component | Proposed Validation Focus | Status
+  Temporal Emotion Drift Analysis | Consistency of directional change detect | Proposed
+  Academic Burnout-Risk Estimation | Coherence and interpretability of indica | Proposed
+T11: 8x2
+  Term / Abbreviation | Description
+  KURAL | The proposed multimodal emotion-aware co
+  RoBERTa-Large | A large pre-trained language model, fine
+T12: 3x3
+  SDG | Goal | Relevance to KURAL
+  SDG 3 | Good Health and Well-Being | KURAL addresses student emotional well-b
+  SDG 4 | Quality Education | KURAL is designed to identify patterns o

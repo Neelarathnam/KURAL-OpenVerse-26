@@ -1,0 +1,2591 @@
+
+
+===== PAGE 1 =====
+I 
+ 
+AN INTELLIGENT MLOps FRAMEWORK 
+FOR ML LIFECYCLE ANALYTICS WITH            
+REPRODUCIBLE ENGINEERING 
+ 
+A PROJECT REPORT 
+(PHASE – I) 
+ 
+Submitted by   
+ 
+SRIGANTH P(Register No: 727823TUAD146) 
+SUBIKSHA T(Register No: 727823TUAD148) 
+ 
+ in  partial  fulfillment  for  the  award  of  the  degree  
+of   
+BACHELOR OF TECHNOLOGY  
+ in  
+ ARTIFICIAL INTELLIGENCE AND DATA SCIENCE  
+ 
+ 
+SRI KRISHNA COLLEGE OF TECHNOLOGY 
+An Autonomous Institution 
+(Approved by AICTE and Affiliated to Anna University, Chennai) 
+Accredited by NAAC with ‘A’ Grade 
+Coimbatore – 641 042 
+ 
+                                SEPTEMBER 2026 
+ 
+ 
+
+
+===== PAGE 2 =====
+II 
+ 
+BONAFIDE CERTIFICATE 
+  
+Certified that this project report “AN INTELLIGENT MLOps FRAMEWORK 
+FOR ML LIFECYCLE ANALYTICS WITH REPRODUCIBLE                                  
+ENGINEERING” is the bonafide work of “SRIGANTH P , SUBIKSHA T”  who  
+caried out the project work under my supervision. 
+ 
+  
+ 
+  
+  
+  
+  
+  
+  
+  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+       Certified that the candidates were examined by us in the Project Phase I Viva 
+V oce examination held on _________________ at Sri Krishna College of               
+Technology, Kovaipudur, Coimbatore -641042   
+ 
+ 
+ 
+ 
+ 
+   
+          INTERNAL EXAMINER                  EXTERNAL EXAMINER 
+ 
+SRI KRISHNA COLLEGE OF TECHNOLOGY 
+(An Autonomous Institution) 
+Affiliated to Anna University and Approved by AICTE 
+KOVAIPUDUR, COIMBATORE – 641 042 
+ 
+ 
+SRI KRISHNA COLLEGE OF TECHNOLOGY 
+(An Autonomous Institution) 
+Affiliated to Anna University and Approved by AICTE 
+KOVAIPUDUR, COIMBATORE – 641 042 
+ 
+SIGNATURE 
+Dr.S.VENKATA LAKSHMI 
+SUPERVISOR 
+Professor,  
+Department of Artificial Intelligence 
+And Data Science Engineering 
+Sri Krishna College of Technology, 
+Coimbatore – 641 042. 
+ 
+SIGNATURE 
+Dr.S.VENKATA LAKSHMI 
+HEAD OF THE DEPARTMENT 
+Professor, 
+Department of Artificial Intelligence 
+And Data Science Engineering 
+Sri Krishna College of Technology, 
+Coimbatore – 641 042. 
+ 
+ 
+ 
+
+===== PAGE 3 =====
+III 
+ 
+ 
+DECLARATION 
+ 
+We affirm that the project report titled “AN INTELLIGENT MLOps          
+FRAMEWORK FOR ML LIFECYCLE ANALYTICS WITH                               
+REPRODUCIBLE       ENGINEERING” being submitted in partial fulfilment for 
+the award of BACHELOR OF TECHNOLOGY in ARTIFICIAL                            
+INTELLIGENCE AND DATA SCIENCE is the original work carried out by us. 
+It has not formed part of any other project report or dissertation on the basis of which 
+a degree or award was conferred on an earlier occasion on this or any other candi-
+date. 
+Name Reg. No. Signature 
+SRIGANTH P 727823TUAD146  
+SUBIKSHA T 727823TUAD148  
+I certify that the declaration made by the above candidates is true to the 
+best of my knowledge. 
+ 
+ 
+ 
+     Name and Signature of the Supervisor with Date 
+
+===== PAGE 4 =====
+IV 
+ 
+ABSTRACT 
+ 
+Machine learning outcomes depend not only on model selection but also on the quality, identity, 
+evolution and reproducibility of datasets. Conventional MLOps  platforms primarily support 
+model experimentation, deployment and monitoring, while dataset version analysis, readiness 
+assessment, leakage detection, preprocessing decisions and reproducibility evidence are often 
+managed separately. This fragmentation makes it difficult to understand how a dataset evolved 
+and whether an intervention improved model performance. 
+This project presents An Intelligent MLOps Framework for ML Lifecycle Analytics with            
+Reproducible Engineering, called FedRepro , which treats the dataset as a first -class lifecycle 
+entity. The framework integrates ML Study Creation and Dataset Evidence Registration,            
+Versioning and Fingerprinting, Semantic Change Analysis, Dataset Profiling, Deterministic        
+Diagnosis, Variant Generation and Ranking, Pre -training Handoff, Multi -Model Training, 
+Model Impact Analysis, Reproducibility Engineering and AI -Assisted Insights. Dataset            
+identity and lineage are established using SHA -256-based fingerprints. Dataset evolution is              
+analyzed using Semantic Change Magnitude (SCM) and Distribution Shift Index (DSI), while 
+quality and leakage risks are evaluated using the ML Readiness Risk Score (MLRS) and              
+Leakage Risk Score (LRS), where lower values indicate lower risk. Diagnosis findings guide 
+the generation of reproducible preprocessing and feature-engineered variants ranked using the 
+Variant Readiness Score (VRS). The Pre -training Handoff verifies datase t identity, target,             
+feature scope, preprocessing recipe and validation requirements before Multi-Model Training. 
+Each experiment preserves its dataset fingerprint, configuration, validation settings, metrics 
+and artefacts, enabling Model Impact Analysis to evaluate the effect iveness of dataset                     
+interventions. 
+FedRepro is implemented using React.js 18 with plain CSS, FastAPI with Uvicorn, and Pandas, 
+NumPy and Scikit -learn. Dataset evidence, analytical results, experiment metadata and               
+serialized models are maintained as file -system-based JSON, CSV and PKL artefacts. AI -               
+assisted insights explain deterministic results without modifying the underlying computations. 
+Phase I establishes a traceable relationship between dataset evolution, diagnosis, intervention, 
+model evaluation and reproducibility, providing a foundation for Phase II Federated Learning 
+and privacy-preserving collaboration. 
+  
+
+===== PAGE 5 =====
+V 
+ 
+ACKNOWLEDGEMENT 
+ 
+First and foremost, we thank the Almighty for His blessings and guidance throughout 
+the successful completion of this project. 
+ 
+We express our heartfelt gratitude to our respected Principal, Dr.  Sumithra M G, for 
+providing the facilities and encouragement required to complete this project successfully. 
+ 
+We extend our sincere thanks to our Head of the Department, Dr. Venkata Lakshmi S, 
+Department of Artificial Intelligence and Data Science, for the motivation, support, and valua-
+ble suggestions throughout the course of this work. 
+ 
+We would like to express our sincere gratitude to our project coordinator,  
+Mr. Ramprakash P, Department of Artificial Intelligence and Data Science  for the continuous 
+guidance and support provided during the project. 
+ 
+We are deeply thankful to our project supervisor,  Dr. Venkata Lakshmi S,Professor, 
+Department of Artificial Intelligence and Data Science, for the valuable guidance,                                 
+encouragement, and constructive suggestions that helped us improve our knowledge and suc-
+cessfully complete this project. 
+ 
+We also thank all the teaching and non-teaching staff members of the Department of 
+Artificial Intelligence and Data Science for their direct and indirect support. 
+ 
+Finally, we express our gratitude to our family members and friends for their constant 
+encouragement and support throughout this project work. 
+ 
+ 
+
+===== PAGE 6 =====
+VI 
+ 
+LIST OF FIGURES 
+ 
+ 
+ 
+ 
+FIGURE 
+NO. 
+TITLE PAGE 
+NO. 
+6.1 
+ 
+OVERALL SYSTEM ARCHITECTURE 21 
+6.2 ML STUDIES SECTION 1 22 
+6.3 ML STUDIES SECTION 2 23 
+6.4 DATASET REGISTRATION PAGE 24 
+6.5 MULTI-MODEL TRAINING RESULTS 25 
+6.6 MULTI-MODEL SUMMARY SECTION 25 
+6.7 MULTI-MODEL TRAINING METRICS SECTION 26 
+6.8 VERSIONING AND FINGERPRINTING PAGE 28 
+6.9 SEMANTIC CHANGE ANALYSIS 29 
+7.1 DATASET DIAGNOSIS PAGE 38 
+7.2 DATASET QUALITY ISSUES SECTION 39 
+7.3 V ARIANT GENERATOR PAGE 40 
+
+===== PAGE 7 =====
+VII 
+ 
+LIST OF ABBREVIATIONS 
+ 
+ABBREVIATION EXPANSION 
+AI Artificial Intelligence 
+ML Machine Learning 
+MLOps Machine Learning Operations 
+SCM Semantic Change Magnitude 
+DSI Distribution Shift Index 
+MLRS Machine Learning Readiness Score 
+LRS Leakage Risk Score 
+VRS Variant Readiness Score 
+SHA Secure Hash Algorithm 
+API Application Programming Interface 
+REST Representational State Transfer 
+UI User Interface 
+DB Database 
+EDA Exploratory Data Analysis 
+FL Federated Learning 
+LLM Large Language Model 
+NLP Natural Language Processing 
+LR Logistic Regression 
+RF Random Forest 
+XGB Extreme Gradient Boosting 
+DT Decision Tree 
+GB Gradient Boosting 
+  
+
+===== PAGE 8 =====
+VIII 
+ 
+TABLE OF CONTENTS 
+CHAPTER 
+NO. 
+TITLE PAGE 
+NO. 
+1 INTRODUCTION 1 
+ 
+       1.1 EXISTING SYSTEMS 2 
+ 
+       1.2 LIMITATIONS OF EXISTING  
+        SYSTEMS 
+2 
+ 
+       1.3 PROPOSED SYSTEM 3 
+ 
+  1.4 PROBLEM STATEMENT 3 
+ 
+       1.5 SCOPE OF THE PROJECT 4 
+2 LITERATURE REVIEW 6 
+ 
+         2.1 DATA CENTRIC AI & DATA QUALITY  
+        ASSESSMENT 
+6 
+ 
+       2.2 EXPLAINABLE AI AND DRIFT-AWARE  
+       LEARNING 
+7 
+   2.3 SEMANTIC CHANGE AND  
+DISTRIBUTION SHIFT 
+7 
+        2.4 DATA LEAKAGE AND SPLIT SAFE  
+       PREPROCESSING 
+7 
+  2.5 DATASET V ARIANTS AND MODEL  
+ IMPACT 
+8 
+ 2.6 MLOPS AND REPRODUCIBILITY 8 
+ 2.7 RESEARCH GAP 9 
+3 PROBLEM IDENTIFICATION 10 
+4 PROBLEM SOLUTION 15 
+
+===== PAGE 9 =====
+IX 
+ 
+ 4.1 SOLUTION FOR ML STUDY MANAGEMENT            
+AND DATASET EVIDENCE REGISTRATION 
+15 
+  4.2 ML STUDY , DATASET EVIDENCE AND            
+VERSION MANAGEMENT 
+15 
+         4.3 SEMANTIC CHANGE ANALYSIS 16 
+         4.4 DATASET PROFILING AND  
+        DETERMINISTIC DIAGNOSIS 
+16 
+ 4.5 DATASET V ARIANT GENERATION AND      
+RANKING 
+17 
+         4.6 PRE-TRAINING HANDOFF 18 
+ 4.7 MULTI-MODEL TRAINING AND MODEL  
+IMPACT ANALYSIS 
+18 
+ 4.8  REPRODUCIBILITY ENGINEERING 19 
+ 4.9 STUDY SUMMARY AND AI-ASSISTED  
+INSIGHTS 
+19 
+ 4.10 INTEGRATED SOLUTION 20 
+5 SYSTEM ARCHITECTURE 21 
+ 
+      5.1 THREE-TIER ARCHITECTURE 21 
+ 5.1.1 PRESENTATION LAYER  
+ 5.1.2 APPLICATION LAYER 
+5.1.3 DATA/PERSISTENCE LAYER 
+ 
+       5.2 REACT.JS FRONTEND ARCHITECTURE 22 
+             5.2.1 PAGE COMPONENTS 23 
+       5.3 FASTAPI BACKEND ARCHITECTURE 25 
+             5.3.1 STUDY AND DATASET  
+             MANAGEMENT 
+25 
+
+===== PAGE 10 =====
+X 
+ 
+ 5.3.2 VERSIONING AND FINGERPRINTING 25 
+ 5.3.3 SEMANTIC CHANGE ANALYSIS 25 
+ 5.3.4 DATASET PROFILING AND  
+DIAGNOSIS 
+26 
+ 5.3.5 V ARIANT GENERATION 26 
+ 5.3.6 PRE-TRAINING HANDOFF 26 
+       5.4 DATA AND PERSISTENCE LAYER 26 
+  5.5 MULTI-MODEL TRAINING AND  
+EXPERIMENTATION 
+ 5.6 REPRODUCIBILITY ENGINEERING  
+ 5.7 COMPONENT INTERACTION FLOW 
+27 
+6 METHODOLOGY 31 
+ 
+ 6.1 OVERVIEW 31 
+ 
+6.2 DATA COLLECTION AND DATASET  
+     ANALYSIS 
+31 
+ 6.3 DATASET VERSIONING AND  
+     FINGERPRINTING 
+32 
+ 6.4 SEMANTIC CHANGE ANALYSIS 33 
+ 6.5 DATASET PROFILING 34 
+ 6.6 DATASET DIAGNOSIS 35 
+ 6.7 DATASET V ARIANT GENERATION 36 
+ 6.8 PRE-TRAINING HANDOFF 36 
+ 6.9 MULTI-MODEL TRAINING 37 
+ 6.10 PERFORMANCE RESULTS 38 
+ 6.11 REPRODUCIBILITY ENGINEERING 38 
+28 
+29 
+
+===== PAGE 11 =====
+XI 
+ 
+ 6.12 AI-ASSISTED INSIGHTS 38 
+ 6.13 STUDY SUMMARY AND LIFECYCLE 38 
+7 CONCLUSION 40 
+ 
+7.1 CONCLUSION 40 
+ 
+       7.2 FUTURE SCOPE 42 
+ SDG MAPPING 43 
+8 APPENDIX 44 
+ APPENDIX 1: BASE PAPER  
+ APPENDIX 2 : RESEARCH PAPER  
+ APPENDIX 3 : SOURCE CODE  
+ APPENDIX 4 : PUBLICATION DETAILS  
+9 REFERENCES 61 
+
+===== PAGE 12 =====
+ 
+1 
+ 
+CHAPTER 1 
+INTRODUCTION 
+Machine learning systems depend not only on algorithms but also on the quality, consistency 
+and traceability of the datasets used throughout their lifecycle. Changes in schema, missing   
+values, class distribution, categorical structure and feature relatio nships can influence model 
+behaviour. However, dataset modifications are frequently managed through separate scripts and 
+manual records, making it difficult to determine what changed, why an intervention was          
+performed and whether it improved the dataset. 
+Conventional MLOps platforms primarily support model training, experiment tracking,             
+deployment and monitoring. Dataset -centric activities such as version comparison, readiness 
+assessment, leakage detection, preprocessing selection and reproducibility are often distributed 
+across different tools. 
+This project proposes An Intelligent MLOps Framework for ML Lifecycle Analytics with           
+Reproducible Engineering , an integrated data -centric system that connects dataset evidence, 
+versioning, diagnosis, improvement, model evaluation and reproducibility within a unified 
+workflow. 
+1.1   EXISTING SYSTEMS 
+Existing technologies provide important but specialized MLOps capabilities. MLflow supports 
+experiment and model tracking, while DVC provides dataset and pipeline versioning. Great  
+Expectations supports rule-based data validation, and Evidently provides data-quality and drift 
+analysis. LakeFS and Pachyderm also support dataset versioning and pipeline management. 
+Although these technologies are effective in their respective areas, their capabilities are           
+generally distributed across different platforms. Users may need to combine several tools and 
+scripts to identify dataset changes, assess readiness, detec t leakage, generate preprocessing         
+alternatives, measure model impact and preserve reproducibility evidence. This fragmentation 
+limits end-to-end dataset traceability. 
+ 
+
+===== PAGE 13 =====
+ 
+2 
+ 
+1.2   LIMITATIONS OF EXISTING SYSTEMS 
+The principal limitations motivating the proposed framework are: 
+• Dataset registration, versioning, diagnosis, preprocessing and experimentation are 
+often managed separately. 
+• Version histories do not always explain the magnitude or meaning of dataset 
+changes. 
+• Individual quality measurements do not provide a consolidated dataset -readiness 
+assessment. 
+• Target-related and split-contamination risks may remain undetected before model 
+evaluation. 
+• Preprocessing decisions and transformation parameters are not always recorded  
+reproducibly. 
+• Datasets may proceed to training without verifying the target, features and  
+validation requirements. 
+• Dataset-quality improvements are not consistently connected with model - 
+performance changes. 
+• Experiments become difficult to reproduce when dataset and configuration  
+evidence is incomplete. 
+ 
+1.3   PROPOSED SYSTEM 
+A The proposed system is a unified data -centric MLOps framework that manages dataset 
+evolution, diagnosis, improvement, model evaluation, and reproducibility as connected stages 
+of a single machine -learning lifecycle. It provides structured ML study creation and Dataset 
+Evidence Registration to record the target, task type, source, ownership, collection details, and 
+contextual information associated with each dataset. 
+Dataset identity, integrity, and provenance are established using version identifiers,  
+SHA-256-based file, schema, metadata, and combined fingerprints, together with parent -child 
+lineage. Semantic Change Magnitude (SCM) and Distribution Shift Index (DSI) quantify  
+semantic and distributional differences between dataset versions beyond basic version history. 
+Dataset Profiling identifies missing values, duplicates, imbalance, outliers, correlations, 
+drift, and leakage indicators. Deterministic Diagnosis converts these findings into measurable 
+
+===== PAGE 14 =====
+ 
+3 
+ 
+risk assessments. The Machine Learning Readiness Risk Score (MLRS) consolidates  
+data-quality risks, while the Leakage Risk Score (LRS) independently evaluates suspicious tar-
+get relationships, post-outcome attributes, and split contamination. 
+Diagnosis findings are converted into corrective actions through reproducible dataset variant 
+generation. Each variant preserves its source dataset, transformation recipe, and parameters and 
+is ranked using the Variant Readiness Score (VRS). This enables alternative preprocessing and 
+feature-engineering approaches to be compared systematically without replacing the original 
+dataset. 
+The Pre -training Handoff verifies dataset identity, target and feature scope, diagnosis  
+findings, preprocessing recipes, validation protocols, random seeds, grouping requirements, and 
+split-safe processing constraints. Multi -Model Training evaluates original and improved  
+datasets under a common validation protocol, while Model Impact Analysis determines whether 
+dataset interventions produce meaningful improvements in model performance. 
+Reproducibility Engineering connects fingerprints, lineage, analytical scores, transformation 
+recipes, validation settings, experiment configurations, evaluation metrics, and model artefacts 
+into a traceable evidence chain. The Study Summary consolidates t hese records into an  
+interactive and exportable report. AI -assisted insights improve the understandability of  
+deterministic results without modifying the underlying computations. 
+Objectives of the Proposed System 
+The objectives of the proposed system are: 
+1. To provide structured ML study creation and dataset evidence registration.  
+2. To maintain dataset identity, integrity, version history, fingerprints, and lineage.  
+3. To analyse semantic and distributional changes using SCM and DSI.  
+4. To profile datasets and assess readiness and leakage risks using MLRS and LRS.  
+5. To generate reproducible dataset variants and rank them using VRS.  
+6. To verify experimental requirements through a controlled Pre-training Handoff.  
+7. To compare original and improved datasets through Multi -Model Training and 
+Model Impact Analysis.  
+
+===== PAGE 15 =====
+ 
+4 
+ 
+8. To preserve experiment configurations, evaluation results, models, and reproducibil-
+ity evidence.  
+9. To provide interactive study summaries and AI-assisted explanations of determinis-
+tic findings.  
+Phase I focuses on structured tabular datasets, dataset lifecycle analytics, diagnosis -driven 
+improvement, controlled model evaluation, and reproducibility engineering. Federated Learning 
+is reserved for Phase II as an extension toward decentralized and pr ivacy-preserving machine 
+learning. 
+1.4   PROBLEM STATEMENT 
+Conventional ML workflows lack integrated support for tracking dataset evolution,  
+identifying quality and leakage risks, and evaluating preprocessing alternatives. This can  
+produce unreliable model results and experiments that are difficult to reproduce or audit.  
+Therefore, an intelligent data -centric MLOps framework is required to support controlled  
+dataset analysis, model experimentation, and reproducibility. 
+1.5   SCOPE OF THE PROJECT 
+Phase I covers study creation, dataset registration, versioning, fingerprinting, semantic change 
+analysis, profiling, diagnosis, variant generation, pre -training verification, multi -model  
+evaluation, and reproducibility. It focuses on structured tabular datasets and controlled machine 
+learning experimentation. Production deployment and continuous monitoring are excluded, while 
+Federated Learning is proposed as a Phase II extension. 
+  
+
+===== PAGE 16 =====
+ 
+5 
+ 
+CHAPTER 2 
+LITERATURE REVIEW 
+ 
+ Reliable machine learning systems depend on the quality, traceability and reproducibility of 
+their datasets. Research in data -centric artificial intelligence and MLOps  has therefore expanded 
+beyond model optimization toward dataset -quality assessment, versioning, provenance,                         
+distribution-shift analysis, leakage prevention and reproducible experimentation.Existing                     
+approaches provide useful capabilities for individual lifecycle stages. Data-quality systems identify 
+defects, versioning systems preserve dataset states, drift-detection techniques identify distributional 
+changes and MLOps  platforms track experiments. However, these capabilities are generally                     
+implemented through separate tools. This review examines existing research and identifies the need 
+for an integrated workflow connecting dataset evolution, diagnosis, intervention, model impact and 
+reproducibility. 
+ 
+2.1 DATA-CENTRIC AI AND DATA QUALITY ASSESSMENT 
+ Johannes Jakubik, Michael Vössing, Niklas Kühl, Jannis Walk and Gerhard Satzger  
+proposed the paper “Data-Centric Artificial Intelligence,” published in the journal Business & 
+Information Systems Engineering, V olume 66, in 2024. The study explained that systematically  
+improving data quality and quantity is as important as optimizing machine -learning models.  
+However, it did not provide an integrated implementation for dataset versioning, risk scoring and 
+reproducible experimentation.  
+Meysam Ahangaran et al. presented “DREAMER: A Computational Framework to  
+Evaluate Readiness of Datasets for Machine Learning,” published in BMC Medical Informatics 
+and Decision Making, V olume 24, in 2024. DREAMER evaluates tabular datasets using quality 
+measures such as missing values, outliers, correlations and class overlap. Although it supports  
+automated readiness evaluation, it does not connect dataset evolution, leakage analysis, variant lin-
+eage and multiple experiment runs within a unified lifecycle.  
+These studies establish the importance of data -centric development and dataset readiness. 
+The proposed framework extends them through dataset profiling and the Machine Learning  
+Readiness Risk Score (MLRS), where a lower score indicates lower readiness risk. 
+ 
+ 
+ 
+
+===== PAGE 17 =====
+ 
+6 
+ 
+2.2 DATASET VERSIONING, FINGERPRINTING AND PROVENANCE 
+ Alba González-Cebrián, Michael Bradford, Adriana E. Chis and Horacio González -Vélez 
+proposed “Standardised Versioning of Datasets: A FAIR -Compliant Proposal,”  published in 
+Scientific Data, V olume 11, in 2024. The paper introduced a major –minor–patch versioning ap-
+proach and data -drift measures to improve dataset identification, reuse and reproducibility. How-
+ever, it does not provide cryptographic fingerprinting combined with diagnosis and model -impact 
+analysis.  
+Sheeba Samuel, Frank Löffler and Birgitta König-Ries presented “Machine Learning Pipe-
+lines: Provenance, Reproducibility and FAIR Data Principles,”  published in Lecture Notes in 
+Computer Science, V olume 12839, by Springer in 2021. The study applied provenance and FAIR 
+principles to improve the sharing and reproducibility of machine -learning pipelines. Its primary  
+focus is provenance representation rather than quantitative dataset -risk assessment and variant  
+ranking.  
+The proposed framework combines version identifiers, SHA -256 fingerprints, source  
+evidence and parent-child lineage. This ensures that every analytical result and experiment can be 
+associated with a verifiable dataset state. 
+2.3 SEMANTIC CHANGE AND DISTRIBUTION SHIFT 
+Stephan Rabanser, Stephan Günnemann and Zachary C. Lipton presented “Failing Loudly: 
+An Empirical Study of Methods for Detecting Dataset Shift,” published in the Advances in Neu-
+ral Information Processing Systems 32 (NeurIPS ) in 2019. The study evaluated techniques for de-
+tecting changes between source and target data distributions. However, distribution -shift detection 
+alone does not fully represent schema, row-content, missingness and categorical-structure changes.  
+The proposed framework therefore uses two complementary measures. Semantic Change 
+Magnitude (SCM) measures schema, row-content, missingness and categorical changes, while the 
+Distribution Shift Index (DSI)  measures statistical changes in numerical and categorical feature 
+distributions. 
+2.4 DATA LEAKAGE AND SPLIT-SAFE PREPROCESSING 
+ Chenyang Yang, Rachel A. Brower-Sinning, Grace A. Lewis and Christian Kästner proposed 
+“Data Leakage in Notebooks: Static Detection and Better Processes,” published in the proceed-
+ings of the 37th IEEE/ACM International Conference on Automated Software Engineering (ASE) 
+
+===== PAGE 18 =====
+ 
+7 
+ 
+in 2022. The authors developed a static-analysis method for detecting common forms of leakage in 
+data-science notebooks. The study showed that leakage can produce unrealistically high evaluation 
+results, but its focus is mainly on code-level train-test leakage. The proposed framework evaluates 
+dataset-level leakage using the Leakage Risk Score (LRS). It considers suspicious target relation-
+ships, target-name similarity, post-outcome variables and split contamination. Pre-training Handoff 
+also ensures that preprocessing operations are fitted only using training data. 
+ 
+2.5 DATASET V ARIANTS AND MODEL IMPACT 
+ Existing data-quality approaches commonly detect problems but provide limited support for 
+generating and comparing alternative corrected datasets. Different imputation, balancing, encoding 
+and outlier-handling techniques can produce different model outcomes.The proposed framework 
+preserves the original dataset and generates reproducible preprocessing and feature-engineered var-
+iants. Each variant records its source dataset, transformation recipe and parameters. The Variant 
+Readiness Score (VRS)  ranks the generated variants, while Multi -Model Training determines 
+whether improvements in data quality result in better predictive performance. 
+ 
+2.6 MLOps AND REPRODUCIBILITY 
+ Dominik Kreuzberger, Niklas Kühl and Sebastian Hirschl proposed “Machine Learning 
+Operations (MLOps): Overview, Definition, and Architecture,” published in IEEE Access, V ol-
+ume 11, in 2023. The study presented MLOps principles, components, roles and workflows for op-
+erationalizing machine-learning systems. However, its architecture provides limited support for de-
+tailed dataset-level diagnosis and semantic-change measurement.  
+Marius Schlegel and Kai-Uwe Sattler presented “Capturing End-to-End Provenance for 
+Machine Learning Pipelines,” published in the journal Information Systems, V olume 132, in 2025. 
+The paper introduced MLflow2PROV , which combines MLflow and Git information to capture 
+provenance across machine -learning pipelines. Although it provides detailed provenance, it does 
+not integrate dataset readiness, leakage risk and variant-ranking scores.  
+Harald Semmelrock et al. published “Reproducibility in Machine -Learning-Based Re-
+search: Overview, Barriers, and Drivers” in AI Magazine, V olume 46, Issue 2, in 2025. The au-
+thors identified missing data, unavailable code, undocumented configurations and insufficient re-
+porting as major barriers to reproducibility.  
+
+===== PAGE 19 =====
+ 
+8 
+ 
+The proposed framework addresses these concerns by preserving dataset fingerprints, lineage, ana-
+lytical scores, transformation recipes, validation settings, random seeds, model configurations, eval-
+uation results and generated artefacts. 
+ 
+2.7 RESEARCH GAP 
+ Reliable Existing research provides strong individual solutions for dataset readiness, quality 
+validation, versioning, provenance, leakage detection, experiment tracking and reproducibility. 
+However, these capabilities are generally treated separately. Readiness fr ameworks may not pre-
+serve dataset evolution, versioning systems may not quantify semantic change, and experiment -
+tracking platforms may not connect model results with the diagnosis and intervention that produced 
+a dataset. 
+ 
+A further gap exists between problem detection and improvement evaluation. Quality sys-
+tems identify issues but do not necessarily generate and rank reproducible variants. Similarly, an 
+improvement in data quality does not establish that the dataset will pr oduce better model perfor-
+mance. 
+ 
+The proposed framework addresses these gaps through the following lifecycle: 
+Dataset Evidence → Versioning and Fingerprinting → SCM and DSI Analysis → Profiling and 
+Diagnosis → Variant Generation and VRS Ranking → Pre-training Handoff → Multi-Model Train-
+ing → Model Impact Analysis → Reproducibility Evidence 
+ 
+The main contribution is an integrated data-centric MLOps lifecycle rather than an isolated 
+metric or model. AI-assisted insights improve the interpretation of deterministic evidence without 
+modifying the underlying computations. 
+  
+
+===== PAGE 20 =====
+ 
+9 
+ 
+CHAPTER 3 
+PROBLEM IDENTIFICATION 
+Machine learning systems depend heavily on the datasets used for training and evaluation. 
+During their lifecycle, datasets undergo collection, cleaning, correction, transformation and version 
+updates. These changes can affect quality, introduce leakage, in fluence model performance and 
+make previous experiments difficult to reproduce.Existing MLOps and data -management tools              
+support versioning, validation and experiment tracking. However, these capabilities are frequently 
+distributed across separate tools, limiting the connection between dataset identity, evolution,               
+diagnosis, preprocessing and model outcomes. The proposed framework addresses the following 
+dataset-centric problems. 
+ 
+3.2 PROBLEM 1: INSUFFICIENT DATASET IDENTITY AND LIFECYCLE 
+TRACEABILITY 
+ Datasets are commonly identified through filenames or manually assigned version numbers. 
+These identifiers cannot verify the exact content used in an experiment because a file may be                 
+modified without changing its name. Source information, evidence and relationships between                 
+versions may also be incomplete.The proposed system addresses this problem through Dataset                  
+Evidence Registration, unique version identifiers, SHA -256-based fingerprints and parent -child             
+lineage. 
+ 
+PROBLEM 2: LIMITED INTERPRETATION OF DATASET VERSION 
+CHANGES 
+ Dataset Version control shows that multiple dataset states exist but does not always explain 
+what changed or how significant the change is. Differences may involve schema, rows, missing 
+values, categories or feature distributions. A fingerprint confirms that files differ but cannot describe 
+the nature or magnitude of the change.The  system uses Semantic Change Magnitude (SCM) and 
+Distribution Shift Index (DSI) to quantify semantic and distributional differences between dataset 
+versions. 
+ 
+ 
+
+===== PAGE 21 =====
+ 
+10 
+ 
+PROBLEM 3: FRAGMENTED ASSESSMENT OF MACHINE LEARNING 
+READINESS 
+ Datasets may contain missing values, duplicate records, class imbalance, outliers, unsuitable 
+correlations and distribution drift. These issues are generally reported independently, making it        
+difficult to compare the overall condition of dataset versions and generated variants.The  proposed 
+framework performs Dataset Profiling and Deterministic Diagnosis and calculates the ML Readiness 
+Risk Score (MLRS). A lower MLRS indicates lower readiness risk, while detailed findings explain 
+the factors contributing to the score. 
+ 
+ 
+PROBLEM 4: UNDETECTED DATA LEAKAGE AND MISLEADING MODEL 
+PERFORMANCE 
+ A technically clean dataset may still produce unreliable models when target -derived,                   
+post-outcome or contaminated information is included among its features. Leakage may also result 
+from repeated entities across data partitions or preprocessing performed before splitting. It can                
+produce unrealistically high evaluation results that fail to generalize.The system calculates a separate 
+Leakage Risk Score (LRS) using target relationships, name similarity, post -outcome indicators and 
+split  contamination. A lower LRS indicates lower identified leakage risk. 
+ 
+ 
+PROBLEM 5: MANUAL AND NON -REPRODUCIBLE DATASET                             
+IMPROVEMENT 
+ Traditional quality-analysis workflows frequently stop after reporting problems. Users must 
+manually choose treatments for missingness, imbalance, duplicates, outliers and categorical features. 
+These operations may replace the original dataset without pres erving their parameters or                        
+justification.The proposed framework preserves the original dataset and generates alternative            
+preprocessing and feature -engineered variants. Each variant records its source and transformation 
+recipe and is compared using the Variant Readiness Score (VRS). 
+ 
+PROBLEM 6: UNCONTROLLED TRANSITION FROM DATA                            
+PREPARATION TO MODEL TRAINING 
+ Datasets may proceed to model training without verifying their identity, target, feature scope, 
+unresolved findings or validation requirements. This can cause inconsistent experiments, unsuitable 
+
+===== PAGE 22 =====
+ 
+11 
+ 
+data splits and leakage from preprocessing operations fitted using evaluation data.The Pre -training 
+Handoff verifies the selected dataset and experimental configuration. It records the validation            
+protocol, random seed, grouping requirements and split-safe preprocessing constraints. 
+ 
+ 
+PROBLEM 7: WEAK CONNECTION BETWEEN DATASET                                           
+IMPROVEMENT AND MODEL PERFORMANCE 
+ An improvement in dataset -quality measures does not guarantee better predictive                    
+performance. A transformation may reduce a quality risk while removing useful information.                  
+Evaluating only one model or using different validation conditions can also produce unreliable                
+conclusions.The proposed system evaluates original datasets and selected variants using multiple 
+models under a common validation protocol. Model Impact Analysis connects changes in MLRS, 
+LRS and VRS with changes in task-appropriate model metrics. 
+ 
+PROBLEM 8: INCOMPLETE REPRODUCIBILITY AND DISCONNECTED 
+EXPERIMENT EVIDENCE 
+Machine learning results depend on the dataset version, preprocessing operations, feature 
+scope, validation strategy, random seed, model configuration and software environment. When these 
+elements are stored separately or overwritten, reproducing an earlie r experiment becomes                   
+difficult.The framework preserves every training execution as an independent experiment containing 
+its dataset fingerprint, transformation recipe, handoff configuration, model settings, evaluation             
+metrics and generated artefacts. AI -assisted insights explain this evidence without modifying the                
+deterministic results. 
+ 
+3.10 PROBLEM SUMMARY 
+The identified problems demonstrate the need for a continuous and evidence -driven                    
+connection between dataset evolution, diagnosis, intervention, controlled experimentation and  
+reproducibility. The proposed lifecycle is: 
+Dataset Evidence → Versioning and Fingerprinting → SCM and DSI Analysis → Profiling 
+and Diagnosis → Variant Generation and VRS Ranking → Pre -training Handoff → Multi -Model 
+Training → Model Impact Analysis → Reproducibility Evidence 
+This integrated approach allows dataset changes to be identified, evaluated, corrected, exper-
+imentally validated and preserved within a reproducible machine learning study. 
+
+===== PAGE 23 =====
+ 
+12 
+ 
+CHAPTER 4 
+OBJECTIVES 
+4.1 PRIMARY OBJECTIVE 
+The primary objective of this project is to design and develop FedRepro: An Intelligent MLOps  
+Framework for ML Lifecycle Analytics with Reproducible Engineering. The framework provides an 
+integrated, data-centric workflow for managing dataset identity and evolution, assessing machine 
+learning readiness and leakage risks, generating reproducible da taset improvements, controlling the 
+transition to model training, evaluating the impact of interventions on model performance and            
+preserving evidence throughout the machine learning lifecycle. 
+ 
+4.2 SPECIFIC OBJECTIVES 
+The specific objectives of FedRepro are as follows: 
+1. To establish structured ML study management by providing a centralized workspace for            
+defining the study name, target column, machine learning task type, dataset source, owner and 
+contextual information. 
+2. To support Dataset Evidence Registration by recording source evidence, collection details, 
+checksums and supporting metadata for every dataset registered within an ML study. 
+3. To implement dataset versioning, fingerprinting and lineage by assigning unique version              
+identifiers, generating SHA-256-based file, schema, metadata and combined fingerprints and 
+maintaining parent-child relationships between dataset versions. 
+4. To analyze dataset evolution quantitatively using Semantic Change Magnitude (SCM) and 
+Distribution Shift Index (DSI) to measure semantic and distributional differences between 
+successive dataset versions. 
+5. To perform comprehensive Dataset Profiling by examining dataset dimensions, data types, 
+missing values, duplicate records, target distribution, class imbalance, outliers, correlations, 
+categorical structures, drift indicators and potential leakage signals. 
+6. To assess machine learning readiness risk by computing the ML Readiness Risk Score 
+(MLRS) from normalized quality -risk components while preserving the detailed issues,          
+severities, thresholds and recommendations contributing to the score. 
+
+===== PAGE 24 =====
+ 
+13 
+ 
+7. To identify potential data leakage risks by computing a separate Leakage Risk Score (LRS) 
+using indicators such as suspicious target relationships, target-name similarity, post-outcome 
+attributes and split contamination. 
+8. To generate reproducible dataset variants by applying diagnosis -driven preprocessing and  
+feature-engineering interventions while preserving the original dataset and maintaining com-
+plete transformation recipes and parameters. 
+9. To evaluate and rank generated variants using the Variant Readiness Score (VRS), enabling 
+systematic comparison of preprocessing alternatives and identification of suitable candidates 
+for downstream model experimentation. 
+10. To establish a controlled Pre-training Handoff by verifying dataset identity, target and feature 
+scope, diagnosis findings and preprocessing recipes and by recording the validation protocol, 
+random seed, grouping requirements and split-safe preprocessing constraints. 
+11. To perform Multi-Model Training and Model Impact Analysis by evaluating original datasets 
+and selected variants under a common validation protocol and connecting changes in MLRS, 
+LRS and VRS with changes in task-appropriate model-performance metrics. 
+12. To support reproducible machine learning engineering by preserving every training execution 
+as an independent experiment with its dataset fingerprint, variant recipe, feature scope,            
+validation settings, random seed, model configuration, evaluation metrics, environment  
+details and generated artefacts. 
+13. To provide an interactive and exportable study summary that consolidates dataset versions, 
+semantic-change results, profiling statistics, diagnosis findings, generated variants,                   
+experiment histories, model comparisons and reproducibility evidence. 
+14. To provide AI-assisted insights that translate deterministic dataset and model analytics into 
+understandable explanations and recommendations without calculating or modifying the         
+underlying fingerprints, scores or evaluation metrics. 
+The Phase I objectives focus on structured tabular datasets, dataset lifecycle analytics,                             
+diagnosis-driven improvement, controlled model evaluation and reproducibility engineering.            
+Federated Learning is reserved for Phase II as an extension toward decentralized dataset intelligence, 
+privacy-preserving collaboration and distributed reproducible machine learning. 
+ 
+ 
+
+===== PAGE 25 =====
+ 
+14 
+ 
+CHAPTER 5 
+PROBLEM SOLUTION 
+FedRepro provides an integrated solution to the dataset -centric problems identified in Chapter 3.         
+Instead of treating dataset registration, versioning, quality assessment, preprocessing, model               
+evaluation and reproducibility as independent activities, the framework connects them through a            
+continuous workflow. Each stage produces deterministic evidence that becomes an input to the               
+subsequent stages, establishing traceability from the original dataset to the final experimental               
+results.The complete solution consists of ML Study Creation and Dataset Evidence Registration,             
+Dataset Versioning and Fingerprinting, Semantic Change Analysis, Dataset Profiling, Deterministic 
+Diagnosis, Dataset Variant Generation and Ranking, Pre -training Handoff, Multi -Model Training, 
+Model Impact Analysis, Reproducibility Engineering, Study Summary and AI-Assisted Insights. 
+ 
+5.1 SOLUTION FOR ML STUDY MANAGEMENT AND DATASET                            
+EVIDENCE REGISTRATION 
+ FedRepro organizes the complete machine learning lifecycle within a structured ML Study. 
+During study creation, the user records the study name, target column, machine learning task type, 
+dataset source, owner and contextual notes. This information establishes the  purpose of the                          
+experiment and provides the context required for subsequent analytics and interpretation. 
+Dataset Evidence Registration records the uploaded dataset together with its source                   
+information, collection date, source proof, checksum and supporting metadata. The dataset is                       
+associated with the corresponding ML Study instead of being handled as an isolated file. 
+This approach ensures that dataset evidence, analytical results, generated variants, model                 
+experiments and reproducibility records remain connected to the same study. It also prevents                        
+confusion when users manage multiple datasets or experiments within the platform. 
+ 
+5.2 ML STUDY, DATASET EVIDENCE AND VERSION MANAGEMENT 
+Filenames and manually assigned version numbers do not provide sufficient evidence to verify the 
+exact dataset used in an experiment. FedRepro therefore combines Dataset Versioning with                               
+deterministic SHA-256-based fingerprinting. 
+ 
+
+===== PAGE 26 =====
+ 
+15 
+ 
+The framework generates multiple fingerprints: 
+1. File fingerprint: Represents the exact bytes of the uploaded dataset file. 
+2. Schema fingerprint:  Represents canonicalized column names, data types and structural           
+information. 
+3. Metadata fingerprint:  Represents canonicalized contextual metadata associated with the              
+dataset. 
+4. Combined fingerprint: Connects the file, schema and metadata evidence into a consolidated 
+dataset identity. 
+When a modified dataset is uploaded, it is registered as a new version rather than replacing the                    
+existing dataset. Every version receives a unique version identifier and retains its relationship with a 
+parent version. The resulting lineage enables users to trace how the dataset evolved throughout the 
+ML Study.Fingerprinting determines whether dataset evidence has changed, while versioning and 
+lineage  explain where the version belongs within the lifecycle. Together, these mechanisms establish 
+the identity and integrity required for subsequent analysis and reproducibility. 
+ 
+5.3 SEMANTIC CHANGE ANALYSIS 
+ A fingerprint confirms that two dataset versions differ but cannot explain what changed or 
+how significant the difference is. The proposed framework addresses this limitation using Semantic 
+Change Magnitude (SCM) and Distribution Shift Index (DSI).SCM combines normalized changes in 
+schema, row content, missingness and categorical structure. A higher SCM indicates a greater            
+magnitude of semantic change. DSI measures statistical differences between comparable numerical 
+and categorical feature distributions. A lower DSI indicates less distribution shift.Together, these            
+metrics distinguish minor corrections from substantial dataset modifications. Component-level results 
+are retained so that the final scores remain explainable and auditable. 
+ 
+5.4  DATASET PROFILING AND DETERMINISTIC DIAGNOSIS 
+ Dataset Profiling examines each registered version, including: 
+• Dataset dimensions and data types 
+• Missing values and duplicate records 
+• Target distribution and class imbalance 
+
+===== PAGE 27 =====
+ 
+16 
+ 
+• Numerical and categorical distributions 
+• Outliers and feature correlations 
+• Drift and leakage indicators 
+Deterministic Diagnosis converts profiling results into structured findings. Each finding records the 
+affected columns, observed value, threshold, severity, explanation and recommendation. Passed 
+checks are also retained to provide a complete assessment.Th e ML Readiness Risk Score (MLRS) 
+combines normalized risks related to missingness, duplicates, imbalance, outliers, correlation               
+concerns and drift. The Leakage Risk Score (LRS) separately evaluates suspicious target                       
+relationships, target-name similarity, post-outcome attributes and split contamination. Lower MLRS 
+and LRS values indicate lower identified risks.Strong target correlation or name similarity is treated 
+as a warning rather than proof of leakage. Detailed findings allow users to determine whether a feature 
+would legitimately be available at prediction time. 
+ 
+5.5 DATASET V ARIANT GENERATION AND RANKING 
+ General The framework converts diagnosis findings into corrective action through Dataset 
+Variant Generation. Applicable interventions include missing -value treatment, duplicate removal,  
+imbalance handling, outlier treatment, categorical encoding, confirmed leakage-column removal and 
+feature engineering.The system supports recommended default recipes and user-selected recipes. The 
+original dataset remains unchanged as the experimental baseline. Each generated variant preserves its 
+source version, addressed findings, transformation sequence, parameters and execution results. 
+Operations that can be applied without learning from the complete dataset may be materialized           
+directly. Learned operations such as imputation, scaling, encoding, resampling and feature selection 
+are stored as deferred steps when necessary and fitted only within training partitions.The Variant 
+Readiness Score (VRS) evaluates the resulting readiness characteristics and reduction of diagnosed 
+risks. A higher VRS indicates stronger variant readiness. However, the score does not  independently 
+guarantee improved model performance. 
+The variant lifecycle is: 
+Diagnosis Finding → Transformation Recipe → Generated Variant → Recomputed Risks → VRS 
+Ranking 
+ 
+
+===== PAGE 28 =====
+ 
+17 
+ 
+5.6 PRE-TRAINING HANDOFF 
+ The Pre -training Handoff creates a controlled boundary between dataset preparation and 
+model training. It verifies: 
+• Dataset or variant identity and fingerprint 
+• Target column and task type 
+• Included and excluded features 
+• Diagnosis findings and unresolved warnings 
+• Applied and deferred preprocessing steps 
+• Validation protocol and random seed 
+• Stratification, grouping or temporal requirements 
+• Evaluation metrics 
+Learned preprocessing operations are fitted only on the training portion of each split or fold and then 
+applied to validation data. This prevents information from the evaluation partition from influencing 
+preprocessing parameters.After verification, a handoff evidence hash represents the dataset identity, 
+feature scope, preprocessing recipe and validation configuration. This connects the exact pre-training 
+state with every experiment generated from it. 
+ 
+5.7 MULTI-MODEL TRAINING AND MODEL IMPACT ANALYSIS 
+ Original datasets and selected variants are evaluated using multiple machine learning models 
+under a common validation protocol. Every model within an experiment uses the same data partitions, 
+feature scope and random seed, enabling fair comparison.Task -appropriate metrics are recorded                 
+according to the study configuration. Classification experiments can use accuracy, precision, recall, 
+F1-score, ROC -AUC and PR -AUC. Regression metrics may include MAE, RMSE and R² when                  
+regression training is supported. 
+Every training execution is stored as an independent experiment rather than replacing earlier results. 
+Each experiment preserves: 
+• Experiment identifier and timestamp 
+• Dataset version or variant 
+
+===== PAGE 29 =====
+ 
+18 
+ 
+• Dataset and handoff fingerprints 
+• Feature scope and preprocessing recipe 
+• Validation settings and random seed 
+• Model configurations and hyperparameters 
+• Evaluation metrics and generated artefacts 
+• Execution status and environment information 
+Model Impact Analysis compares the original dataset with selected variants. Changes in MLRS, LRS 
+and VRS are examined together with model -performance changes. If a variant reduces dataset risks 
+and produces improved or stable results across multiple models , stronger evidence exists that the 
+intervention was beneficial. If dataset scores improve but model performance declines, the                    
+intervention may be unsuitable for the task. 
+ 
+5.8  REPRODUCIBILITY ENGINEERING 
+ Improving Reproducibility is incorporated throughout the proposed framework. The system 
+preserves study definitions, dataset evidence, fingerprints, lineage, analytical results, diagnosis               
+findings, variant recipes, handoff configurations, experiment settings, evaluation metrics and                
+environment information.These records allow an experiment to be traced back to the exact dataset 
+state and processing decisions from which it originated. The Reproducibility Engine can generate a 
+bundle containing the evidence required to inspect or repeat a selected experiment. 
+The reproducibility chain is: 
+Study Evidence → Dataset Fingerprint → Version → Analytics → Diagnosis → Variant Recipe → 
+Handoff → Experiment → Evaluation Evidence 
+ 
+5.9  STUDY SUMMARY AND AI-ASSISTED INSIGHTS 
+ The interactive Study Summary consolidates dataset versions, lineage, fingerprints,                       
+semantic-change results, diagnosis findings, generated variants, experiment history, model compari-
+sons and reproducibility status. Previous training runs remain independently accessible, and the com-
+plete study can be exported as a structured PDF report.AI -assisted insights translate deterministic 
+results into understandable explanations. They may summarize dataset changes, explain diagnosis 
+
+===== PAGE 30 =====
+ 
+19 
+ 
+findings, interpret variant comparisons and describe model-impact results. However, the AI layer does 
+not calculate or modify fingerprints, SCM, DSI, MLRS, LRS, VRS or model metrics. 
+ 
+5.10 INTEGRATED SOLUTION 
+FedRepro combines all individual solutions into a continuous data -centric MLOps lifecycle. 
+A study is first created, and the dataset is registered with supporting evidence. Dataset fingerprints 
+establish identity, while version records preserve lineage. SC M and DSI analyze  dataset evolution, 
+and Dataset Profiling provides structural and statistical evidence.Deterministic Diagnosis computes 
+MLRS and LRS and produces detailed findings. These findings guide the generation of reproducible 
+dataset variants, which are evaluated a nd ranked using VRS. The Pre-training Handoff then verifies 
+the selected data, features, recipe and validation requirements before Multi -Model Training                 
+begins.Every training execution is stored independently, and Model Impact Analysis determines 
+whether dataset interventions result in meaningful changes in predictive performance.                               
+Reproducibility Engineering preserves the complete evidence chain, while the Study Summary and 
+AI-assisted explanations make the results accessible for inspection and reporting. 
+The complete FedRepro lifecycle is therefore: 
+ML Study and Dataset Evidence → Versioning and Fingerprinting → Semantic Change Analysis → 
+Dataset Profiling → Deterministic Diagnosis → Variant Generation and Ranking → Pre -training 
+Handoff → Multi -Model Training → Model Impact Analysis → Reproducibility Engineering → 
+Study Summary 
+This integrated approach transforms dataset preparation from a collection of disconnected activities 
+into a traceable, measurable and reproducible machine learning lifecycle. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGE 31 =====
+ 
+20 
+ 
+CHAPTER 6 
+SYSTEM ARCHITECTURE 
+6.1 THREE-TIER ARCHITECTURE: 
+The proposed system follows a Three-Tier Layered Architecture consisting of the Presenta-
+tion Layer, Application Layer, and Data/Persistence Layer. This architecture separates user-interface  
+operations, application processing, and data storage into independent layers. Communication  
+between the Presentation and Application Layers is performed through REST APIs, while the Ap-
+plication Layer interacts with the Data/Persistence Layer to store and retrieve datasets, analytical 
+results, experiments, and reproducibility records. This separat ion improves maintainability, scala-
+bility, security, traceability, and system development. 
+6.1.1 PRESENTATION LAYER 
+The Presentation Layer is developed using React.js 18 and plain CSS and operates on port 
+3000. It provides the user interface for study creation, dataset registration, dataset analysis,  
+diagnosis, variant generation, pre -training verification, multi -model training, experiment  
+comparison, and result visualization. It collects user input and communicates with the Application 
+Layer through REST API requests. 
+ 
+6.1.2 APPLICATION LAYER 
+The Application Layer is implemented using FastAPI and Uvicorn  and operates on port 
+8000. It contains the core business and analytical logic of the system, including dataset versioning, 
+fingerprint generation, SCM and DSI computation, dataset profiling, MLRS and LRS diagnosis, 
+variant generation, VRS ranking, pre-training handoff, multi-model training, model-impact analysis, 
+reproducibility processing, and AI-assisted insights. 
+ 
+6.1.3 DATA/PERSISTENCE LAYER 
+The Data/Persistence Layer uses PostgreSQL and file -system storage. It stores ML study 
+information, dataset metadata, dataset versions, fingerprints, lineage records, analytical results, gen-
+erated variants, transformation recipes, experiment configurations, trained model artefacts, evalua-
+tion metrics, and reproducibility evidence. 
+ 
+
+===== PAGE 32 =====
+ 
+21 
+ 
+Layer Techology Port Responsibility 
+Tier 1 – Presentation React.js 18 + plain 
+CSS 
+3000 UI rendering, user input collection, 
+dataset   upload, API calls, interactive 
+visualization of dataset analytics, 
+variants, and model results. 
+Tier 2 – Application FastAPI + Uvicorn 8000 Dataset analytics, SCM/DSI compu-
+tation, MLRS/LRS diagnosis, variant 
+generation, model training, impact 
+analysis and reproducibility pro-
+cessing 
+Tier 3 – Data / Persis-
+tence 
+PostgreSQL +  
+Dataset/Model Arti-
+facts 
+File 
+System  
+Storage of datasets, metadata,  
+fingerprints, variants, experiments, 
+models, metrics and reproducibility 
+evidence 
+ 
+ 
+ 
+Figure 6.1: Overall System Architecture 
+Figure 6.1 illustrates the overall architecture of the proposed framework, covering dataset analysis, model 
+experimentation, AI-assisted insights, and reproducibility engineering. 
+
+
+===== PAGE 33 =====
+ 
+22 
+ 
+6.2 REACT.JS FRONTEND ARCHITECTURE 
+The frontend is implemented using React.js 18 with plain CSS and follows a modern dark -
+themed user interface. The application is designed as a Single-Page Application (SPA) with client-
+side  routing, enabling users to navigate between different modules without requiring complete page                
+reloads. The frontend is organized into modular React components representing the major stages of 
+the ML lifecycle, including ML Study Creation and Dataset Registration, Versioning and  
+Fingerprinting, Semantic Change Analysis, Dataset Profiling, Diagnosis, Variant Generation,  
+Pre-Training Handoff, Multi -Model Training, Experiment History, Model Impact Analysis,  
+Reproducibility Engineering, and Study Summary. Shared navigation and reusable UI components 
+maintain consistency across the application, while centralized API utility functions manage               
+communication with the FastAPI backend through REST API requests. 
+6.2.1 Page Components 
+StudyCreation.js: Provides the entry point for creating a machine learning study and reg-
+istering dataset evidence. The component collects the study name, target column, task type (classi-
+fication/regression), dataset source, owner, collection details, and contextual notes. Dataset evi-
+dence such as source information and checksum is registered together with the study, establishing 
+the initial traceable record used throughout the dataset lifecycle. 
+ 
+Figure 6.2 ML Studies Section 1 
+Figure 6.2 shows the ML Studies page, where users define the study identity, description, dataset domain, 
+and machine learning task. The protocol preview summarizes the study configuration, research objective, 
+and reproducibility controls within an auditable research workspace. 
+
+
+===== PAGE 34 =====
+ 
+23 
+ 
+ 
+Figure 6.3 ML Studies Section 2  
+Figure 6.2 shows the ML Studies page, where users define the study identity, description, dataset domain, 
+and machine learning task. The protocol preview summarizes the study configuration, research objective, 
+and reproducibility controls within an auditable research workspace. 
+ 
+VersionsAndFingerprints.js: Displays all registered dataset versions and their parent -child  
+lineage. For every version, the component presents the unique version identifier, dataset dimensions, 
+file fingerprint, schema fingerprint, metadata fingerprint, and combined fingerprint generated using 
+SHA-256-based hashing. It also highlights concise cha nges between versions, allowing users to 
+verify dataset identity and trace dataset evolution. 
+SemanticChangeAnalysis.js: Provides the semantic dataset comparison interface for analyzing 
+changes between a selected dataset version and its parent version. The page presents the Semantic 
+Change Magnitude (SCM) and Distribution Shift Index (DSI) together with component -level  
+contributions from schema changes, row -content changes, missingness variation, and categorical -
+structure changes. The visual summary helps distinguish structural dataset modifications from 
+changes in the underlying data distribution. 
+
+
+===== PAGE 35 =====
+ 
+24 
+ 
+ 
+Figure 6.4 Dataset Registration Page 
+Figure 6.4 shows the Dataset Evidence Registration page, where users upload a CSV dataset and document 
+its name, role, source, collection period, known limitations, and version notes. The current registry  
+summarizes the number of datasets, registrations, versions, and the dimensions of the latest dataset. 
+ 
+DatasetProfiling.js: Presents a detailed statistical profile of the selected dataset version before 
+model training. The component displays dataset dimensions, data types, missing-value percentages, 
+duplicate records, target distribution, class imbalance, numerical distributions, correlations, outliers, 
+leakage indicators, and applicable drift checks. Profiling results are organized into interactive cards 
+and tables to provide the evidence required by the diagnosis module. 
+Diagnosis.js: Converts dataset profiling results into structured machine -learning quality findings. 
+The component displays the ML Readiness Score (MLRS) and Leakage Risk Score (LRS) along 
+with identified issues such as missing values, duplicate records, class imbalance, outliers, excessive 
+correlations, potential leakage columns, and split -sensitive grou ping concerns. Each finding  
+includes its severity, category, threshold, evidence, and recommended corrective action, while 
+passed checks are retained to provide a complete audit of dataset quality. 
+VariantGenerator.js: Generates reproducible dataset variants from the issues identified during  
+diagnosis. Users can apply recommended or manually selected preprocessing recipes including 
+missing-value imputation, duplicate removal, imbalance handling, outlier treatment, categorical  
+encoding, leakage -column removal, and feature -engineering operations. Each generated variant 
+stores its transformation recipe and receives a Variant Readiness Score (VRS) so that the effect of 
+preprocessing interventions can be compared before training. 
+
+
+===== PAGE 36 =====
+ 
+25 
+ 
+ 
+Figure 6.5 Multi-Model Training Results Page 
+Figure 6.5 shows the Multi-Model Training Results page, where users can view previous experiment runs 
+and compare the performance of multiple machine learning models. The model leaderboard ranks the trained 
+models using the primary evaluation metric and presents their training time, prediction latency, and memory 
+usage. 
+ 
+ 
+Figure 6.6 Multi-Model Summary Section 
+Figure 6.6 shows the Multi-Model Summary Section , The model leaderboard ranks the trained models using 
+the primary evaluation metric and presents their training time, prediction latency, and memory usage. 
+  
+
+
+===== PAGE 37 =====
+ 
+26 
+ 
+ 
+PreTrainingHandoff.js: Acts as the validation checkpoint between dataset preparation and model 
+experimentation. The component verifies dataset identity, target selection, feature scope, diagnosis 
+findings, and the selected preprocessing recipe before training. It also records t he validation  
+protocol, random seed, grouping requirements, split -sensitive preprocessing rules, and evidence 
+hash, ensuring that learned preprocessing operations are fitted only within the appropriate training 
+split. 
+MultiModelTraining.js: Provides the model experimentation interface for training multiple  
+machine-learning algorithms under a common validation protocol. The component applies the  
+frozen handoff configuration across the model zoo and records model parameters, validation  
+metrics, training information, dataset version, variant, preprocessing recipe, and random seed.  
+Performance measures such as Accuracy, Precision, Recall, F1 -score, and AUC-ROC for classifi-
+cation studies are displayed side by side to support consistent model comparison. 
+ 
+Figure 6.7 Multi-Model Training Metrics Section 
+Figure 6.7 shows the Multi-Model Training Metrics Section, where users can view the mo del metrics and 
+check which model is best based on each metric and the model leaderboard ranks the trained models using 
+the primary evaluation metric and presents their training time, prediction latency, and memory usage. 
+ 
+ 
+ 
+ 
+
+
+===== PAGE 38 =====
+ 
+27 
+ 
+ExperimentHistory.js: Maintains the complete history of multi -model training experiments  
+performed within a study. Every experiment run is stored independently with its run identifier, 
+timestamp, dataset version, selected variant, validation configuration, models evaluated,  
+parameters, and resulting metrics. Users can reopen previous runs and compare them without over-
+writing earlier experimental evidence. 
+ModelImpactAnalysis.js: Analyzes how dataset evolution and preprocessing interventions  
+influence downstream model performance. The component compares model results across original 
+dataset versions and generated variants and relates performance changes to SCM, DSI, MLRS, LRS, 
+and VRS measurements. This allows users to determine whether improv ements in dataset quality 
+correspond to measurable changes in model behavior. 
+ReproducibilityEngine.js: Consolidates the evidence required to reproduce a completed  
+machine-learning experiment. It records the dataset fingerprint, lineage, preprocessing recipe,  
+selected features and target, validation protocol, random seed, model configuration, evaluation  
+metrics, environment information, and experiment identifiers. A reproducibility bundle is generated 
+so that the exact dataset-to-model experiment can be traced and reconstructed. 
+StudySummary.js: Provides a consolidated dashboard for the complete machine -learning study. 
+The page combines study metadata, dataset evidence, version lineage, fingerprints, SCM and DSI 
+results, profiling statistics, MLRS and LRS diagnosis findings, generated variants and VRS values, 
+pre-training handoff information, experiment history, model comparisons, and reproducibility  
+evidence. The dashboard acts as the final audit view of the study and supports exporting the  
+accumulated lifecycle evidence as a structured report. 
+  
+
+===== PAGE 39 =====
+ 
+28 
+ 
+6.3 FASTAPI BACKEND ARCHITECTURE 
+The backend of the proposed framework is implemented using FastAPI with the Uvicorn ASGI 
+server. It provides REST API services for ML study management, dataset registration, versioning, 
+fingerprinting, semantic change analysis, dataset profiling, diagnosis, variant generation, pre-train-
+ing handoff, multi -model training, experiment tracking, and reproducibility engineering. The 
+backend acts as the central processing layer between the React frontend and the persistence layer. 
+6.3.1 Study and Dataset Management 
+The study management module creates and maintains individual ML studies. Each study 
+records the study name, target column, task type, dataset source, owner, and contextual information. 
+Dataset Evidence Registration associates uploaded datasets with their corre sponding study and 
+maintains source information, collection details, checksums, and other evidence required for trace-
+ability. 
+6.3.2 Versioning and Fingerprinting 
+A Each registered dataset is assigned a unique version and connected to its parent version 
+through dataset lineage. The framework computes file, schema, metadata, and combined  
+fingerprints using deterministic hashing. These fingerprints provide dataset identity verification 
+and allow changes between successive dataset versions to be traced. 
+Figure 6.8 Versioning & Fingerprinting Page 
+Figure 6.8 shows the Versioning and Fingerprinting page, where dataset versions are tracked using unique 
+version identifiers, parent-child lineage, and SHA -256-based fingerprints. The page displays file, schema, 
+metadata, and combined fingerprints to verify dataset identity and trace changes across dataset versions. 
+
+
+===== PAGE 40 =====
+ 
+29 
+ 
+6.3.3 Semantic Change Analysis 
+Semantic Change Analysis evaluates how a dataset has changed relative to its parent version. 
+The module computes Semantic Change Magnitude (SCM) to quantify the overall magnitude of 
+dataset modification and Distribution Shift Index (DSI) to measure changes in the underlying data 
+distribution. Schema, row content, missingness, and categorical structure are considered during the 
+analysis. 
+ 
+Figure 6.9 Semantic Change Analysis Page 
+Figure 6.9 shows the Semantic Change Analysis page, where changes between dataset versions are evaluated 
+using Semantic Change Magnitude (SCM) and Distribution Shift Index (DSI). SCM measures the overall 
+magnitude of dataset change across schema, row content, missingness, and categorical structure, while DSI 
+measures the shift in feature distributions between versions. These metrics help identify and quantify              
+meaningful dataset evolution. 
+6.3.4 Dataset Profiling and Diagnosis 
+Dataset profiling performs quality analysis before model training by examining dimensions, 
+data types, missing values, duplicate records, class distribution, correlations, outliers, leakage indi-
+cators, and other relevant characteristics. The Diagnosis modu le converts these observations into 
+structured findings and computes the ML Readiness Score (MLRS) and Leakage Risk Score (LRS). 
+The resulting issues and recommendations are used by the Variant Generator. 
+  
+
+
+===== PAGE 41 =====
+ 
+30 
+ 
+6.3.5 Variant Generation 
+The Variant Generator creates reproducible dataset alternatives based on diagnosis findings.           
+Operations include missing -value imputation, duplicate removal, imbalance treatment, outlier            
+handling, categorical encoding, leakage -column removal, and applicable feature -engineering             
+transformations. Every generated variant retains its preprocessing recipe and is evaluated using the 
+Variant Readiness Score (VRS). 
+6.3.5 Pre-Training Handoff 
+The Pre-Training Handoff validates the selected dataset version and variant before model                      
+experimentation. It verifies dataset identity, target and feature scope, diagnosis findings,                  
+preprocessing recipe, validation protocol, random seed, and grouping requirements. A handoff                 
+evidence record is maintained to ensure that the same experimental configuration can be reproduced 
+during subsequent model training 
+6.4 DATA AND PERSISTENCE LAYER 
+The persistence layer stores the information generated throughout the dataset and model 
+lifecycle. PostgreSQL maintains structured information including studies, dataset metadata, ver-
+sions, lineage, fingerprints, analytical scores, diagnosis findings, vari ant information, experiment 
+configurations, and evaluation results. Dataset files, generated variants, model artifacts, and repro-
+ducibility files are maintained separately as persistent file-system artifacts. 
+Stored Information Description 
+ML Studies Study metadata, target, task type and contextual information 
+Dataset Versions Version identifiers, parent relationships and dataset metadata 
+Fingerprints File, schema, metadata and combined fingerprints 
+
+===== PAGE 42 =====
+ 
+31 
+ 
+Stored Information Description 
+Dataset Analytics SCM, DSI and profiling results 
+Diagnosis MLRS, LRS, identified issues and recommendations 
+Variants Generated datasets, preprocessing recipes and VRS results 
+Training Experiments Model configurations, validation protocols and evaluation metrics 
+Reproducibility  
+Records 
+Seeds, fingerprints, recipes, environment and experiment evidence 
+ 
+6.5 MULTI-MODEL TRAINING AND EXPERIMENTATION 
+The Multi-Model Training module evaluates multiple machine learning algorithms under a 
+common experimental protocol. Training uses the dataset version or generated variant selected  
+during the pre -training handoff. The same validation strategy, feature scope, preprocessing rules, 
+and random seed are maintained across models to support consistent comparison. Classification 
+experiments record metrics such as Accuracy, Precision, Recall,  F1-score, and AUC-ROC, while 
+appropriate regression metrics can be used for regression studies. 
+Each execution is maintained as an independent experiment run rather than replacing  
+previous results. The experiment record stores the dataset version, selected variant, preprocessing 
+recipe, validation configuration, model parameters, evaluation metrics, and execution information. 
+This allows users to review previous runs and analyze how  dataset changes and preprocessing in-
+terventions influence model performance. 
+ 
+
+===== PAGE 43 =====
+ 
+32 
+ 
+Stage Input Output 
+Handoff Validation Selected version/variant Verified training configuration 
+Data Preparation Dataset + recipe Training-ready features 
+Validation Setup Protocol + seed Common validation configuration 
+ 
+Model Training Prepared dataset Trained model results 
+Model Evaluation Predictions + actual values Evaluation metrics 
+Experiment Logging Configuration + metrics Stored experiment run 
+Impact Analysis Multiple experiment results Dataset-to-model performance  
+comparison 
+Reproducibility  
+Processing 
+Complete experiment evidence Reproducibility record/bundle 
+6.6 REPRODUCIBILITY ENGINEERING  
+The Reproducibility Engine consolidates the evidence required to reconstruct a machine 
+learning experiment. It records the dataset version and fingerprint, target and feature scope,  
+preprocessing recipe, validation protocol, random seed, model configuration, evaluation results, and 
+relevant    environment information. These records establish a traceable connection between the 
+original   dataset, dataset interventions, and resulting model experiment.Multiple experiment runs 
+remain  independently accessible through the study, enabling previous configurations and results to 
+be reviewed without overwriting existing evidence. The Study Summary combines these records 
+with dataset analytics and model results to provide a consolidated lifecycle view. 
+  
+
+===== PAGE 44 =====
+ 
+33 
+ 
+6.7 COMPONENT INTERACTION FLOW 
+The component interaction begins when a user creates an ML study and registers a dataset through 
+the React frontend. The request is transmitted to the FastAPI  backend, where dataset evidence is 
+recorded and the dataset is assigned a version and fingerprints. Semantic Change Analysis computes 
+SCM and DSI when version comparison is applicable, after which Dataset Profiling and Diagnosis 
+generate quality findings,  MLRS, and LRS. The Variant Generator uses these findings to create 
+reproducible preprocessing alternatives and calculate VRS. The selected dataset or variant then 
+passes through the Pre-Training Handoff, where its training configuration is verified. Multi-Model 
+Training executes the experiment using the frozen configuration and stores the resulting evaluation 
+metrics. Finally, model impact analysis and the Reproducibility Engine connect dataset changes, 
+preprocessing interventions, and model results into a traceable experiment record. 
+Component Interaction Sequence: 
+User → React Frontend: Creates an ML study, uploads a dataset, and selects lifecycle operations. 
+React Frontend → FastAPI Backend:  Sends REST API requests containing study, dataset,            
+version, and experiment information. 
+FastAPI → Versioning and Fingerprinting:  Registers the dataset version, lineage, and                    
+deterministic fingerprints. 
+FastAPI → Semantic Analysis:  Computes SCM and DSI for applicable dataset -version              
+comparisons. 
+FastAPI → Profiling and Diagnosis: Profiles dataset quality and computes MLRS and LRS with 
+structured findings. 
+FastAPI → Variant Generator: Generates reproducible dataset variants and computes VRS. 
+FastAPI → Multi -Model Training:  Executes models under the common experimental                  
+configuration and records evaluation metrics. 
+FastAPI → Reproducibility Engine:  Stores dataset, preprocessing, validation, model, and              
+experiment evidence. 
+FastAPI → React Frontend:  Returns analytical results, variants, model results, experiment                 
+history, and reproducibility information for visualization. 
+ 
+
+===== PAGE 45 =====
+ 
+34 
+ 
+CHAPTER 7 
+METHODOLOGY 
+7.1 OVERVIEW 
+The proposed framework follows a structured data -centric MLOps methodology in which 
+datasets are continuously registered, versioned, analyzed, diagnosed, improved, and evaluated 
+through  controlled machine learning experiments. The methodology emphasizes dataset  
+traceability and  reproducibility by maintaining evidence from the initial dataset registration through 
+preprocessing intervention and model evaluation. The major stages are ML Study Creation and  
+Dataset Evidence Registration, Versioning and Fingerprinting, Semantic Change Analysis, Dataset 
+Profiling, Dataset Diagnosis, Variant Generation, Pre -Training Handoff, Multi -Model Training, 
+Model Impact   Analysis, and Reproducibility Engineering. Each stage produces structured outputs 
+that are consumed by subsequent stages, establishing a traceable dataset-to-model lifecycle. 
+7.2 DATA COLLECTION AND DATASET ANALYSIS 
+An ML Study acts as the primary workspace for managing a machine learning lifecycle. 
+During study creation, the user specifies the study name, target column, task type, dataset source, 
+owner, and contextual information. The task type identifies whether the  experiment is a  
+classification or regression problem and determines the applicable downstream evaluation  
+procedures.When a dataset is uploaded, the framework registers supporting evidence including its 
+source information, collection details, file metadata, dimensions, target configuration, and  
+checksum. This creates an initial evidence record before analytical or preprocessing operations are 
+performed. Dataset  evidence remains associated with the corresponding study and version through-
+out the lifecycle. 
+Evidence Purpose 
+Study Name Identifies the ML study 
+Target Column Defines the prediction target 
+ 
+Task Type Specifies classification or regression 
+Dataset Source Records dataset origin 
+
+===== PAGE 46 =====
+ 
+35 
+ 
+Evidence Purpose 
+Owner Records dataset responsibility 
+Collection Information Maintains acquisition context 
+Checksum Supports file integrity verification 
+Context Notes Provides additional dataset information 
+ 
+7.3 DATASET VERSIONING AND FINGERPRINTING 
+Dataset Versioning maintains the evolution of datasets within an ML study. Every registered 
+dataset receives a unique version identifier and, where applicable, a parent -version reference. The 
+resulting parent-child relationships establish dataset lineage and allow the framework to trace how 
+a dataset evolves over time. 
+The framework generates multiple deterministic fingerprints for each dataset. The file fin-
+gerprint represents file-level identity, the schema fingerprint represents structural information such 
+as   column names and data types, and the metadata fingerprint represents relevant dataset metadata. 
+These components are combined into a combined fingerprint representing the registered dataset 
+version. 
+Cryptographic hashing based on SHA-256 is used to generate deterministic fingerprints. If 
+the   underlying fingerprinted content changes, the resulting hash changes, enabling dataset identity 
+and integrity verification. 
+Fingerprint Purpose 
+File Fingerprint Verifies file-level identity 
+Schema Fingerprint Detects structural changes 
+ 
+Metadata Fingerprint Tracks metadata changes 
+Combined Fingerprint Represents overall version identity 
+ 
+
+===== PAGE 47 =====
+ 
+36 
+ 
+7.4 SEMANTIC CHANGE ANALYSIS 
+Semantic Change Analysis determines how significantly a dataset version differs from its 
+parent rather than relying only on file -level differences. Two primary metrics are used: Semantic 
+Change Magnitude (SCM) and Distribution Shift Index (DSI). 
+Semantic Change Magnitude (SCM) 
+SCM represents the overall magnitude of meaningful change between two dataset versions. 
+The computation considers four major components: schema change, row -content change,  
+missingness change, and categorical-structure change. 
+The weighted SCM is expressed as: 
+SCM = 0.30(Schema Change) + 0.35(Row Content Change) + 0.20(Missingness Change) + 
+0.15(Categorical Structure Change) 
+The resulting value provides a normalized indication of how much the current dataset version has 
+changed relative to its parent. 
+Distribution Shift Index (DSI) 
+DSI measures changes in the statistical distributions of comparable features between dataset 
+versions. Numerical features are evaluated using distribution -sensitive statistical comparisons, 
+while categorical features are evaluated by comparing changes in c ategory proportions. Missing -
+value mass and feature applicability are also considered where required. 
+A lower DSI indicates that the distributions remain relatively similar, while increasing  
+values indicate greater distributional change. SCM and DSI therefore provide complementary  
+information: SCM represents the overall magnitude of dataset modification, while DSI focuses on 
+changes in the underlying data distribution. 
+  
+
+===== PAGE 48 =====
+ 
+37 
+ 
+7.5 DATASET PROFILING 
+Dataset Profiling performs systematic analysis of each dataset version before preprocessing               
+intervention or model training. The objective is to convert the raw dataset into measurable quality 
+evidence that can be consumed by the Diagnosis module. 
+The profiling process examines dataset dimensions, feature data types, missing -value per-
+centages, duplicate records, target distribution, class balance, numerical distributions, categorical 
+structures, correlations, outliers, leakage indicators, and applicable drift characteristics. The results 
+are stored with the corresponding dataset version so that profiling evidence remains reproducible. 
+Profile Check Purpose 
+Dimensions Measures rows and columns 
+Data Types Identifies numerical and categorical features 
+ 
+Missingness Measures incomplete observations 
+Duplicates Detects repeated records 
+Target Distribution Evaluates target characteristics 
+Class Balance Detects classification imbalance 
+Correlation Detects strongly related features 
+Outliers Identifies abnormal numerical observations 
+Leakage Signals Detects potentially unsafe predictors 
+ 
+
+===== PAGE 49 =====
+ 
+38 
+ 
+7.6 DATASET DIAGNOSIS 
+The Diagnosis module transforms profiling evidence into structured machine learning qual-
+ity findings. Instead of only displaying statistical summaries, it determines whether identified da-
+taset characteristics may affect downstream model development. 
+Two primary diagnostic metrics are computed: ML Readiness Score (MLRS) and Leakage Risk 
+Score (LRS). 
+ 
+Figure 7.1 Dataset Diagnosis Page 
+Figure 7.1 shows the Dataset Diagnosis page, where dataset quality and leakage risks are evaluated using the 
+ML Readiness Score (MLRS) and Leakage Risk Score (LRS). MLRS measures data -quality risks such as 
+missing values, duplicates, imbalance, outliers, and correlations, while LRS measures potential target leak-
+age and split contamination. Lower scores indicate lower identified risk and better readiness for subsequent 
+processing. 
+ML Readiness Score (MLRS) 
+MLRS represents the level of data-quality risk that should be addressed before model train-
+ing. It aggregates relevant problems such as missing values, duplicate records, class imbalance, 
+outliers, excessive correlations, and applicable distributional issues. 
+The score is derived using weighted diagnostic components so that issues with greater potential 
+impact contribute more strongly to the final value. In the implemented interpretation, lower MLRS 
+
+
+===== PAGE 50 =====
+ 
+39 
+ 
+values represent lower readiness risk, while higher values indicate that additional dataset interven-
+tion may be required. 
+Leakage Risk Score (LRS) 
+LRS evaluates the possibility that dataset features may expose information that should not 
+legitimately be available when making predictions. The diagnosis examines factors including target 
+correlation, target-name similarity, post-outcome variables, split contamination, and other applica-
+ble leakage indicators. 
+A lower LRS represents lower detected leakage risk, while increasing values indicate that 
+potentially unsafe features or split conditions require investigation. 
+Each diagnosis finding records its category, severity, evidence, threshold, recommendation, 
+and status. Passed checks are also maintained so that the diagnosis represents both detected prob-
+lems and successfully validated dataset characteristics. 
+ 
+Figure 7.2 Dataset Quality Issues Section 
+Figure 7.2 shows the Dataset quality issues section, where dataset quality and leakage risks are evaluated 
+using the ML Readiness Score (MLRS) and Leakage Risk Score (LRS). MLRS measures data-quality risks 
+such as missing values, duplicates, imbalance, outliers, and correlations, while LRS measures potential target 
+leakage and split contamination. Lower scores indicate lower identified risk and better readiness for subse-
+quent processing. 
+
+
+===== PAGE 51 =====
+ 
+40 
+ 
+7.7 DATASET V ARIANT GENERATION 
+The Variant Generator converts diagnosis findings into reproducible dataset improvement                        
+experiments. Rather than modifying the original dataset directly, the framework creates independent 
+dataset variants so that the effect of each preprocessing strategy can be measured and                            
+compared.Supported interventions include missing -value imputation, duplicate removal,                    
+class-imbalance treatment, outlier handling, categorical encoding, leakage -column removal, and    
+applicable feature-engineering operations. Variants may be generated using predefined recipes or 
+user-selected combinations of transformations.Every variant retains the original dataset version, 
+transformation sequence, parameters, resulting dataset characteristics, and corresponding evidence. 
+This ensures that the preprocessing process can be reproduced rather than existing only as an un-
+documented transformed file. 
+Variant Readiness Score (VRS) 
+The Variant Readiness Score (VRS) evaluates a generated variant after the selected prepro-
+cessing interventions have been applied. It considers whether diagnosed risks have been reduced 
+while maintaining the validity and usability of the dataset. 
+ 
+Figure 7.3 Variant Generator Page 
+Figure 7.3 shows the Variant Generator page, where dataset variants are created from diagnosis findings 
+using reproducible preprocessing recipes and evaluated using the Variant Readiness Score (VRS). 
+
+
+===== PAGE 52 =====
+ 
+41 
+ 
+7.8 PRE-TRAINING HANDOFF 
+The Pre-Training Handoff acts as the boundary between data-centric preparation and model  
+experimentation. Its purpose is to freeze the information required to perform a controlled and  
+reproducible training experiment. 
+The handoff verifies the selected dataset identity, fingerprint, target, feature scope, diagnosis 
+state, and preprocessing recipe. It then records the validation protocol, random seed, grouping  
+requirements, and applicable split constraints. 
+Learned preprocessing operations such as imputation, encoding, scaling, or resampling must 
+be fitted using the appropriate training portion rather than the complete dataset. This prevents  
+evaluation information from influencing training transformations. 
+The resulting handoff evidence provides a fixed experimental specification that is passed to 
+the Multi-Model Training module. 
+ 
+7.9 MULTI-MODEL TRAINING 
+The Multi-Model Training module evaluates multiple machine learning algorithms using a 
+common validation protocol. The selected dataset version or generated variant, target, feature scope,  
+preprocessing recipe, validation strategy, and random seed originate from the pre-training handoff. 
+For classification studies, model performance can be evaluated using metrics such as Accu-
+racy, Precision, Recall, F1-score, and AUC-ROC. Regression studies use corresponding regression  
+metrics supported by the experimental configuration. 
+Each execution is stored as an independent experiment run. The experiment record contains 
+the selected dataset version, variant, validation protocol, preprocessing configuration, model  
+parameters, evaluation results, and execution information. Previous experiments remain available 
+rather than being overwritten by subsequent training runs. 
+Metric Interpretation 
+Accuracy Overall proportion of correct classifications 
+Precision Correct positive predictions among predicted positives 
+
+===== PAGE 53 =====
+ 
+42 
+ 
+Metric Interpretation 
+Recall Correctly identified positive observations 
+F1 Score Harmonic balance between precision and recall 
+AUC-ROC Ability to discriminate classes across thresholds 
+ 
+7.10 PERFORMANCE RESULTS 
+Model Impact Analysis connects changes in dataset quality with changes in downstream 
+model performance. Instead of evaluating model metrics independently, the framework compares  
+experiments performed using different dataset versions and generated variants. 
+SCM and DSI provide information about how the dataset changed, while MLRS and LRS 
+represent diagnosed dataset risks. VRS describes the readiness of generated variants, and model 
+evaluation metrics represent the downstream experimental outcome. 
+The combined analysis enables the framework to examine whether a preprocessing inter-
+vention reduced identified dataset risks and whether the resulting variant produced measurable dif-
+ferences in model performance. This establishes a traceable relationship b etween dataset change,  
+data-quality intervention, and model outcome. 
+7.11 REPRODUCIBILITY ENGINEERING 
+The Reproducibility Engine records the information required to reconstruct a completed  
+experiment. The framework maintains the dataset version and fingerprint, target and feature  
+configuration, preprocessing recipe, validation protocol, random seed, model configuration,  
+evaluation metrics, and relevant environment information. 
+A reproducibility record connects these elements with the corresponding study and experi-
+ment run. Consequently, the system can determine which dataset, transformations, configuration, 
+and model settings produced a particular experimental result. 
+  
+
+===== PAGE 54 =====
+ 
+43 
+ 
+7.12 AI-ASSISTED INSIGHTS 
+The AI-assisted insight module provides human-readable interpretation of the deterministic  
+analytical results generated by the framework. It can summarize important dataset changes, diag-
+nosis findings, variant characteristics, and experiment outcomes to assist users in understanding the 
+lifecycle evidence. 
+The AI component operates as an interpretation layer and does not modify the deterministic  
+computation of SCM, DSI, MLRS, LRS, VRS, fingerprints, or model evaluation metrics. This  
+separation ensures that core analytical results remain reproducible while AI-generated explanations 
+provide additional contextual support. 
+7.13 STUDY SUMMARY AND LIFECYCLE OUTPUT 
+The Study Summary consolidates the complete evidence generated for an ML study. It pre-
+sents study metadata, registered dataset versions, lineage and fingerprints, SCM and DSI analysis,  
+profiling results, MLRS and LRS diagnosis, generated variants and VRS values, pre -training 
+handoff configurations, experiment history, model evaluation results, model impact analysis, and 
+reproducibility evidence.The resulting lifecycle record provides a u nified view of how the dataset 
+evolved, which quality issues were identified, which preprocessing interventions were applied, and 
+how those interventions influenced subsequent machine learning experiments. 
+ 
+  
+
+===== PAGE 55 =====
+ 
+44 
+ 
+CHAPTER 8 
+CONCLUSION 
+8.1 CONCLUSION 
+This project developed an intelligent data -centric MLOps framework integrating dataset 
+lifecycle management, evolution analysis, diagnosis, preprocessing, model experimentation, and 
+reproducibility. Dataset identity and traceability are maintained using ev idence registration,  
+SHA-256 fingerprints, version identifiers, and lineage. 
+SCM and DSI measure semantic and distributional changes between dataset versions.  
+Dataset profiling identifies missing values, duplicates, imbalance, outliers, drift, and leakage  
+indicators, which are summarized using MLRS and LRS. Diagnosis -driven dataset variants are  
+generated and ranked using VRS without replacing the original dataset. 
+The Pre -training Handoff verifies the dataset, target, features, preprocessing recipe,  
+validation protocol, and split-safety requirements. Multi-Model Training evaluates original and im-
+proved datasets under a common protocol, while Model Impact Analysis determines whether dataset 
+improvements enhance model performance. Reproducibility is sup ported by preserving finger-
+prints, analytical scores, transformation recipes, experiment configurations, evaluation metrics, and 
+model artefacts. Thus, the framework establishes a traceable connection between dataset evolution, 
+improvement, model outcomes, and reproducibility. 
+8.2 FUTURE WORK 
+Phase II will extend the framework through Federated Learning, enabling multiple decentralized 
+clients to collaboratively train models without sharing their raw datasets. SCM, DSI, MLRS, and 
+LRS will be extended to evaluate dataset differences, readiness, leakage, and distribution shifts 
+across participating clients.Future enhancements will include secure model aggregation, local and 
+global model evaluation, privacy-preserving collaboration, and distributed reproducibility tracking. 
+Client fingerprints, local configurations, aggregation rounds, global model versions, and evaluation 
+evidence will be preserved. AI -assisted insights will also be extended to explain client  
+heterogeneity, federated training behaviour, and global model outcomes using deterministic  
+analytical evidence. 
+ 
+ 
+
+===== PAGE 56 =====
+ 
+45 
+ 
+SRI KRISHNA COLLEGE OF TECHNOLOGY  
+(An Autonomous Institution)  
+(Approved by AICTE and Affiliated to Anna University, Chennai)  
+Accredited by NAAC with ‘A’ Grade  
+Coimbatore – 641 042  
+ 
+SUSTAINABLE DEVELOPMENT GOALS (SDG) MAPPING 
+TThe Sustainable Development Goals are 17 global goals established by the United Nations General 
+Assembly in 2015 to achieve a better and more sustainable future by 2030. The proposed data-centric 
+MLOps framework primarily supports SDG 9, with secondary contributions to SDG 4 and SDG 17. 
+Questions Answer 
+Which SDGs does the project directly           
+address? 
+SDG 9 – Industry, Innovation and Infrastructure  
+(primary); SDG 4 – Quality Education and SDG 17 
+– Partnerships for the Goals (secondary). 
+What strategies or actions are being im-
+plemented to achieve these goals? 
+The project develops an intelligent MLOps frame-
+work for dataset versioning, semantic -change analy-
+sis, quality and leakage diagnosis, reproducible vari-
+ant generation, multi -model evaluation, and experi-
+ment reproducibility. 
+How is progress measured and reported in 
+relation to the SDGs? 
+Progress is evaluated through SCM, DSI, MLRS, 
+LRS, VRS, model evaluation metrics, dataset im-
+provement results, and reproducibility evidence gen-
+erated by the framework. 
+How were these goals identified as rele-
+vant to the project’s objectives? 
+SDG 9 is relevant because the project develops inno-
+vative and reliable machine -learning infrastructure. 
+SDG 4 is supported by improving practical knowledge 
+of data -centric AI, MLOps , and reproducible engi-
+neering. SDG 17 is supported through the frame-
+work’s future potential for collaborative and federated 
+machine learning. 
+Are there any partnerships or collabora-
+tions in place to enhance this impact? 
+The project supports collaboration among data scien-
+tists and researchers through a unified MLOps work-
+flow. Although no external partnerships exist, it ena-
+bles traceable dataset management and reproducible 
+experimentation. 
+
+
+===== PAGE 57 =====
+ 
+46 
+ 
+ 
+CHAPTER 9 
+APPENDIX 1 
+BASE PAPER 
+From Data to Decision: Data -Centric Infrastructure for Reproducible ML in Collaborative 
+eScience 
+The base paper titled “From Data to Decision: Data -Centric Infrastructure for Reproducible 
+ML in Collaborative eScience” was authored by Zhiwei Li, Carl Kesselman, Tran Huy Nguyen, 
+Benjamin Yixing Xu, Kyle Bolo and Kimberley Yu. It was published in the 2025 IEEE Interna-
+tional Conference on eScience (eScience). 
+The paper addresses the reproducibility problems created by fragmented machine -learning work-
+flows. In collaborative scientific projects, datasets, features, code, experiment configurations and 
+model results are often maintained using disconnected tools and  informal processes. This makes it 
+difficult to identify the data used for an experiment, understand how it was transformed, trace the 
+decisions made during development, and reproduce previously obtained results. 
+To overcome these problems, the authors propose a data-centric infrastructure based on the Deriva-
+ML platform and FAIR principles. The framework organizes the machine-learning lifecycle around 
+six structured artefacts: Dataset, Feature, Workflow, Execution, Asset and Controlled Vocabu-
+lary. Dataset and Feature artefacts preserve data and derived attributes, Workflow records compu-
+tational procedures, Execution captures individual experiment runs, Asset stores outputs such as 
+models and reports, and Controlled V ocabulary provides consistent t erminology. Relationships 
+among these artefacts maintain provenance and allow the evolution of datasets, processes and ex-
+periments to be traced. 
+The framework supports dataset versioning, feature tracking, workflow execution, experiment doc-
+umentation and collaborative research. It recognizes that machine-learning development is iterative, 
+where model results can lead to changes in features, datasets and experimental decisions. Its effec-
+tiveness is demonstrated through a clinical machine -learning use case involving glaucoma detec-
+tion, showing how data, workflows and decisions can be maintained throughout repeated experi-
+mentation. 
+
+===== PAGE 58 =====
+ 
+47 
+ 
+However, the base paper primarily concentrates on lifecycle management, provenance and repro-
+ducibility. It does not provide detailed quantitative methods for measuring semantic changes, eval-
+uating dataset readiness and leakage risks, generating improved dataset variants or comparing their 
+downstream model impact. 
+The proposed work adopts the paper’s lifecycle-aware and data-centric principles and extends them 
+through SHA-256 dataset fingerprinting, SCM and DSI analysis, MLRS and LRS diagnosis, repro-
+ducible variant generation and VRS ranking, pre-training verification, multi-model evaluation and 
+model-impact analysis. Therefore, the base paper provides the conceptual foundation for maintain-
+ing traceable and reproducible machine-learning experiments, while the proposed framework adds 
+analytical diagnosis and controlled dataset improvement. 
+APPENDIX 2 
+RESEARCH PAPERS 
+The following research papers were reviewed to understand existing approaches in dataset readi-
+ness, data quality, semantic -change analysis, leakage detection, dataset versioning, provenance 
+tracking, MLOps and reproducible machine learning. These studies s upported the identification of 
+the research gap and the design of the proposed framework. A brief description of each significant 
+paper and its relevance is presented below. 
+1. DREAMER: A Computational Framework to Evaluate Readiness of Datasets for Machine 
+Learning 
+Meysam Ahangaran et al. published this paper in BMC Medical Informatics and Decision Making, 
+V olume 24, in 2024. The authors introduced DREAMER, an automated framework that evaluates 
+the readiness of tabular datasets using supervised and unsupervised learning together with measures 
+such as missingness, outliers, correlation and class overlap. The study demonstrated that improving 
+dataset quality before training can enhance machine-learning results. This paper contributed to the 
+design of dataset profiling and the Machine Learning Readiness Risk Score.  
+2. Automated Provenance-Based Screening of ML Data Preparation Pipelines 
+Sebastian Schelter, Shubha Guha and Stefan Grafberger published this paper in Datenbank-Spek-
+trum, V olume 24, in 2024. The paper models data-preparation pipelines as data-flow computations 
+and uses record-level provenance to detect problems such as train -test leakage, distribution shifts 
+
+===== PAGE 59 =====
+ 
+48 
+ 
+and unnormalised features. It also supports the computation of metadata such as fairness measures. 
+This work contributed to the preservation of preprocessing evidence, transformation recipes and 
+dataset lineage.  
+3. Testing the Use of a Large Language Model for Performing Data Quality Assessment 
+Steven MacMaster and Julie Sinistore published this study in The International Journal of Life 
+Cycle Assessment, V olume 30, in 2025. The paper evaluated whether a large language model could 
+assess data quality across temporal, geographical and technological coverage indicators. It demon-
+strated that LLMs can assist with contextual quality assessment but may require prompt refinement 
+to improve reliability. This study supported the use of AI for explaining deterministic analytical 
+findings without allowing it to modify the underlying calculations.  
+4. Machine Learning Operations: Overview, Definition, and Architecture 
+Dominik Kreuzberger, Niklas Kühl and Sebastian Hirschl published this paper in IEEE Access, 
+V olume 11, in 2023. The authors presented a comprehensive definition of MLOps and described its 
+principles, components, roles, workflows and supporting technologies. The study emphasized au-
+tomation, orchestration, versioning, continuous development and e xperiment management. It pro-
+vided the architectural foundation for organizing the proposed system as an integrated machine -
+learning lifecycle platform.  
+5. An Abstract Interpretation-Based Data Leakage Static Analysis 
+Filip Drobnjaković, Pavle Subotić and Caterina Urban presented this paper at the 18th International 
+Symposium on Theoretical Aspects of Software Engineering in 2024. The authors proposed a static-
+analysis method for detecting data leakage before model training and implemented it through the 
+NBLyzer framework. The method was evaluated using 2,111 Jupyter notebooks. This research high-
+lighted the importance of early leakage detection and contributed to the design of LRS and split -
+safe preprocessing controls.  
+6. Mission Reproducibility: An Investigation on Reproducibility Issues in Machine Learning 
+and Information Retrieval Research 
+Moritz Staudinger, Bettina M. J. Kern, Tomasz Miksa, Lukas Arnhold, Peter Knees, Andreas Rauber 
+and Allan Hanbury presented this paper at the 2024 IEEE 20th International Conference on e-Sci-
+ence. The study analysed 45 reproduction reports covering 17 research papers and identified missing 
+
+===== PAGE 60 =====
+ 
+49 
+ 
+code, datasets and experimental information as major reproducibility barriers. Its recommendations 
+supported the preservation of dataset identities, configurations, random seeds, validation settings, 
+software environments and experiment artefacts.  
+7. Data-Centric Artificial Intelligence 
+Johannes Jakubik, Michael Vössing, Niklas Kühl, Jannis Walk and Gerhard Satzger published this 
+paper in Business & Information Systems Engineering, V olume 66, in 2024. The paper defined data-
+centric AI as the systematic design and engineering of data for developing effective AI systems. It 
+explained that ML improvement should involve refining datasets rather than concentrating only on 
+model selection and tuning. This concept formed the foundation for diagnosis -driven dataset im-
+provement and model-impact evaluation.  
+8. Standardised Versioning of Datasets: A FAIR-Compliant Proposal 
+Alba González-Cebrián, Michael Bradford, Adriana E. Chis and Horacio González-Vélez published 
+this paper in Scientific Data, V olume 11, in 2024. The authors proposed a standardized major-minor-
+patch approach for dataset versioning and introduced data-drift measures based on Principal Com-
+ponent Analysis and autoencoders. The approach improves dataset identification, comparison, reuse 
+and compliance with FAIR principles. This paper supported the design of dataset version identifiers, 
+lineage and change analysis.  
+9. A Survey on Dataset Quality in Machine Learning 
+Youdi Gong, Guangzhen Liu, Yunzhi Xue, Rui Li and Lingzhong  Meng published this paper in 
+Information and Software Technology , V olume 162, in 2023. The paper reviewed dataset -quality 
+concepts, risks, dimensions and evaluation measures across the complete dataset lifecycle. It dis-
+cussed issues involving collection, cleaning, preprocessing, bias, fairness and evaluation. This sur-
+vey supported the selection of quality checks for missingness, duplicates, imbalance, outliers, con-
+sistency and other readiness concerns.  
+10. Capturing End-to-End Provenance for Machine Learning Pipelines 
+Marius Schlegel and Kai-Uwe Sattler published this paper in Information Systems, V olume 132, in 
+2025. The paper introduced a W3C PROV -compliant provenance model and the MLflow2PROV 
+tool for capturing relationships among datasets, code, models and experiments using MLflow and 
+
+===== PAGE 61 =====
+ 
+50 
+ 
+Git activities. It supports the querying and analysis of complete pipeline histories. This study con-
+tributed to experiment traceability, connected artefact preservation and reproducibility engineering.  
+APPENDIX 3 
+SOURCE CODE 
+BACKEND 
+import logging 
+from fastapi import APIRouter, Depends, Query 
+from fastapi.responses import FileResponse 
+from starlette.background import BackgroundTask 
+from sqlalchemy.orm import Session 
+from app.api.dependencies import get_current_user 
+from app.core.database import get_db 
+from app.models.entities import User 
+from app.repositories.sqlalchemy import StudyConfigurationRepository 
+from app.schemas.contracts import ( 
+    DashboardRead, 
+    StudyConfigurationCreate, 
+    StudyConfigurationDiff, 
+    StudyConfigurationRead, 
+    StudyCreate, 
+    StudyRead, 
+    StudyUpdate, 
+) 
+from app.services.executive_report_service import ExecutiveReportService 
+from app.services.reporting_service import ReportingService 
+
+===== PAGE 62 =====
+ 
+51 
+ 
+from app.services.study_service import StudyService 
+ 
+logger = logging.getLogger(__name__) 
+router = APIRouter(tags=["studies"]) 
+@router.get("/dashboard", response_model=DashboardRead) 
+def dashboard(db: Session = Depends(get_db), user: User = Depends(get_current_user)): 
+    return ReportingService(db).dashboard(user.id) 
+@router.post("/studies", response_model=StudyRead, status_code=201) 
+def create_study( 
+    payload: StudyCreate, 
+    db: Session = Depends(get_db), 
+    user: User = Depends(get_current_user), 
+): 
+    return StudyService(db).create(user.id, payload) 
+@router.get("/studies", response_model=list[StudyRead]) 
+def list_studies( 
+    search: str | None = Query(None, max_length=120), 
+    ml_task: str | None = Query(None, pattern="^(classification|regression|clustering)$"), 
+    include_configuration: bool = Query( 
+        False, 
+        description="Attach the current configuration to each study in the response", 
+    ), 
+    db: Session = Depends(get_db), 
+    user: User = Depends(get_current_user), 
+): 
+
+===== PAGE 63 =====
+ 
+52 
+ 
+    service = StudyService(db) 
+    studies = service.list(user.id, search, ml_task) 
+    if include_configuration: 
+        repo = StudyConfigurationRepository(db) 
+        for study in studies: 
+            study.current_configuration = repo.current_for_study(study.id) 
+    return studies 
+@router.get("/studies/{study_id}", response_model=StudyRead) 
+def study_detail( 
+    study_id: int, 
+    include_configuration: bool = Query( 
+        False, 
+        description="Attach the current configuration to the response", 
+    ), 
+    db: Session = Depends(get_db), 
+    user: User = Depends(get_current_user), 
+): 
+    service = StudyService(db) 
+    study = service.get_owned(study_id, user.id) 
+    if include_configuration: 
+        study.current_configuration = StudyConfigurationRepository(db).current_for_study(study_id) 
+    return study 
+@router.get("/studies/{study_id}/configuration", response_model=StudyConfigurationRead) 
+def current_study_configuration( 
+    study_id: int, 
+
+===== PAGE 64 =====
+ 
+53 
+ 
+    db: Session = Depends(get_db), 
+    user: User = Depends(get_current_user), 
+): 
+    return StudyService(db).current_configuration(study_id, user.id) 
+@router.get("/studies/{study_id}/configurations", response_model=list[StudyConfigurationRead]) 
+def study_configuration_history( 
+    study_id: int, 
+    db: Session = Depends(get_db), 
+    user: User = Depends(get_current_user), 
+): 
+    return StudyService(db).list_configurations(study_id, user.id) 
+# NOTE: the /diff route MUST be registered before /{version_number} so that 
+# FastAPI matches the literal path segment "diff" before attempting integer conversion. 
+@router.get( 
+    "/studies/{study_id}/configurations/diff", 
+    response_model=StudyConfigurationDiff, 
+) 
+def study_configuration_diff( 
+    study_id: int, 
+    from_version: int = Query(..., ge=1, description="Base version number (older)"), 
+    to_version: int = Query(..., ge=1, description="Target version number (newer)"), 
+    db: Session = Depends(get_db), 
+    user: User = Depends(get_current_user), 
+): 
+    """ 
+
+===== PAGE 65 =====
+ 
+54 
+ 
+    Return a field-level diff between two protocol versions. 
+ 
+    Example: GET /api/studies/1/configurations/diff?from_version=1&to_version=3 
+    """ 
+    if from_version == to_version: 
+        raise ValueError("from_version and to_version must be different") 
+    return StudyService(db).diff_configurations(study_id, user.id, from_version, to_version) 
+@router.get( 
+    "/studies/{study_id}/configurations/{version_number}", 
+    response_model=StudyConfigurationRead, 
+) 
+def study_configuration_by_version( 
+    study_id: int, 
+    version_number: int, 
+    db: Session = Depends(get_db), 
+    user: User = Depends(get_current_user), 
+): 
+    """Return a specific protocol version by its sequential version number.""" 
+    return StudyService(db).get_configuration_by_version(study_id, user.id, version_number) 
+@router.post( 
+    "/studies/{study_id}/configurations", 
+    response_model=StudyConfigurationRead, 
+    status_code=201, 
+) 
+def create_study_configuration( 
+
+===== PAGE 66 =====
+ 
+55 
+ 
+    study_id: int, 
+    payload: StudyConfigurationCreate, 
+    db: Session = Depends(get_db), 
+    user: User = Depends(get_current_user), 
+): 
+    return StudyService(db).create_configuration(study_id, user.id, payload) 
+@router.patch("/studies/{study_id}", response_model=StudyRead) 
+def update_study( 
+    study_id: int, 
+    payload: StudyUpdate, 
+    db: Session = Depends(get_db), 
+    user: User = Depends(get_current_user), 
+): 
+    return StudyService(db).update(study_id, user.id, payload) 
+@router.get("/studies/{study_id}/findings") 
+def study_findings( 
+    study_id: int, 
+    db: Session = Depends(get_db), 
+    user: User = Depends(get_current_user), 
+): 
+    StudyService(db).get_owned(study_id, user.id) 
+    return ReportingService(db).study_findings(study_id) 
+@router.get("/studies/{study_id}/executive-report") 
+def executive_report( 
+    study_id: int, 
+
+===== PAGE 67 =====
+ 
+56 
+ 
+    include_ai: bool = Query(False), 
+    db: Session = Depends(get_db), 
+    user: User = Depends(get_current_user), 
+): 
+    study = StudyService(db).get_owned(study_id, user.id) 
+    path = ExecutiveReportService(db).build(study, include_ai=include_ai) 
+    return FileResponse( 
+        path, 
+        media_type="application/vnd.openxmlformats-officedocument.wordprocessingml.docu-
+ment", 
+        filename=f"fedrepro-study-{study.id}-executive-report.docx", 
+        background=BackgroundTask(path.unlink, missing_ok=True), 
+    ) 
+@router.get("/research-findings") 
+def all_findings( 
+    db: Session = Depends(get_db), 
+    user: User = Depends(get_current_user), 
+): 
+    service = StudyService(db) 
+    return [ 
+        { 
+            "study": StudyRead.model_validate(study), 
+            "evidence": ReportingService(db).study_findings(study.id), 
+        } 
+        for study in service.list(user.id) 
+
+===== PAGE 68 =====
+ 
+57 
+ 
+    ] 
+ 
+FRONTEND 
+import { useEffect, useRef, useState, useId, isValidElement, cloneElement } from "react"; 
+import { AlertCircle, AlertTriangle, CheckCircle2, ChevronDown, ChevronUp, Copy, Info, 
+Loader2, Moon, Sun } from "lucide-react"; 
+export function Card({ children, className = "", ...props }) { 
+  return ( 
+    <section className={`card ${className}`.trim()} {...props}> 
+      {children} 
+    </section> 
+  ); 
+} 
+export function Button({ children, variant = "", className = "", loading = false, ...props }) { 
+  return ( 
+    <button 
+      className={`button ${variant} ${className}`.trim()} 
+      disabled={loading || props.disabled} 
+      {...props} 
+    > 
+      {loading 
+        ? <><Loader2 size={14} className="spin" /><span>Loading…</span></> 
+        : children} 
+    </button> 
+  ); 
+
+===== PAGE 69 =====
+ 
+58 
+ 
+} 
+ 
+/* ── Field 
+────────────────────────────────────────────────── */ 
+export function Field({ label, children, full = false, hint }) { 
+  const generatedId = useId(); 
+  const directControl = isValidElement(children) && ["input", "select", "textarea"].includes(chil-
+dren.type); 
+  const controlId = directControl ? children.props.id || generatedId : undefined; 
+  return ( 
+    <div className={`field${full ? " full" : ""}`}> 
+      {label && <label htmlFor={controlId}>{label}</label>} 
+      {directControl ? cloneElement(children, { id: controlId }) : children} 
+      {hint && <span style={{ fontSize: 11, color: "var( --color-text-muted)", lineHeight: 1.4 
+}}>{hint}</span>} 
+    </div> 
+  ); 
+} 
+ 
+/* ── Badge 
+────────────────────────────────────────────────── */ 
+export function Badge({ children, tone = "" }) { 
+  return <span className={`badge ${tone}`.trim()}>{children}</span>; 
+} 
+/* ── Notice 
+───────────────────────────────────────────────── */ 
+const noticeIcon = { error: AlertCircle, warning: AlertTriangle, success: CheckCircle2, info: Info }; 
+
+===== PAGE 70 =====
+ 
+59 
+ 
+export function Notice({ children, error = false, warning = false, success = false, style }) { 
+  const tone = error ? "error" : warning ? "warning" : success ? "success" : "info"; 
+  const Icon = noticeIcon[tone]; 
+  return ( 
+    <div className={`notice ${error ? "error" : warning ? "warning" : success ? "success" : 
+""}`.trim()} style={style}> 
+      <Icon size={15} style={{ flex: "0 0 auto", marginTop: 1 }} /> 
+      <div>{children}</div> 
+    </div> 
+  ); 
+} 
+export function PageHeader({ eyebrow, title, description, action }) { 
+  return ( 
+    <header className="page-header"> 
+      <div> 
+        {eyebrow && <p className="eyebrow">{eyebrow}</p>} 
+        <h1>{title}</h1> 
+        {description && <p className="subtitle">{description}</p>} 
+      </div> 
+      {action} 
+    </header> 
+  ); 
+} 
+export function Empty({ children, icon: Icon, action }) { 
+  return ( 
+
+===== PAGE 71 =====
+ 
+60 
+ 
+    <div className="empty"> 
+      {Icon && ( 
+        <div className="empty-icon"> 
+          <Icon size={22} /> 
+        </div> 
+      )} 
+      <p style={{ margin: 0, maxWidth: 360, lineHeight: 1.6 }}>{children}</p> 
+      {action} 
+    </div> 
+  ); 
+} 
+ 
+/* ── MetricCard ───────────────────────────────────────────── 
+*/ 
+export function MetricCard({ icon: Icon, label, value, trend, trendLabel }) { 
+  return ( 
+    <Card className="metric-card no-hover"> 
+      <div className="metric-top"> 
+        <p className="metric-label">{label}</p> 
+        {Icon && ( 
+          <span className="metric-icon"> 
+            <Icon size={16} strokeWidth={2} /> 
+          </span> 
+        )} 
+      </div> 
+
+===== PAGE 72 =====
+ 
+61 
+ 
+      <p className="metric-value">{value ?? "—"}</p> 
+      {trend != null && ( 
+        <p style={{ margin: "6px 0 0", fontSize: 11, color: trend >= 0 ? "var(--color-success)" : "var(-
+-color-danger)", display: "flex", alignItems: "center", gap: 3 }}> 
+          {trend >= 0 
+            ? <ChevronUp size={13} /> 
+            : <ChevronDown size={13} />} 
+          {Math.abs(trend)}% {trendLabel || ""} 
+        </p> 
+      )} 
+    </Card> 
+  ); 
+} 
+export function DataTable({ columns, rows, empty = "No records available.", emptyIcon }) { 
+  const [sortKey, setSortKey] = useState(null); 
+  const [sortDir, setSortDir] = useState("asc"); 
+ 
+  if (!rows?.length) return <Empty icon={emptyIcon}>{empty}</Empty>; 
+ 
+  const handleSort = (key) => { 
+    if (sortKey === key) setSortDir(d => d === "asc" ? "desc" : "asc"); 
+    else { setSortKey(key); setSortDir("asc"); } 
+  }; 
+ 
+  const sorted = sortKey 
+
+===== PAGE 73 =====
+ 
+62 
+ 
+    ? [...rows].sort((a, b) => { 
+        const va = a[sortKey] ?? ""; 
+        const vb = b[sortKey] ?? ""; 
+        const cmp = String(va).localeCompare(String(vb), undefined, { numeric: true }); 
+        return sortDir === "asc" ? cmp : -cmp; 
+      }) 
+    : rows; 
+ 
+  return ( 
+    <div className="table-wrap"> 
+      <table> 
+        <thead> 
+          <tr> 
+            {columns.map(col => ( 
+              <th 
+                key={col.key} 
+                onClick={col.sortable !== false ? () => handleSort(col.key) : undefined} 
+                style={col.sortable !== false ? { cursor: "pointer", userSelect: "none" } : undefined} 
+              > 
+                <span style={{ display: "inline-flex", alignItems: "center", gap: 4 }}> 
+                  {col.label} 
+                  {sortKey === col.key && ( 
+                    sortDir === "asc" ? <ChevronUp size={11} /> : <ChevronDown size={11} /> 
+                  )} 
+                </span> 
+
+===== PAGE 74 =====
+ 
+63 
+ 
+              </th> 
+            ))} 
+          </tr> 
+        </thead> 
+        <tbody> 
+          {sorted.map((row, idx) => ( 
+            <tr key={row.id ?? idx}> 
+              {columns.map(col => ( 
+                <td key={col.key} data-label={col.label}> 
+                  {col.render ? col.render(row) : String(row[col.key] ?? "—")} 
+                </td> 
+              ))} 
+            </tr> 
+          ))} 
+        </tbody> 
+      </table> 
+    </div> 
+  ); 
+} 
+/* ── ─────────────────────────────────────────────── */ 
+export function Skeleton({ width = "100%", height = 16, radius = 4, style = {} }) { 
+  return ( 
+    <div 
+      className="skeleton" 
+      style={{ width, height, borderRadius: radius, flexShrink: 0, ...style }} 
+
+===== PAGE 75 =====
+ 
+64 
+ 
+    /> 
+  ); 
+} 
+export function SkeletonCard({ lines = 3 }) { 
+  return ( 
+    <Card style={{ display: "flex", flexDirection: "column", gap: 12 }}> 
+      <Skeleton height={20} width="55%" /> 
+      {Array.from({ length: lines }).map((_, i) => ( 
+        <Skeleton key={i} height={13} width={i === lines - 1 ? "70%" : "100%"} /> 
+      ))} 
+    </Card> 
+  ); 
+} 
+export function CopyButton({ value, size = 13 }) { 
+  const [copied, setCopied] = useState(false); 
+  const copy = () => { 
+    navigator.clipboard.writeText(value).then(() => { 
+      setCopied(true); 
+      setTimeout(() => setCopied(false), 1800); 
+    }); 
+  }; 
+  return ( 
+    <button 
+      onClick={copy} 
+      title={copied ? "Copied!" : "Copy to clipboard"} 
+
+===== PAGE 76 =====
+ 
+65 
+ 
+      style={{ 
+        display: "inline-grid", 
+        placeItems: "center", 
+        width: 28, height: 28, 
+        border: "1px solid var(--color-border)", 
+        borderRadius: "var(--radius-sm)", 
+        background: copied ? "var(--color-success-soft)" : "var(--color-surface)", 
+        color: copied ? "var(--color-success)" : "var(--color-text-muted)", 
+        cursor: "pointer", 
+        transition: "all var(--duration-fast)", 
+        flexShrink: 0, 
+      }} 
+      {copied ? <CheckCircle2 size={size} /> : <Copy size={size} />} 
+    </button> 
+  ); 
+} 
+export function ThemeToggle() { 
+  const [dark, setDark] = useState(() => { 
+    try { return localStorage.getItem("fedrepro-theme") === "dark"; } 
+    catch { return false; } 
+  }); 
+  useEffect(() => { 
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light"); 
+    try { localStorage.setItem("fedrepro-theme", dark ? "dark" : "light"); } 
+    catch {} 
+
+===== PAGE 77 =====
+ 
+66 
+ 
+  }, [dark]); 
+  // Apply on initial load 
+  useEffect(() => { 
+    const saved = localStorage.getItem("fedrepro-theme"); 
+    if (saved) document.documentElement.setAttribute("data-theme", saved); 
+  }, []); 
+  return ( 
+    <button 
+      className="icon-button" 
+      onClick={() => setDark(d => !d)} 
+      title={dark ? "Switch to light mode" : "Switch to dark mode"} 
+      aria-label={dark ? "Switch to light mode" : "Switch to dark mode"} 
+      style={{ position: "relative" }} 
+    > 
+      {dark ? <Sun size={16} /> : <Moon size={16} />} 
+    </button> 
+  ); 
+} 
+export function StatusDot({ status }) { 
+  const colorMap = { 
+    active: "var(--color-success)", 
+    running: "var(--color-warning)", 
+    failed: "var(--color-danger)", 
+    pending: "var(--color-text-subtle)", 
+    completed: "var(--color-success)", 
+
+===== PAGE 78 =====
+ 
+67 
+ 
+    idle: "var(--color-text-subtle)", 
+  }; 
+  const color = colorMap[status] || "var(--color-text-subtle)"; 
+  return ( 
+    <span style={{ 
+      display: "inline-block", 
+      width: 7, height: 7, 
+      borderRadius: "50%", 
+      background: color, 
+      flexShrink: 0, 
+      boxShadow: `0 0 0 2px ${color}33`, 
+    }} /> 
+  ); 
+} 
+REST API ENDPOINTS REFERENCE 
+Method Endpoint Description 
+GET /health Returns backend service status and health information 
+POST /studies Creates a new ML study with target, task type, source, 
+owner, and context 
+GET /studies Retrieves available ML studies 
+GET /studies/{study_id} Retrieves complete information for a selected study 
+POST /studies/{study_id}/datasets Uploads and registers dataset evidence for the study 
+GET /studies/{study_id}/versions Retrieves registered dataset versions and lineage 
+GET /versions/{version_id} Returns metadata and evidence for a dataset version 
+
+===== PAGE 79 =====
+ 
+68 
+ 
+Method Endpoint Description 
+GET /versions/{version_id}/fin-
+gerprints 
+Returns file, schema, metadata, and combined fingerprints 
+POST /versions/{version_id}/se-
+mantic-analysis 
+Computes SCM and DSI against the applicable parent        
+version 
+GET /versions/{version_id}/pro-
+file 
+ 
+Returns dataset profiling statistics and quality observations 
+ 
+POST /versions/{version_id}/diag-
+nosis Executes diagnosis and computes MLRS and LRS 
+ 
+GET /versions/{version_id}/diag-
+nosis 
+ 
+Retrieves diagnosis findings, passed checks, and                 
+recommendations 
+POST /versions/{version_id}/vari-
+ants 
+Generates reproducible dataset variants from selected                 
+recipes 
+GET /versions/{version_id}/vari-
+ants 
+Retrieves generated variants and their VRS results 
+GET /variants/{variant_id} Returns variant metadata, transformation recipe, and                  
+evidence 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGE 80 =====
+ 
+69 
+ 
+APPENDIX 4  
+PUBLICATION APPLICATION DETAILS 
+ 
+
+
+===== PAGE 81 =====
+ 
+70 
+ 
+  
+
+
+===== PAGE 82 =====
+ 
+71 
+ 
+CHAPTER 10 
+REFERENCES 
+[1] Z. Li, C. Kesselman, T. H. Nguyen, B. Y . Xu, K. Bolo, and K. Yu, “From Data to Decision: Data-
+Centric Infrastructure for Reproducible ML in Collaborative eScience,” Proc. IEEE Int. Conf. on 
+eScience, 2025. 
+[2] M. Ahangaran, H. Zhu, R. Li, L. Yin, J. Jang, A. P. Chaudhry, L. A. Farrer, R. Au, and V . B. 
+Kolachalama, “DREAMER: A Computational Framework to Evaluate Readiness of Datasets for 
+Machine Learning,” BMC Medical Informatics and Decision Making, vol. 24, 2024. 
+[3] S. Schelter, S. Guha, and S. Grafberger, “Automated Provenance-Based Screening of ML Data 
+Preparation Pipelines,” Datenbank-Spektrum, Springer, 2024. 
+[4] S. MacMaster and J. Sinistore, “Testing the Use of a Large Language Model (LLM) for Per-
+forming Data Quality Assessment,” The International Journal of Life Cycle Assessment , Springer, 
+2024. 
+[5] D. Kreuzberger, N. Kühl, and S. Hirschl, “Machine Learning Operations (MLOps): Overview, 
+Definition, and Architecture,” IEEE Access, vol. 11, pp. 31866–31879, 2023. 
+[6] “An Abstract Interpretation-Based Data Leakage Static Analysis,” Lecture Notes in Computer 
+Science, Springer, 2024. 
+[7] “Mission Reproducibility: An Investigation on Reproducibility Issues in Machine Learning and 
+Information Retrieval Research,” Proc. IEEE Int. Conf. on eScience, 2024. 
+[8] “Data-Centric Artificial Intelligence,” Business & Information Systems Engineering , Springer, 
+2024. 
+[9] “Towards More Sustainable and Trustworthy Reporting in Machine Learning,” Data Mining 
+and Knowledge Discovery, Springer, 2024. 
+[10] “A Low Overhead Approach for Automatically Tracking Provenance in Machine Learning 
+Workflows,” IEEE Conference Publication, 2024. 
+[11] “MLOps Challenges in Industry 4.0,” SN Computer Science, Springer, 2023. 
+[12] “Standardised Versioning of Datasets: A FAIR-Compliant Proposal,” Scientific Data, Nature 
+Portfolio, 2024. 
+
+===== PAGE 83 =====
+ 
+72 
+ 
+[13] “DescribeML: A Dataset Description Tool for Machine Learning,” Journal of Systems and 
+Software, Elsevier, 2024. 
+[14] “Sharing Practices of Software Artefacts and Source Code for Reproducible Research,” Com-
+puting, Springer, 2024. 
+[15] “Managing Provenance Data in Knowledge Graph Management Platforms,” Datenbank-Spek-
+trum, Springer, 2023. 
+[16] “A Survey on Dataset Quality in Machine Learning,” Information and Software Technology, 
+Elsevier, 2023. 
+[17] “Capturing End -to-End Provenance for Machine Learning Pipelines,” Information Systems, 
+Elsevier, 2024. 
+[18] “Quality Aspects of Annotated Data: A Research Synthesis,” Language Resources and Evalu-
+ation, Springer, 2023. 
+[19] “A Link is not Enough – Reproducibility of Data,” Datenbank-Spektrum, Springer, 2019. 
+[20] “FAIRSCAPE: A Framework for FAIR and Reproducible Biomedical Analytics,” Journal of 
+Clinical Monitoring and Computing, Springer, 2021. 
+ 

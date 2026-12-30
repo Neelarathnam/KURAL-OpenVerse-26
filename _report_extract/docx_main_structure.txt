@@ -1,0 +1,547 @@
+file=A_Multimodal_Report_with_Sir_Appendix_Changes (1).docx
+paragraphs=416
+tables=17
+sections=3
+
+=== HEADINGS / STRUCTURE ===
+71|Normal|1 INTRODUCTION	1
+72|Normal|1.1 General	1
+73|Normal|1.2 Background and Motivation	2
+74|Normal|1.3 Scope of the Project	2
+75|Normal|1.4 Implementation Status	3
+76|Normal|1.5 Organisation of the Report	4
+77|Normal|2 LITERATURE REVIEW	4
+78|Normal|2.1 General	4
+79|Normal|2.2 Academic Burnout and its Measurement	5
+80|Normal|2.3 Categorical and Dimensional Views of Emotion	5
+81|Normal|2.4 Transformer-Based Emotion Recognition	6
+82|Normal|2.5 Explainable Artificial Intelligence	7
+83|Normal|2.6 Summary of the Foundational Works	7
+84|Normal|2.7 Research Gap	8
+85|Normal|3 PROBLEM IDENTIFICATION	9
+86|Normal|3.1 General	9
+87|Normal|3.2 Problem Statement	9
+88|Normal|3.3 Limitations of Current Practice	9
+89|Normal|3.4 Challenges	10
+90|Normal|4 OBJECTIVE	10
+91|Normal|4.1 General	10
+92|Normal|4.2 Main Objective	10
+93|Normal|4.3 Specific Objectives	11
+94|Normal|4.4 Scope and Boundaries	11
+95|Normal|5 PROBLEM SOLUTION	12
+96|Normal|5.1 General	12
+97|Normal|5.2 Overview of the Proposed Solution	12
+98|Normal|5.3 Seven-Dimensional Emotional Representation	12
+99|Normal|5.4 Temporal Emotion Drift Analysis	14
+100|Normal|5.5 Academic Burnout-Risk Estimation	15
+101|Normal|5.6 Explainability	16
+102|Normal|5.7 Wellness Recommendations	16
+103|Normal|5.8 Ethical and Privacy Considerations	16
+104|Normal|6 BLOCK DIAGRAM	17
+105|Normal|6.1 General	17
+106|Normal|6.2 Overall Block Diagram	17
+107|Normal|6.3 Description of the Blocks	18
+108|Normal|6.4 Explanation and Recommendation Flow	20
+109|Normal|7 METHODOLOGY	20
+110|Normal|7.1 General	20
+111|Normal|7.2 Overall Methodology	21
+112|Normal|7.3 Data Collection and Pre-processing	21
+113|Normal|7.4 Emotion Classification Using RoBERTa-Large	22
+114|Normal|7.5 Evaluation Metrics	23
+115|Normal|7.6 Previously Reported Results	24
+116|Normal|7.7 Seven-Dimensional Vector Model, Drift and Risk Estimation	26
+117|Normal|7.8 Validation Plan (Proposed)	26
+118|Normal|7.9 Pending Work and Items Requiring Verification	27
+119|Normal|8 CONCLUSION	28
+120|Normal|8.1 General	28
+121|Normal|8.2 Summary	28
+122|Normal|8.3 Limitations	28
+123|Normal|8.4 Future Work	29
+124|Normal|9 APPENDICES	29
+125|Normal|10 SDG MAPPING	31
+126|Normal|11 REFERENCES	32
+142|Normal|1.1	GENERAL
+146|Normal|1.2	BACKGROUND AND MOTIVATION
+149|Normal|1.3	SCOPE OF THE PROJECT
+157|Normal|1.4	IMPLEMENTATION STATUS
+160|Normal|1.5	ORGANISATION OF THE REPORT
+164|Normal|2.1	GENERAL
+166|Normal|2.2	ACADEMIC BURNOUT AND ITS MEASUREMENT
+169|Normal|2.3	CATEGORICAL AND DIMENSIONAL VIEWS OF EMOTION
+172|Normal|2.4	TRANSFORMER-BASED EMOTION RECOGNITION
+175|Normal|2.5	EXPLAINABLE ARTIFICIAL INTELLIGENCE
+177|Normal|2.6	SUMMARY OF THE FOUNDATIONAL WORKS
+180|Normal|2.7	RESEARCH GAP
+185|Normal|3.1	GENERAL
+187|Normal|3.2	PROBLEM STATEMENT
+189|Normal|3.3	LIMITATIONS OF CURRENT PRACTICE
+196|Normal|3.4	CHALLENGES
+200|Normal|4.1	GENERAL
+202|Normal|4.2	MAIN OBJECTIVE
+204|Normal|4.3	SPECIFIC OBJECTIVES
+211|Normal|4.4	SCOPE AND BOUNDARIES
+215|Normal|5.1	GENERAL
+217|Normal|5.2	OVERVIEW OF THE PROPOSED SOLUTION
+219|Normal|5.3	SEVEN-DIMENSIONAL EMOTIONAL REPRESENTATION
+228|Normal|5.4	TEMPORAL EMOTION DRIFT ANALYSIS
+235|Normal|5.5	ACADEMIC BURNOUT-RISK ESTIMATION
+240|Normal|5.6	EXPLAINABILITY
+242|Normal|5.7	WELLNESS RECOMMENDATIONS
+244|Normal|5.8	ETHICAL AND PRIVACY CONSIDERATIONS
+248|Normal|6.1	GENERAL
+250|Normal|6.2	OVERALL BLOCK DIAGRAM
+254|Normal|6.3	DESCRIPTION OF THE BLOCKS
+257|Normal|6.3.1	Text Input
+259|Normal|6.3.2	Pre-processing
+261|Normal|6.3.3	RoBERTa-Large Emotion Classifier
+265|Normal|6.3.5	Temporal Drift Analyzer
+267|Normal|6.3.6	Burnout-Risk Estimator
+269|Normal|6.3.7	Explainability Module
+271|Normal|6.3.8	Wellness Recommendation Engine
+273|Normal|6.4	EXPLANATION AND RECOMMENDATION FLOW
+279|Normal|7.1	GENERAL
+281|Normal|7.2	OVERALL METHODOLOGY
+285|Normal|7.3	DATA COLLECTION AND PRE-PROCESSING
+288|Normal|7.4	EMOTION CLASSIFICATION USING ROBERTA-LARGE
+294|Normal|7.5	EVALUATION METRICS
+307|Normal|7.6	PREVIOUSLY REPORTED RESULTS
+317|Normal|7.7	SEVEN-DIMENSIONAL VECTOR MODEL, DRIFT AND RISK ESTIMATION
+318|Normal|7.7.1	Seven-Dimensional Emotional Vector Model
+320|Normal|7.7.2	Drift Analysis (Proposed)
+322|Normal|7.7.3	Risk Estimation (Proposed)
+324|Normal|7.8	VALIDATION PLAN (PROPOSED)
+330|Normal|7.9	PENDING WORK AND ITEMS REQUIRING VERIFICATION
+335|Normal|8.1	GENERAL
+337|Normal|8.2	SUMMARY
+339|Normal|8.3	LIMITATIONS
+341|Normal|8.4	FUTURE WORK
+360|Heading 1|APPENDIX 3: BASE PAPER
+362|Heading 1|APPENDIX 4: RESEARCH PAPER DETAILS
+364|Heading 1|APPENDIX 5: PUBLICATION DETAILS
+366|Heading 1|APPENDIX 6: CERTIFICATE
+
+=== ALL NON-EMPTY PARAS (truncated 250) ===
+1|Normal|A MULTIMODAL EMOTION-AWARE CONVERSATIONAL AGENT
+3|Normal|A PROJECT WORK PHASE - I REPORT
+5|Normal|Submitted by
+7|Normal|NASHIFA N                    -   727823TUAD105
+8|Normal|NEELA RATHNAM K U     -   727823TUAD107
+9|Normal|THARUN MITHRAN S K     -   727823TUAD155
+11|Normal|in partial fulfillment for the award of the degree
+12|Normal|of
+13|Normal|BACHELOR OF TECHNOLOGY
+14|Normal|IN
+15|Normal|ARTIFICIAL INTELLIGENCE AND DATA SCIENCE
+18|Normal|ANNA UNIVERSITY :: CHENNAI 600 025
+20|Normal|OCTOBER 2026
+26|Normal|SRI KRISHNA COLLEGE OF TECHNOLOGY
+27|Normal|(An Autonomous Institution)
+28|Normal|(Approved by AICTE and Affiliated to Anna University, Chennai) Accredited by NAAC with ‘A’ Grade
+29|Normal|Coimbatore – 641 042
+31|Normal|BONAFIDE CERTIFICATE
+32|Normal|Certified that this project report “A MULTIMODAL EMOTION-AWARE CONVERSATIONAL AGENT” is the bonafide work of “NASHIFA N, NEELA RATHNAM K U and THARUN MITHRAN S K” who carried out the project work – phase I under my supervision.
+35|Normal|Submitted for the Project Viva-Voce Examination held on ________________.
+39|Normal|SRI KRISHNA COLLEGE OF TECHNOLOGY
+40|Normal|(An Autonomous Institution)
+41|Normal|(Approved by AICTE and Affiliated to Anna University, Chennai) Accredited by NAAC with ‘A’ Grade
+42|Normal|Coimbatore – 641 042
+44|Normal|DECLARATION
+45|Normal|We affirm that the project report titled “A MULTIMODAL EMOTION-AWARE CONVERSATIONAL AGENT” being submitted in partial fulfilment for the award of BACHELOR OF TECHNOLOGY in ARTIFICIAL INTELLIGENCE AND DATA SCIENCE is the original work carried out by u
+48|Normal|I certify that the declaration made by the above candidates is true to the best of my knowledge.
+50|Normal|Name and Signature of the Supervisor with Date
+52|Normal|ACKNOWLEDGEMENT
+53|Body Text|We express our sincere gratitude to our beloved Principal, Dr. M. G. SUMITHRA, for providing all the facilities necessary for the successful completion of this project.
+54|Body Text|With a grateful heart, we extend our sincere thanks to our Head of the Department, Dr. S. VENKATA LAKSHMI, Department of Artificial Intelligence and Data Science, for the constant motivation and support extended to us throughout the course of this wo
+55|Body Text|We are deeply thankful to our project supervisor, Dr. K. VIMALA, Department of Artificial Intelligence and Data Science, for the valuable guidance, patient review, and constructive suggestions in every aspect that aided us in improving both the techn
+56|Body Text|We are thankful to all the Teaching and Non-Teaching Staff of the Department of Artificial Intelligence and Data Science, and to all those who have directly and indirectly extended their help to us in completing this project work successfully.
+57|Body Text|We extend our sincere thanks to our family members and our beloved friends, who have strongly supported and encouraged us throughout this endeavour.
+60|Normal|ABSTRACT
+61|Normal|Academic burnout develops gradually and is difficult to detect from a single snapshot of a student’s mood. This project presents an explainable, emotion-aware conversational agent for multimodal emotion understanding and academic burnout-risk estimat
+62|Normal|Keywords: Academic burnout, emotion classification, RoBERTa, temporal emotion drift, explainable AI, multimodal conversational agent
+64|Normal|TABLE OF CONTENTS
+65|Normal|ACKNOWLEDGEMENT	iv
+66|Normal|ABSTRACT	v
+67|Normal|LIST OF TABLES	x
+68|Normal|LIST OF FIGURES	xi
+69|Normal|LIST OF SYMBOLS AND ABBREVIATIONS	xii
+71|Normal|1 INTRODUCTION	1
+72|Normal|1.1 General	1
+73|Normal|1.2 Background and Motivation	2
+74|Normal|1.3 Scope of the Project	2
+75|Normal|1.4 Implementation Status	3
+76|Normal|1.5 Organisation of the Report	4
+77|Normal|2 LITERATURE REVIEW	4
+78|Normal|2.1 General	4
+79|Normal|2.2 Academic Burnout and its Measurement	5
+80|Normal|2.3 Categorical and Dimensional Views of Emotion	5
+81|Normal|2.4 Transformer-Based Emotion Recognition	6
+82|Normal|2.5 Explainable Artificial Intelligence	7
+83|Normal|2.6 Summary of the Foundational Works	7
+84|Normal|2.7 Research Gap	8
+85|Normal|3 PROBLEM IDENTIFICATION	9
+86|Normal|3.1 General	9
+87|Normal|3.2 Problem Statement	9
+88|Normal|3.3 Limitations of Current Practice	9
+89|Normal|3.4 Challenges	10
+90|Normal|4 OBJECTIVE	10
+91|Normal|4.1 General	10
+92|Normal|4.2 Main Objective	10
+93|Normal|4.3 Specific Objectives	11
+94|Normal|4.4 Scope and Boundaries	11
+95|Normal|5 PROBLEM SOLUTION	12
+96|Normal|5.1 General	12
+97|Normal|5.2 Overview of the Proposed Solution	12
+98|Normal|5.3 Seven-Dimensional Emotional Representation	12
+99|Normal|5.4 Temporal Emotion Drift Analysis	14
+100|Normal|5.5 Academic Burnout-Risk Estimation	15
+101|Normal|5.6 Explainability	16
+102|Normal|5.7 Wellness Recommendations	16
+103|Normal|5.8 Ethical and Privacy Considerations	16
+104|Normal|6 BLOCK DIAGRAM	17
+105|Normal|6.1 General	17
+106|Normal|6.2 Overall Block Diagram	17
+107|Normal|6.3 Description of the Blocks	18
+108|Normal|6.4 Explanation and Recommendation Flow	20
+109|Normal|7 METHODOLOGY	20
+110|Normal|7.1 General	20
+111|Normal|7.2 Overall Methodology	21
+112|Normal|7.3 Data Collection and Pre-processing	21
+113|Normal|7.4 Emotion Classification Using RoBERTa-Large	22
+114|Normal|7.5 Evaluation Metrics	23
+115|Normal|7.6 Previously Reported Results	24
+116|Normal|7.7 Seven-Dimensional Vector Model, Drift and Risk Estimation	26
+117|Normal|7.8 Validation Plan (Proposed)	26
+118|Normal|7.9 Pending Work and Items Requiring Verification	27
+119|Normal|8 CONCLUSION	28
+120|Normal|8.1 General	28
+121|Normal|8.2 Summary	28
+122|Normal|8.3 Limitations	28
+123|Normal|8.4 Future Work	29
+124|Normal|9 APPENDICES	29
+125|Normal|10 SDG MAPPING	31
+126|Normal|11 REFERENCES	32
+128|Normal|LIST OF TABLES
+131|Normal|LIST OF FIGURES
+134|Normal|LIST OF ABBREVIATIONS
+140|Normal|CHAPTER - 1
+141|Normal|INTRODUCTION
+142|Normal|1.1	GENERAL
+143|Normal|Higher education places sustained academic, social and personal demands on students. When these demands continue without adequate recovery, students may experience academic burnout, which is commonly described in terms of exhaustion caused by study d
+144|Normal|Students continuously express their emotional state in written form, for example in journals, reflections, feedback forms and messages. Natural language processing (NLP) provides a way to analyse such text at scale, and transformer-based language mod
+145|Normal|This project is an emotion-aware academic wellness system that addresses this difference. It combines text-based emotion classification, a seven-dimensional emotional representation, temporal emotion drift analysis, academic burnout-risk estimation, 
+146|Normal|1.2	BACKGROUND AND MOTIVATION
+147|Normal|Burnout in students is usually assessed with self-report instruments such as the student version of the Maslach Burnout Inventory (Maslach and Jackson, 1981; Schaufeli et al., 2002). Such instruments are validated and valuable, but they are completed
+148|Normal|Text written by students during ordinary academic life is a complementary source of information. If the emotional content of this text can be measured consistently, the sequence of measurements can reveal a trend, such as rising stress accompanied by
+149|Normal|1.3	SCOPE OF THE PROJECT
+150|Normal|The scope of the project comprises the following components:
+151|List Paragraph|text-based emotion classification using the RoBERTa-Large language model;
+152|List Paragraph|a seven-dimensional emotional representation consisting of stress, anxiety, depressive affect, positive affect, cognitive clarity, social connectedness and motivation;
+153|List Paragraph|temporal emotion drift analysis, which examines how these dimensions change across successive time windows;
+154|List Paragraph|academic burnout-risk estimation based on the level and drift of the emotional dimensions; and
+155|List Paragraph|explainable artificial intelligence (XAI) and wellness recommendations that accompany the risk estimate.
+156|Normal|The project is intended to support early awareness and timely referral to counselling. It is not a clinical diagnostic tool, and its outputs are not to be interpreted as a medical or psychological diagnosis.
+157|Normal|1.4	IMPLEMENTATION STATUS
+158|Normal|This report distinguishes clearly between what has already been implemented and reported and what is proposed. Two components have previously been reported with evaluation results: the text-based emotion classification model based on RoBERTa-Large, a
+159|Normal|Table 1.1 Implementation status of the project components
+160|Normal|1.5	ORGANISATION OF THE REPORT
+161|Normal|The remaining chapters are organised as follows. Chapter 2 reviews the literature on burnout, emotion representation, transformer-based emotion recognition and explainability. Chapter 3 identifies the problem addressed by the project, and Chapter 4 s
+162|Normal|CHAPTER - 2
+163|Normal|LITERATURE REVIEW
+164|Normal|2.1	GENERAL
+165|Normal|This chapter reviews the foundational work on which the project is built. It covers the conceptualisation and measurement of burnout, the categorical and dimensional views of emotion, transformer-based models for recognising emotion in text, and tech
+166|Normal|2.2	ACADEMIC BURNOUT AND ITS MEASUREMENT
+167|Normal|Maslach and Jackson (1981) developed the Maslach Burnout Inventory and described burnout in terms of three components: emotional exhaustion, depersonalisation and reduced personal accomplishment. Schaufeli et al. (2002) studied burnout and engagement
+168|Normal|For depressive symptoms, Kroenke et al. (2001) reported the validity of the nine-item Patient Health Questionnaire (PHQ-9) as a brief measure of depression severity. In the context of the project, such validated instruments are relevant as reference 
+169|Normal|2.3	CATEGORICAL AND DIMENSIONAL VIEWS OF EMOTION
+170|Normal|Two broad views of emotion are found in the literature. The categorical view, argued by Ekman (1992), holds that there is a set of basic emotions that are distinct from one another. The dimensional view, exemplified by the circumplex model of affect 
+171|Normal|The project combines the two views. A classifier produces categorical emotion outputs, and a 7D Emotional Vector model produces a seven-dimensional representation designed around academic wellbeing. The seven dimensions are a design choice of this pr
+172|Normal|2.4	TRANSFORMER-BASED EMOTION RECOGNITION
+173|Normal|Vaswani et al. (2017) introduced the Transformer architecture, which relies on attention mechanisms instead of recurrence and forms the basis of modern language models. Devlin et al. (2019) proposed BERT, in which a deep bidirectional Transformer is 
+174|Normal|For emotion recognition, Demszky et al. (2020) released GoEmotions, a dataset of approximately 58,000 Reddit comments annotated with 27 emotion categories and a neutral category. The fine-grained nature of this label set illustrates why emotion class
+175|Normal|2.5	EXPLAINABLE ARTIFICIAL INTELLIGENCE
+176|Normal|Explanations are important when model outputs concern the wellbeing of individuals. Ribeiro et al. (2016) proposed LIME, which explains an individual prediction of any classifier by fitting a simple interpretable model in the neighbourhood of that pr
+177|Normal|2.6	SUMMARY OF THE FOUNDATIONAL WORKS
+178|Normal|Table 2.1 summarises the foundational works reviewed above and the way in which each is relevant to the project.
+179|Normal|Table 2.1 Foundational works reviewed and their relevance to the project
+180|Normal|2.7	RESEARCH GAP
+181|Normal|From the reviewed works, three observations follow. First, burnout is defined as a condition that develops over time, yet the emotion-recognition works reviewed here classify individual texts and do not model the trajectory of a person’s emotional st
+182|Normal|Insert additional verified recent studies (IEEE, Springer, ScienceDirect) on text-based emotion recognition, stress and burnout detection, and temporal affect modelling, stating the authors, year, method, dataset and reported results of each study.
+183|Normal|CHAPTER - 3
+184|Normal|PROBLEM IDENTIFICATION
+185|Normal|3.1	GENERAL
+186|Normal|This chapter identifies the problem that the project is intended to address, the limitations of current practice, and the challenges that any solution must overcome.
+187|Normal|3.2	PROBLEM STATEMENT
+188|Normal|Academic burnout develops gradually and is usually identified only when a student reports difficulty or when academic performance has already declined. The problem addressed by this project is how the emotional content of students’ written text can b
+189|Normal|3.3	LIMITATIONS OF CURRENT PRACTICE
+190|Normal|The following limitations are identified in current practice and in typical emotion-recognition approaches:
+191|List Paragraph|periodic questionnaires provide snapshots and can miss changes that occur between assessments;
+192|List Paragraph|emotion classifiers usually assign a label to each text independently and do not describe the direction or speed of change in a student’s emotional state;
+193|List Paragraph|discrete emotion labels are not directly related to wellbeing-oriented dimensions such as stress, motivation or social connectedness;
+194|List Paragraph|predictions are frequently presented without an explanation of the evidence behind them; and
+195|List Paragraph|a prediction alone does not tell the student or the counsellor what supportive action would be appropriate.
+196|Normal|3.4	CHALLENGES
+197|Normal|The problem involves several challenges. Emotion in text is ambiguous and subjective, so the accuracy of classification is inherently limited. The relationship between emotion categories and wellbeing dimensions must be defined and validated rather t
+198|Normal|CHAPTER - 4
+199|Normal|OBJECTIVE
+200|Normal|4.1	GENERAL
+201|Normal|The objectives of the project follow directly from the problem identified in the previous chapter.
+202|Normal|4.2	MAIN OBJECTIVE
+203|Normal|The main objective of the project is to design an explainable, emotion-aware conversational agent that estimates the risk of academic burnout from the temporal drift of emotions expressed in students’ written text, and that provides wellness recommen
+204|Normal|4.3	SPECIFIC OBJECTIVES
+205|List Paragraph|to classify emotions in student-written text using a fine-tuned RoBERTa-Large model and to evaluate the classifier using accuracy, macro F1-score and weighted F1-score;
+206|List Paragraph|to represent the emotional state of a student in a seven-dimensional space consisting of stress, anxiety, depressive affect, positive affect, cognitive clarity, social connectedness and motivation;
+207|List Paragraph|to analyse the drift of these dimensions across successive time windows;
+208|List Paragraph|to estimate academic burnout risk from the levels and drift of the dimensions;
+209|List Paragraph|to explain the classifier outputs and the risk estimate in terms that a student or counsellor can understand; and
+210|List Paragraph|to link the risk estimate to wellness recommendations and to counselling referral where appropriate.
+211|Normal|4.4	SCOPE AND BOUNDARIES
+212|Normal|The project analyses text only. It is designed to support awareness and referral and does not replace a counsellor, a clinician or a validated assessment instrument. The objectives concerning classification and the seven-dimensional representation co
+213|Normal|CHAPTER - 5
+214|Normal|PROBLEM SOLUTION
+215|Normal|5.1	GENERAL
+216|Normal|This chapter presents the solution proposed by the project. The emotion classification and the 7D Emotional Vector model are the previously reported implementations, and the remaining components are described as the proposed design. Parameters that a
+217|Normal|5.2	OVERVIEW OF THE PROPOSED SOLUTION
+218|Normal|The proposed solution treats burnout risk as a property of a sequence of emotional measurements and not of a single text. Each text entry written by a student is analysed by the RoBERTa-Large classifier, which produces a probability for each emotion 
+219|Normal|5.3	SEVEN-DIMENSIONAL EMOTIONAL REPRESENTATION
+220|Normal|The emotional state of a student at a given time is represented by seven dimensions, shown in Figure 5.1: stress, anxiety, depressive affect, positive affect, cognitive clarity, social connectedness and motivation. The first three are adverse in natu
+222|Normal|Figure 5.1 Seven-dimensional emotional representation of the project
+223|Normal|Table 5.1 Dimensions of the emotional representation
+225|Normal|In the design, sk(t) denotes the k-th component of the vector produced by the 7D Emotional Vector model for the text entry at time t. Confirm the architecture and training data of the 7D Emotional Vector model and how its target scores were obtained.
+226|Normal|sₖ(t) = Σᶜ₌₁ᶜ Mᶜ,ₖ pᶜ(t)	(5.1)
+227|Normal|Here Mc,k is the contribution of emotion class c to dimension k. Some dimensions, such as cognitive clarity and motivation, are not emotion classes in themselves, so the entries of M would have to be defined carefully and validated. This aggregation 
+228|Normal|5.4	TEMPORAL EMOTION DRIFT ANALYSIS
+229|Normal|Temporal emotion drift analysis measures how each dimension changes over time. As shown schematically in Figure 5.2, the sequence of scores of a dimension is divided into windows of w successive entries. The window mean of dimension k at time t is gi
+230|Normal|μₖ(t) = (1/w) Σᵢ₌₀^(w−1) sₖ(t−i)	(5.2)
+231|Normal|Dₖ(t) = μₖ(t) − μₖ(t−w)	(5.3)
+232|Normal|A positive drift of an adverse dimension, such as stress, indicates worsening, whereas a negative drift of a protective dimension, such as motivation, also indicates worsening. The window length w is a design parameter that has not yet been fixed.
+234|Normal|Figure 5.2 Schematic of temporal emotion drift computation for one dimension
+235|Normal|5.5	ACADEMIC BURNOUT-RISK ESTIMATION
+236|Normal|The burnout risk at time t is proposed to be estimated from the window means and the drifts of the seven dimensions, as given in Equation 5.4, where σ is the logistic function of Equation 5.5.
+237|Normal|R(t) = σ( b + Σₖ₌₁⁷ αₖμₖ(t) + Σₖ₌₁⁷ βₖDₖ(t) )	(5.4)
+238|Normal|σ(z) = 1 / (1 + e⁻ᶻ)	(5.5)
+239|Normal|The coefficients b, αk and βk are to be determined from data or calibrated against validated instruments, and the thresholds that divide the estimate into risk levels are likewise to be calibrated. No values have been assigned to these quantities in 
+240|Normal|5.6	EXPLAINABILITY
+241|Normal|Two levels of explanation are proposed. At the level of the classifier, token-level attribution methods such as LIME (Ribeiro et al., 2016) or SHAP (Lundberg and Lee, 2017) can indicate which words in a text influenced the predicted emotion. At the l
+242|Normal|5.7	WELLNESS RECOMMENDATIONS
+243|Normal|The recommendation component is proposed to link the risk level and the contributing dimensions to supportive suggestions, such as planning study workload, taking structured breaks, seeking peer support or contacting the college counselling service. 
+244|Normal|5.8	ETHICAL AND PRIVACY CONSIDERATIONS
+245|Normal|Because the system processes personal text about emotional wellbeing, participation must be voluntary and based on informed consent, and the data must be stored in a pseudonymised form with restricted access. The system must communicate clearly that 
+246|Normal|CHAPTER - 6
+247|Normal|BLOCK DIAGRAM
+248|Normal|6.1	GENERAL
+249|Normal|This chapter presents the block diagram of the project and describes the function of each block. Blocks drawn with a shaded background correspond to the previously reported implementations, and blocks drawn with a dashed outline correspond to the pro
+250|Normal|6.2	OVERALL BLOCK DIAGRAM
+251|Normal|Figure 6.1 shows the overall block diagram. Student-written text with timestamps enters the system, is pre-processed, and is classified by the RoBERTa-Large emotion classifier. The 7D Emotional Vector model produces the seven-dimensional representati
+253|Normal|Figure 6.1 Overall block diagram of the project
+254|Normal|6.3	DESCRIPTION OF THE BLOCKS
+255|Normal|The inputs and outputs of the blocks are summarised in Table 6.1 and the function of each block is described below.
+256|Normal|Table 6.1 Inputs and outputs of the blocks of the project
+257|Normal|6.3.1	Text Input
+258|Normal|The input block receives text written by a student together with the time at which it was written. The form and source of the text, and the frequency of entries, are to be decided, and consent must be obtained before any text is processed.
+259|Normal|6.3.2	Pre-processing
+260|Normal|The pre-processing block prepares the text for the language model, including cleaning and tokenisation. The specific pre-processing steps used in the previously reported classification work are to be confirmed from the project records.
+261|Normal|6.3.3	RoBERTa-Large Emotion Classifier
+262|Normal|The classifier is a RoBERTa-Large model fine-tuned for emotion classification. It outputs a probability for each emotion class and forms the previously reported part of the system.
+263|Normal|6.3.4	7D Emotional Vector Model
+264|Normal|This block produces the scores on the seven dimensions for each text entry. It has previously been reported, with the evaluation results given in Chapter 7. Confirm whether it takes text directly or uses the classifier outputs.
+265|Normal|6.3.5	Temporal Drift Analyzer
+266|Normal|The drift analyzer computes the window means and drifts given by Equations 5.2 and 5.3 for each dimension. It is part of the proposed design.
+267|Normal|6.3.6	Burnout-Risk Estimator
+268|Normal|The risk estimator combines the window means and drifts into the estimate of Equation 5.4 and assigns a risk level. It is part of the proposed design.
+269|Normal|6.3.7	Explainability Module
+270|Normal|The explainability module produces token-level attributions for the classifier and factor-level contributions for the risk estimate. It is part of the proposed design.
+271|Normal|6.3.8	Wellness Recommendation Engine
+272|Normal|The recommendation engine selects supportive suggestions according to the risk level and the contributing dimensions, and prompts referral to a counsellor when the risk is high. It is part of the proposed design.
+273|Normal|6.4	EXPLANATION AND RECOMMENDATION FLOW
+274|Normal|Figure 6.2 shows how the outputs of the earlier blocks are combined. The dimension scores and drift values, the risk estimate and the token-level attributions are passed to an explanation generator. Depending on whether the risk level is high, the sy
+276|Normal|Figure 6.2 Explanation and recommendation flow of the project
+277|Normal|CHAPTER - 7
+278|Normal|METHODOLOGY
+279|Normal|7.1	GENERAL
+280|Normal|This chapter describes the methodology of the project. The methods for emotion classification, the 7D Emotional Vector model and their evaluation correspond to the previously reported work, and the methods for drift analysis, risk estimation and vali
+281|Normal|7.2	OVERALL METHODOLOGY
+282|Normal|The overall methodology is shown in Figure 7.1. It begins with data collection and pre-processing, followed by fine-tuning and evaluation of the RoBERTa-Large classifier. The 7D Emotional Vector model is then evaluated, and the proposed stages follow
+284|Normal|Figure 7.1 Overall methodology of the project
+285|Normal|7.3	DATA COLLECTION AND PRE-PROCESSING
+286|Normal|Insert the name, source, size and class distribution of the dataset used for emotion classification, the emotion labels used, the train, validation and test split, and the pre-processing steps applied. These details were not available while this repo
+287|Normal|For the proposed temporal analysis, a longitudinal collection of text entries from consenting students, each with a timestamp, is required. Confirm whether such data will be collected, its source, and the ethical approval obtained.
+288|Normal|7.4	EMOTION CLASSIFICATION USING ROBERTA-LARGE
+289|Normal|The emotion classifier is based on RoBERTa-Large (Liu et al., 2019), a Transformer encoder with 24 layers. As shown in Figure 7.2, the input text is converted into tokens by the model’s byte-level byte-pair-encoding tokeniser, passed through the enco
+291|Normal|Figure 7.2 Emotion classification pipeline using RoBERTa-Large
+292|Normal|The training and evaluation configuration of the two previously reported models is summarised in Table 7.1. Values that are not confirmed are left for completion.
+293|Normal|Table 7.1 Training configuration of the emotion classifier
+294|Normal|7.5	EVALUATION METRICS
+295|Normal|The emotion classifier is evaluated using accuracy, macro F1-score and weighted F1-score. Accuracy is the fraction of correct predictions, as given in Equation 7.1. For each class c, precision, recall and F1-score are defined by Equations 7.2 to 7.4,
+296|Normal|Accuracy = (Number of correct predictions) / (Total number of predictions)	(7.1)
+297|Normal|Pᶜ = TPᶜ / (TPᶜ + FPᶜ)	(7.2)
+298|Normal|Rᶜ = TPᶜ / (TPᶜ + FNᶜ)	(7.3)
+299|Normal|F1ᶜ = 2PᶜRᶜ / (Pᶜ + Rᶜ)	(7.4)
+300|Normal|The macro F1-score is the unweighted mean of the class-wise F1-scores, as given in Equation 7.5, so every class contributes equally. The weighted F1-score, given in Equation 7.6, weights each class by its number of samples nc, where N is the total nu
+301|Normal|Macro F1 = (1/C) Σᶜ₌₁ᶜ F1ᶜ	(7.5)
+302|Normal|Weighted F1 = Σᶜ₌₁ᶜ (nᶜ/N) F1ᶜ	(7.6)
+303|Normal|The 7D Emotional Vector model predicts continuous scores, so it is evaluated with regression-type metrics. Tolerance accuracy is the fraction of predicted scores whose absolute error from the target does not exceed a threshold τ, which is 0.15 in thi
+304|Normal|Tolerance accuracy = (1/n) Σᵢ₌₁ⁿ 1[|ŷᵢ − yᵢ| ≤ τ]	(7.7)
+305|Normal|RMSE = √[(1/n) Σᵢ₌₁ⁿ (yᵢ − ŷᵢ)²]	(7.8)
+306|Normal|R² = 1 − [Σᵢ₌₁ⁿ(yᵢ−ŷᵢ)² / Σᵢ₌₁ⁿ(yᵢ−ȳ)²]	(7.9)
+307|Normal|7.6	PREVIOUSLY REPORTED RESULTS
+308|Normal|The results previously reported for the 7-class emotion classifier are given in Table 7.2, and those for the 7D Emotional Vector model are given in Table 7.3. These values have not been re-verified while preparing this report and must be checked agai
+309|Normal|Table 7.2 Previously reported emotion-classification results
+311|Normal|The macro F1-score is lower than the weighted F1-score. This is consistent with weaker performance on classes that have fewer samples, since the macro average gives every class the same weight, but this interpretation can be confirmed only through a 
+312|Normal|Table 7.3 Previously reported results of the 7D Emotional Vector model
+314|Normal|The 7D tolerance accuracy of 89.18% is a regression-type metric. It measures the fraction of predicted scores that lie within ±0.15 of the target, and it must not be read as a classification accuracy or compared directly with the 65.13% accuracy of t
+315|Normal|dataset and split, and the scale of the scores from the evaluation log.
+317|Normal|7.7	SEVEN-DIMENSIONAL VECTOR MODEL, DRIFT AND RISK ESTIMATION
+318|Normal|7.7.1	Seven-Dimensional Emotional Vector Model
+319|Normal|The 7D Emotional Vector model has previously been reported, and its results are given in Table 7.3. Its architecture, training data and the way in which its target scores were obtained are to be confirmed from the project records and described in thi
+320|Normal|7.7.2	Drift Analysis (Proposed)
+321|Normal|The window length w is to be selected on the basis of the frequency of text entries. Window means and drifts are to be computed according to Equations 5.2 and 5.3.
+322|Normal|7.7.3	Risk Estimation (Proposed)
+323|Normal|The coefficients of Equation 5.4 and the risk-level thresholds are to be determined using validation data. Reference measures such as a student burnout questionnaire (Schaufeli et al., 2002) and, for depressive affect, the PHQ-9 (Kroenke et al., 2001
+324|Normal|7.8	VALIDATION PLAN (PROPOSED)
+325|Normal|The proposed validation has the following elements:
+326|List Paragraph|re-evaluation of the emotion classifier and the 7D Emotional Vector model, with per-class metrics and error analysis;
+327|List Paragraph|comparison of the dimension scores and risk estimates with responses of consenting students to validated questionnaires;
+328|List Paragraph|assessment of the faithfulness and usefulness of the explanations; and
+329|List Paragraph|review of the recommendations and the referral behaviour by qualified counsellors.
+330|Normal|7.9	PENDING WORK AND ITEMS REQUIRING VERIFICATION
+331|Normal|Table 7.4 lists the items that must be completed or verified for the report and the project to be finalised.
+332|Normal|Table 7.4 Pending work and items requiring verification
+333|Normal|CHAPTER - 8
+334|Normal|CONCLUSION
+335|Normal|8.1	GENERAL
+336|Normal|This chapter summarises the work, states its limitations and outlines the future work.
+337|Normal|8.2	SUMMARY
+338|Normal|This report presented an explainable emotion-aware conversational agent for academic burnout-risk estimation based on temporal emotion drift analysis. The report reviewed the foundational literature, identified the problem, stated the objectives, and
+339|Normal|8.3	LIMITATIONS
+340|Normal|The limitations of the current work are as follows. Only the emotion classifier and the 7D Emotional Vector model have been reported, and their figures are yet to be re-verified against the evaluation logs. The R² score of 0.5098 shows that a substan
+341|Normal|8.4	FUTURE WORK
+342|List Paragraph|complete and verify the evaluation of the emotion classifier and the 7D Emotional Vector model, including per-class analysis;
+343|List Paragraph|improve the explained variance of the 7D Emotional Vector model and validate its scores against established instruments;
+344|List Paragraph|collect longitudinal data with consent and ethical approval and implement the drift analysis and risk estimation;
+345|List Paragraph|implement and evaluate the explainability and recommendation modules with counsellor review; and
+346|List Paragraph|validate the risk estimates against established burnout and wellbeing instruments.
+347|Normal|APPENDICES
+348|Normal|APPENDIX 1: A MULTIMODAL EMOTION-AWARE CONVERSATIONAL AGENT
+349|Normal|Proposed data record schema
+350|Normal|Table A1.1 lists the fields of a data record proposed for the temporal analysis. The schema is part of the proposed design and has not been implemented.
+351|Normal|Table A1.1 Proposed data record schema for temporal analysis
+352|Normal|APPENDIX 2: A MULTIMODAL EMOTION-AWARE CONVERSATIONAL AGENT
+353|Normal|Proposed ethical and privacy safeguards
+354|Normal|The following safeguards are proposed for any use of the project with student data:
+355|List Paragraph|voluntary participation with informed consent and the right to withdraw;
+356|List Paragraph|institutional ethical approval before data collection;
+357|List Paragraph|pseudonymised storage with restricted access to the data;
+358|List Paragraph|clear communication that outputs are indications and not diagnoses; and
+359|List Paragraph|a defined route to human counselling support for students who need it.
+360|Heading 1|APPENDIX 3: BASE PAPER
+361|Normal|Insert the selected base paper title, authors, publication venue, year, DOI/URL, and the relevant paper copy or permitted supporting pages.
+362|Heading 1|APPENDIX 4: RESEARCH PAPER DETAILS
+363|Normal|Insert the details of the research papers referred to in this project, including title, authors, publication venue, year, DOI/URL, and their relevance to the project.
+364|Heading 1|APPENDIX 5: PUBLICATION DETAILS
+365|Normal|Insert the actual publication status and supporting evidence, if applicable. If no paper has been submitted or accepted, state the accurate status instead of claiming publication.
+366|Heading 1|APPENDIX 6: CERTIFICATE
+367|Normal|Insert the relevant certificate copy, if applicable. Ensure names, project title, issuing organization, and date are accurate.
+368|Normal|SUSTAINABLE DEVELOPMENT GOALS MAPPING
+369|Normal|The Sustainable Development Goals are a collection of 17 global goals designed as a blueprint to achieve a better and more sustainable future for all. The SDGs, set in 2015 by the United Nations General Assembly and intended to be achieved by the yea
+371|Normal|REFERENCES
+372|Normal|Demszky, D., Movshovitz-Attias, D., Ko, J., Cowen, A., Nemade, G. and Ravi, S. (2020) ‘GoEmotions: A Dataset of Fine-Grained Emotions’, Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, pp.4040–4054.
+373|Normal|Devlin, J., Chang, M.-W., Lee, K. and Toutanova, K. (2019) ‘BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding’, Proceedings of NAACL-HLT 2019, Minneapolis, pp.4171–4186.
+374|Normal|Ekman, P. (1992) ‘An Argument for Basic Emotions’, Cognition and Emotion, Vol.6, No.3–4, pp.169–200.
+375|Normal|Kroenke, K., Spitzer, R.L. and Williams, J.B.W. (2001) ‘The PHQ-9: Validity of a Brief Depression Severity Measure’, Journal of General Internal Medicine, Vol.16, No.9, pp.606–613.
+376|Normal|Liu, Y., Ott, M., Goyal, N., Du, J., Joshi, M., Chen, D., Levy, O., Lewis, M., Zettlemoyer, L. and Stoyanov, V. (2019) ‘RoBERTa: A Robustly Optimized BERT Pretraining Approach’, arXiv preprint arXiv:1907.11692.
+377|Normal|Lundberg, S.M. and Lee, S.-I. (2017) ‘A Unified Approach to Interpreting Model Predictions’, Advances in Neural Information Processing Systems, Vol.30, pp.4765–4774.
+378|Normal|Maslach, C. and Jackson, S.E. (1981) ‘The Measurement of Experienced Burnout’, Journal of Occupational Behaviour, Vol.2, No.2, pp.99–113.
+379|Normal|Ribeiro, M.T., Singh, S. and Guestrin, C. (2016) ‘“Why Should I Trust You?”: Explaining the Predictions of Any Classifier’, Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, pp.1135–1144.
+380|Normal|Russell, J.A. (1980) ‘A Circumplex Model of Affect’, Journal of Personality and Social Psychology, Vol.39, No.6, pp.1161–1178.
+381|Normal|Schaufeli, W.B., Martínez, I.M., Pinto, A.M., Salanova, M. and Bakker, A.B. (2002) ‘Burnout and Engagement in University Students: A Cross-National Study’, Journal of Cross-Cultural Psychology, Vol.33, No.5, pp.464–481.
+382|Normal|Multimodal Emotion Recognition in Conversations: A Survey of Methods, Trends, Challenges and Prospects. arXiv:2505.20511 (2025).
+383|Normal|T. Yun, H. Lim, J. Lee, M. Song (2024). TelME: Teacher-Leading Multimodal Fusion Network for Emotion Recognition in Conversation. arXiv:2401.12987.
+384|Normal|S. Dutta, S. Ganapathy (2025). LLM Supervised Pre-training for Multimodal Emotion Recognition in Conversations. arXiv:2501.11468.
+385|Normal|A Comprehensive Review of Multimodal Emotion Recognition: Techniques, Challenges, and Future Directions. Biomimetics, 10(7), Art. 418 (2025).
+386|Normal|Explainable AI for Mental Disorder Detection via Social Media: A Survey and Outlook. arXiv:2406.05984 (2024).
+387|Normal|Explainable Transformer Models for Human Emotion Recognition: A Multi-Method Explainability Study in the Context of Mental Health. Information (2026). doi:10.3390/info17050496.
+388|Normal|G. Feher et al. (2024). Mental Issues, Internet Addiction and Quality of Life Predict Burnout Among Hungarian Teachers: A Machine Learning Analysis. BMC Public Health, 24, Art. 2322. doi:10.1186/s12889-024-19797-9.
+389|Normal|R. Bhat (2025). Early Detection of Academic Burnout Using Student Interaction Logs and Machine Learning. IJRASET, 2025. A Systematic Approach to Fine-Tuning Transformers for Emotion Detection on the EmpatheticDialogues Benchmark. International Journa
+390|Normal|Emo Pillars: Knowledge Distillation to Support Fine-Grained Context-Aware and Context-Less Emotion Classification. arXiv:2504.16856 (2025).
+391|Normal|Explainable Transformer-CNN Fusion for Noise-Robust Speech Emotion Recognition. arXiv:2512.18298 (2025).
+392|Normal|R. Tapio (2025). Predicting Burnout in College Students: A Machine Learning Approach Using Decision Tree and Psychometric Data. Asian Journal of Probability and Statistics, 27(5), 50–60.
+393|Normal|Predicting Student Burnout in Blended Environments: A Complementary PLS-SEM and Machine Learning Approach. Interactive Learning Environments, 33(3), 2703–2717 (2024).
+394|Normal|Burnout Risk Profiles in Psychology Students: An Exploratory Study with Machine Learning. PMC (2025).
+395|Normal|R. K. Sinha et al. (2024). Facial Emotion Analysis for Burnout Prediction. IEEE AI in Education. doi:10.1109/11031490.
+396|Normal|Multimodal Hidden Markov Models for Persistent Emotional State Tracking. arXiv (2026).
+397|Normal|A. L. Mackey, B. I. Cuevas, S. Gauch (2025). TraceERC: Tracking Relational Awareness of Contextual, Character, and Emotional States in Emotion Recognition in Conversations. ScienceDirect
+398|Normal|United Nations (2015) ‘Transforming our World: The 2030 Agenda for Sustainable Development’, Resolution A/RES/70/1, United Nations General Assembly, New York.
+412|Normal|APPENDIX 2
+413|Normal|PUBLICATION APPLICATION DETAILS
+
+=== TABLES SUMMARY ===
+T0: 1x2
+   | SRI KRISHNA COLLEGE OF TECHNOLOGY
+(An Au
+T1: 1x2
+  SIGNATURE
+
+Dr. Venkata Lakshmi
+HEAD OF T | SIGNATURE
+
+Dr. K. Vimala
+SUPERVISOR
+Assi
+T2: 1x2
+  INTERNAL EXAMINER | EXTERNAL EXAMINER
+T3: 4x3
+  Name | Reg. No. | Signature
+  NASHIFA N | 727823TUAD105 | 
+  NEELA RATHNAM K U | 727823TUAD107 | 
+T4: 10x3
+  Table No. | Title | Page No.
+  1.1 | Implementation status of the KURAL compo | 3
+  2.1 | Foundational works reviewed and their re | 7
+T5: 7x3
+  Figure No. | Title | Page No.
+  5.1 | Seven-dimensional emotional representati | 13
+  5.2 | Schematic of temporal emotion drift comp | 15
+T6: 11x2
+  Abbreviations | Expansion
+  AI | Artificial Intelligence
+  BERT | Bidirectional Encoder Representations fr
+T7: 7x3
+  Component | Description | Status
+  Emotion classification | RoBERTa-Large classifier for emotion rec | Previously reported;
+  Seven-dimensional representation | 7D Emotional Vector model producing scor | Previously reported;
+T8: 12x3
+  Work | Contribution | Relevance to the project
+  Maslach and Jackson (1981) | Burnout described as emotional exhaustio | Conceptual basis of burnout
+  Schaufeli et al. (2002) | Burnout and engagement studied in univer | Student-specific definition of burnout
+T9: 8x3
+  Dimension | Intended meaning | Intended interpretation
+  Stress | Perceived pressure or strain arising fro | Higher value is adverse
+  Anxiety | Worry or apprehension about academic or  | Higher value is adverse
+T10: 9x3
+  Block | Input | Output
+  Text input | Student-written text with timestamp | Text entries
+  Pre-processing | Raw text entries | Cleaned and tokenised sequences
+T11: 12x2
+  Item | Value
+  Dataset | Confirm dataset name and source
+  Number of emotion classes | Confirm number and names of classes
+T12: 4x3
+  Metric | Value (%) | Status
+  7-class emotion classification accuracy | 65.13 | Previously reported
+  Macro F1-score | 60.78 | Previously reported
+T13: 4x3
+  Metric | Value | Status
+  7D tolerance accuracy (±0.15) | 89.18% | Previously reported
+  RMSE | 0.0944 | Previously reported
+T14: 9x2
+  Item | Required action
+  Dataset and training details | Confirm the dataset, class labels, split
+  Reported metrics | Re-verify the classification and 7D resu
+T15: 8x3
+  Field | Description | Type
+  Pseudonymous student ID | Identifier that does not reveal the iden | Text
+  Timestamp | Date and time of the text entry | Date-time
+T16: 6x2
+  Questions | Answers
+  Which SDGs does the project directly add | SDG 3 – Good Health and Well-being (stud
+  What strategies or actions are being imp | Early text-based detection of emotional 

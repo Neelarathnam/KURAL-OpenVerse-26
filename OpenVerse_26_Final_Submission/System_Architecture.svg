@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="720" viewBox="0 0 980 720">
+  <rect width="980" height="720" fill="#eef2f1"/>
+  <text x="40" y="48" font-family="Georgia, serif" font-size="28" fill="#1e3a5f">KURAL System Architecture  OpenVerse '26</text>
+  <text x="40" y="78" font-family="Segoe UI, sans-serif" font-size="14" fill="#5b6b7c">Genuine RoBERTa-large inference · TEDA · ESI · ABRE · Explainable support</text>
+
+  <rect x="340" y="110" width="300" height="56" rx="12" fill="#1e3a5f"/>
+  <text x="490" y="145" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" fill="#fff">Student Conversation</text>
+
+  <line x1="490" y1="166" x2="490" y2="200" stroke="#0f766e" stroke-width="3"/>
+
+  <rect x="300" y="200" width="380" height="56" rx="12" fill="#fff" stroke="#0f766e" stroke-width="2"/>
+  <text x="490" y="235" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" fill="#1c2430">Input Validation + Safety Screening</text>
+
+  <line x1="490" y1="256" x2="490" y2="290" stroke="#0f766e" stroke-width="3"/>
+
+  <rect x="260" y="290" width="460" height="70" rx="12" fill="#0f766e"/>
+  <text x="490" y="320" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" fill="#fff">RoBERTa-large · 7-class Emotion Classification</text>
+  <text x="490" y="342" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#d9f3ef">joy · neutral · anger · optimism · confusion · sadness · anxiety</text>
+
+  <line x1="490" y1="360" x2="490" y2="394" stroke="#0f766e" stroke-width="3"/>
+
+  <rect x="260" y="394" width="460" height="56" rx="12" fill="#fff" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="490" y="428" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" fill="#1c2430">Seven-Dimensional Emotional Profiling</text>
+
+  <line x1="490" y1="450" x2="490" y2="484" stroke="#0f766e" stroke-width="3"/>
+
+  <rect x="80" y="484" width="240" height="70" rx="12" fill="#fff" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="200" y="514" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" fill="#1e3a5f">TEDA</text>
+  <text x="200" y="536" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#5b6b7c">Temporal drift / trends</text>
+
+  <rect x="370" y="484" width="240" height="70" rx="12" fill="#fff" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="490" y="514" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" fill="#1e3a5f">ESI</text>
+  <text x="490" y="536" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#5b6b7c">Emotional stability index</text>
+
+  <rect x="660" y="484" width="240" height="70" rx="12" fill="#fff" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="780" y="514" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" fill="#1e3a5f">ABRE</text>
+  <text x="780" y="536" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#5b6b7c">Burnout risk estimation</text>
+
+  <line x1="200" y1="554" x2="200" y2="590" stroke="#0f766e" stroke-width="2"/>
+  <line x1="490" y1="554" x2="490" y2="590" stroke="#0f766e" stroke-width="2"/>
+  <line x1="780" y1="554" x2="780" y2="590" stroke="#0f766e" stroke-width="2"/>
+  <line x1="200" y1="590" x2="780" y2="590" stroke="#0f766e" stroke-width="2"/>
+  <line x1="490" y1="590" x2="490" y2="610" stroke="#0f766e" stroke-width="3"/>
+
+  <rect x="230" y="610" width="520" height="70" rx="12" fill="#1e3a5f"/>
+  <text x="490" y="640" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" fill="#fff">Explainable Insights + Personalized Academic Support</text>
+  <text x="490" y="662" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#d9f3ef">Dashboard · Judge Demo Mode · Non-clinical disclaimers</text>
+</svg>

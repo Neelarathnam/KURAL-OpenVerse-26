@@ -1,0 +1,339 @@
+Pages: 83
+
+=== HEADING-LIKE ===
+p4: ABSTRACT
+p4: entity. The framework integrates ML Study Creation and Dataset Evidence Registration,
+p4: Versioning and Fingerprinting, Semantic Change Analysis, Dataset Profiling, Deterministic
+p4: Model Impact Analysis, Reproducibility Engineering and AI -Assisted Insights. Dataset
+p4: and artefacts, enabling Model Impact Analysis to evaluate the effect iveness of dataset
+p4: NumPy and Scikit -learn. Dataset evidence, analytical results, experiment metadata and
+p5: ACKNOWLEDGEMENT
+p6: 6.2 ML STUDIES SECTION 1 22
+p6: 6.3 ML STUDIES SECTION 2 23
+p6: 6.4 DATASET REGISTRATION PAGE 24
+p6: 6.5 MULTI-MODEL TRAINING RESULTS 25
+p6: 6.6 MULTI-MODEL SUMMARY SECTION 25
+p6: 6.7 MULTI-MODEL TRAINING METRICS SECTION 26
+p6: 6.8 VERSIONING AND FINGERPRINTING PAGE 28
+p6: 6.9 SEMANTIC CHANGE ANALYSIS 29
+p6: 7.1 DATASET DIAGNOSIS PAGE 38
+p6: 7.2 DATASET QUALITY ISSUES SECTION 39
+p6: 7.3 V ARIANT GENERATOR PAGE 40
+p8: 1 INTRODUCTION 1
+p8: 1.1 EXISTING SYSTEMS 2
+p8: 1.2 LIMITATIONS OF EXISTING
+p8: 1.3 PROPOSED SYSTEM 3
+p8: 1.4 PROBLEM STATEMENT 3
+p8: 1.5 SCOPE OF THE PROJECT 4
+p8: 2 LITERATURE REVIEW 6
+p8: 2.1 DATA CENTRIC AI & DATA QUALITY
+p8: 2.2 EXPLAINABLE AI AND DRIFT-AWARE
+p8: 2.3 SEMANTIC CHANGE AND
+p8: 2.4 DATA LEAKAGE AND SPLIT SAFE
+p8: 2.5 DATASET V ARIANTS AND MODEL
+p8: 2.6 MLOPS AND REPRODUCIBILITY 8
+p8: 2.7 RESEARCH GAP 9
+p9: 4.1 SOLUTION FOR ML STUDY MANAGEMENT
+p9: AND DATASET EVIDENCE REGISTRATION
+p9: 4.2 ML STUDY , DATASET EVIDENCE AND
+p9: 4.3 SEMANTIC CHANGE ANALYSIS 16
+p9: 4.4 DATASET PROFILING AND
+p9: 4.5 DATASET V ARIANT GENERATION AND
+p9: 4.6 PRE-TRAINING HANDOFF 18
+p9: 4.7 MULTI-MODEL TRAINING AND MODEL
+p9: 4.8  REPRODUCIBILITY ENGINEERING 19
+p9: 4.9 STUDY SUMMARY AND AI-ASSISTED
+p9: 4.10 INTEGRATED SOLUTION 20
+p9: 5.1 THREE-TIER ARCHITECTURE 21
+p9: 5.2 REACT.JS FRONTEND ARCHITECTURE 22
+p9: 5.3 FASTAPI BACKEND ARCHITECTURE 25
+p9: 5.3.1 STUDY AND DATASET
+p10: 5.3.4 DATASET PROFILING AND
+p10: 5.4 DATA AND PERSISTENCE LAYER 26
+p10: 5.5 MULTI-MODEL TRAINING AND
+p10: 5.6 REPRODUCIBILITY ENGINEERING
+p10: 5.7 COMPONENT INTERACTION FLOW
+p10: 6 METHODOLOGY 31
+p10: 6.1 OVERVIEW 31
+p10: 6.2 DATA COLLECTION AND DATASET
+p10: 6.3 DATASET VERSIONING AND
+p10: 6.4 SEMANTIC CHANGE ANALYSIS 33
+p10: 6.5 DATASET PROFILING 34
+p10: 6.6 DATASET DIAGNOSIS 35
+p10: 6.7 DATASET V ARIANT GENERATION 36
+p10: 6.8 PRE-TRAINING HANDOFF 36
+p10: 6.9 MULTI-MODEL TRAINING 37
+p10: 6.10 PERFORMANCE RESULTS 38
+p10: 6.11 REPRODUCIBILITY ENGINEERING 38
+p11: 6.12 AI-ASSISTED INSIGHTS 38
+p11: 6.13 STUDY SUMMARY AND LIFECYCLE 38
+p11: 7 CONCLUSION 40
+p11: 7.1 CONCLUSION 40
+p11: 7.2 FUTURE SCOPE 42
+p11: APPENDIX 1: BASE PAPER
+p11: APPENDIX 2 : RESEARCH PAPER
+p11: APPENDIX 3 : SOURCE CODE
+p11: APPENDIX 4 : PUBLICATION DETAILS
+p12: CHAPTER 1
+p12: INTRODUCTION
+p12: performed and whether it improved the dataset.
+p12: 1.1   EXISTING SYSTEMS
+p12: experiment and model tracking, while DVC provides dataset and pipeline versioning. Great
+p12: analysis. LakeFS and Pachyderm also support dataset versioning and pipeline management.
+p12: limits end-to-end dataset traceability.
+p13: 1.2   LIMITATIONS OF EXISTING SYSTEMS
+p13: • Dataset registration, versioning, diagnosis, preprocessing and experimentation are
+p13: • Version histories do not always explain the magnitude or meaning of dataset
+p13: • Individual quality measurements do not provide a consolidated dataset -readiness
+p13: • Datasets may proceed to training without verifying the target, features and
+p13: validation requirements.
+p13: • Dataset-quality improvements are not consistently connected with model -
+p13: • Experiments become difficult to reproduce when dataset and configuration
+p13: 1.3   PROPOSED SYSTEM
+p13: A The proposed system is a unified data -centric MLOps framework that manages dataset
+p13: contextual information associated with each dataset.
+p13: Dataset identity, integrity, and provenance are established using version identifiers,
+p14: dataset.
+p14: The Pre -training Handoff verifies dataset identity, target and feature scope, diagnosis
+p14: dataset interventions produce meaningful improvements in model performance.
+p14: deterministic results without modifying the underlying computations.
+p14: Objectives of the Proposed System
+p14: The objectives of the proposed system are:
+p14: 1. To provide structured ML study creation and dataset evidence registration.
+p14: 2. To maintain dataset identity, integrity, version history, fingerprints, and lineage.
+p14: 3. To analyse semantic and distributional changes using SCM and DSI.
+p14: 4. To profile datasets and assess readiness and leakage risks using MLRS and LRS.
+p14: 5. To generate reproducible dataset variants and rank them using VRS.
+p14: 6. To verify experimental requirements through a controlled Pre-training Handoff.
+p14: 7. To compare original and improved datasets through Multi -Model Training and
+p15: 8. To preserve experiment configurations, evaluation results, models, and reproducibil-
+p15: 9. To provide interactive study summaries and AI-assisted explanations of determinis-
+p15: 1.4   PROBLEM STATEMENT
+p15: Conventional ML workflows lack integrated support for tracking dataset evolution,
+p15: dataset analysis, model experimentation, and reproducibility.
+p15: 1.5   SCOPE OF THE PROJECT
+p16: CHAPTER 2
+p16: LITERATURE REVIEW
+p16: beyond model optimization toward dataset -quality assessment, versioning, provenance,
+p16: 2.1 DATA-CENTRIC AI AND DATA QUALITY ASSESSMENT
+p16: The proposed framework extends them through dataset profiling and the Machine Learning
+p17: 2.2 DATASET VERSIONING, FINGERPRINTING AND PROVENANCE
+p17: proposed “Standardised Versioning of Datasets: A FAIR -Compliant Proposal,”  published in
+p17: associated with a verifiable dataset state.
+p17: 2.3 SEMANTIC CHANGE AND DISTRIBUTION SHIFT
+p17: 2.4 DATA LEAKAGE AND SPLIT-SAFE PREPROCESSING
+p18: 2.5 DATASET V ARIANTS AND MODEL IMPACT
+p18: whether improvements in data quality result in better predictive performance.
+p18: 2.6 MLOps AND REPRODUCIBILITY
+p18: tailed dataset-level diagnosis and semantic-change measurement.
+p18: not integrate dataset readiness, leakage risk and variant-ranking scores.
+p19: uation results and generated artefacts.
+p19: 2.7 RESEARCH GAP
+p19: a dataset.
+p19: Dataset Evidence → Versioning and Fingerprinting → SCM and DSI Analysis → Profiling and
+p20: CHAPTER 3
+p20: Machine learning systems depend heavily on the datasets used for training and evaluation.
+p20: dataset-centric problems.
+p20: 3.2 PROBLEM 1: INSUFFICIENT DATASET IDENTITY AND LIFECYCLE
+p20: Datasets are commonly identified through filenames or manually assigned version numbers.
+p20: PROBLEM 2: LIMITED INTERPRETATION OF DATASET VERSION
+p21: A technically clean dataset may still produce unreliable models when target -derived,
+p21: PROBLEM 5: MANUAL AND NON -REPRODUCIBLE DATASET
+p21: These operations may replace the original dataset without pres erving their parameters or
+p22: protocol, random seed, grouping requirements and split-safe preprocessing constraints.
+p22: PROBLEM 7: WEAK CONNECTION BETWEEN DATASET
+p22: An improvement in dataset -quality measures does not guarantee better predictive
+p22: Machine learning results depend on the dataset version, preprocessing operations, feature
+p22: deterministic results.
+p22: 3.10 PROBLEM SUMMARY
+p22: Dataset Evidence → Versioning and Fingerprinting → SCM and DSI Analysis → Profiling
+p23: CHAPTER 4
+p23: OBJECTIVES
+p23: 4.1 PRIMARY OBJECTIVE
+p23: 4.2 SPECIFIC OBJECTIVES
+p23: The specific objectives of FedRepro are as follows:
+p23: 1. To establish structured ML study management by providing a centralized workspace for
+p23: 2. To support Dataset Evidence Registration by recording source evidence, collection details,
+p23: checksums and supporting metadata for every dataset registered within an ML study.
+p23: 3. To implement dataset versioning, fingerprinting and lineage by assigning unique version
+p23: maintaining parent-child relationships between dataset versions.
+p23: 4. To analyze dataset evolution quantitatively using Semantic Change Magnitude (SCM) and
+p23: successive dataset versions.
+p23: 5. To perform comprehensive Dataset Profiling by examining dataset dimensions, data types,
+p23: 6. To assess machine learning readiness risk by computing the ML Readiness Risk Score
+p24: 7. To identify potential data leakage risks by computing a separate Leakage Risk Score (LRS)
+p24: 8. To generate reproducible dataset variants by applying diagnosis -driven preprocessing and
+p24: 9. To evaluate and rank generated variants using the Variant Readiness Score (VRS), enabling
+p24: 10. To establish a controlled Pre-training Handoff by verifying dataset identity, target and feature
+p24: random seed, grouping requirements and split-safe preprocessing constraints.
+p24: 11. To perform Multi-Model Training and Model Impact Analysis by evaluating original datasets
+p24: 12. To support reproducible machine learning engineering by preserving every training execution
+p24: as an independent experiment with its dataset fingerprint, variant recipe, feature scope,
+p24: 13. To provide an interactive and exportable study summary that consolidates dataset versions,
+p24: semantic-change results, profiling statistics, diagnosis findings, generated variants,
+p24: 14. To provide AI-assisted insights that translate deterministic dataset and model analytics into
+p24: The Phase I objectives focus on structured tabular datasets, dataset lifecycle analytics,
+p25: CHAPTER 5
+p25: 5.1 SOLUTION FOR ML STUDY MANAGEMENT AND DATASET
+p25: Dataset Evidence Registration records the uploaded dataset together with its source
+p25: confusion when users manage multiple datasets or experiments within the platform.
+p25: 5.2 ML STUDY, DATASET EVIDENCE AND VERSION MANAGEMENT
+p25: exact dataset used in an experiment. FedRepro therefore combines Dataset Versioning with
+p26: 1. File fingerprint: Represents the exact bytes of the uploaded dataset file.
+p26: 2. Schema fingerprint:  Represents canonicalized column names, data types and structural
+p26: 3. Metadata fingerprint:  Represents canonicalized contextual metadata associated with the
+p26: dataset.
+p26: 4. Combined fingerprint: Connects the file, schema and metadata evidence into a consolidated
+p26: dataset identity.
+p26: 5.3 SEMANTIC CHANGE ANALYSIS
+p26: 5.4  DATASET PROFILING AND DETERMINISTIC DIAGNOSIS
+p26: Dataset Profiling examines each registered version, including:
+p26: • Dataset dimensions and data types
+p27: 5.5 DATASET V ARIANT GENERATION AND RANKING
+p27: General The framework converts diagnosis findings into corrective action through Dataset
+p28: 5.6 PRE-TRAINING HANDOFF
+p28: The Pre -training Handoff creates a controlled boundary between dataset preparation and
+p28: • Dataset or variant identity and fingerprint
+p28: • Stratification, grouping or temporal requirements
+p28: 5.7 MULTI-MODEL TRAINING AND MODEL IMPACT ANALYSIS
+p28: • Dataset version or variant
+p29: • Dataset and handoff fingerprints
+p29: 5.8  REPRODUCIBILITY ENGINEERING
+p29: Study Evidence → Dataset Fingerprint → Version → Analytics → Diagnosis → Variant Recipe →
+p29: 5.9  STUDY SUMMARY AND AI-ASSISTED INSIGHTS
+p29: The interactive Study Summary consolidates dataset versions, lineage, fingerprints,
+p30: 5.10 INTEGRATED SOLUTION
+p30: whether dataset interventions result in meaningful changes in predictive performance.
+p30: AI-assisted explanations make the results accessible for inspection and reporting.
+p31: CHAPTER 6
+p31: 6.1 THREE-TIER ARCHITECTURE:
+p31: 3000. It provides the user interface for study creation, dataset registration, dataset analysis,
+p31: 8000. It contains the core business and analytical logic of the system, including dataset versioning,
+p32: dataset   upload, API calls, interactive
+p32: visualization of dataset analytics,
+p32: variants, and model results.
+p32: Tier 2 – Application FastAPI + Uvicorn 8000 Dataset analytics, SCM/DSI compu-
+p32: Dataset/Model Arti-
+p32: Storage of datasets, metadata,
+p33: 6.2 REACT.JS FRONTEND ARCHITECTURE
+p33: the ML lifecycle, including ML Study Creation and Dataset Registration, Versioning and
+p33: the initial traceable record used throughout the dataset lifecycle.
+p34: verify dataset identity and trace dataset evolution.
+p35: Figure 6.4 Dataset Registration Page
+p35: and tables to provide the evidence required by the diagnosis module.
+p35: passed checks are retained to provide a complete audit of dataset quality.
+p36: Figure 6.5 Multi-Model Training Results Page
+p38: timestamp, dataset version, selected variant, validation configuration, models evaluated,
+p38: ModelImpactAnalysis.js: Analyzes how dataset evolution and preprocessing interventions
+p38: so that the exact dataset-to-model experiment can be traced and reconstructed.
+p39: 6.3 FASTAPI BACKEND ARCHITECTURE
+p39: 6.3.1 Study and Dataset Management
+p39: The study management module creates and maintains individual ML studies. Each study
+p39: through dataset lineage. The framework computes file, schema, metadata, and combined
+p39: and allow changes between successive dataset versions to be traced.
+p40: The module computes Semantic Change Magnitude (SCM) to quantify the overall magnitude of
+p40: meaningful dataset evolution.
+p40: 6.3.4 Dataset Profiling and Diagnosis
+p40: The resulting issues and recommendations are used by the Variant Generator.
+p41: The Pre-Training Handoff validates the selected dataset version and variant before model
+p41: 6.4 DATA AND PERSISTENCE LAYER
+p41: The persistence layer stores the information generated throughout the dataset and model
+p41: Dataset Versions Version identifiers, parent relationships and dataset metadata
+p42: Dataset Analytics SCM, DSI and profiling results
+p42: Variants Generated datasets, preprocessing recipes and VRS results
+p42: 6.5 MULTI-MODEL TRAINING AND EXPERIMENTATION
+p42: The Multi-Model Training module evaluates multiple machine learning algorithms under a
+p43: Data Preparation Dataset + recipe Training-ready features
+p43: Model Training Prepared dataset Trained model results
+p43: Impact Analysis Multiple experiment results Dataset-to-model performance
+p43: 6.6 REPRODUCIBILITY ENGINEERING
+p43: with dataset analytics and model results to provide a consolidated lifecycle view.
+p44: 6.7 COMPONENT INTERACTION FLOW
+p44: preprocessing interventions, and model results into a traceable experiment record.
+p44: React Frontend → FastAPI Backend:  Sends REST API requests containing study, dataset,
+p44: FastAPI → Versioning and Fingerprinting:  Registers the dataset version, lineage, and
+p44: FastAPI → Semantic Analysis:  Computes SCM and DSI for applicable dataset -version
+p44: FastAPI → Variant Generator: Generates reproducible dataset variants and computes VRS.
+p44: FastAPI → Reproducibility Engine:  Stores dataset, preprocessing, validation, model, and
+p45: CHAPTER 7
+p45: METHODOLOGY
+p45: 7.1 OVERVIEW
+p45: The proposed framework follows a structured data -centric MLOps methodology in which
+p45: through  controlled machine learning experiments. The methodology emphasizes dataset
+p45: 7.2 DATA COLLECTION AND DATASET ANALYSIS
+p45: Dataset Source Records dataset origin
+p46: Owner Records dataset responsibility
+p46: Context Notes Provides additional dataset information
+p46: 7.3 DATASET VERSIONING AND FINGERPRINTING
+p46: a dataset evolves over time.
+p47: 7.4 SEMANTIC CHANGE ANALYSIS
+p47: Semantic Change Analysis determines how significantly a dataset version differs from its
+p47: SCM represents the overall magnitude of meaningful change between two dataset versions.
+p48: 7.5 DATASET PROFILING
+p48: evidence that can be consumed by the Diagnosis module.
+p49: 7.6 DATASET DIAGNOSIS
+p49: The Diagnosis module transforms profiling evidence into structured machine learning qual-
+p49: Figure 7.1 Dataset Diagnosis Page
+p50: lems and successfully validated dataset characteristics.
+p50: Figure 7.2 Dataset Quality Issues Section
+p51: 7.7 DATASET V ARIANT GENERATION
+p51: The Variant Generator converts diagnosis findings into reproducible dataset improvement
+p51: dataset variants so that the effect of each preprocessing strategy can be measured and
+p51: while maintaining the validity and usability of the dataset.
+p52: 7.8 PRE-TRAINING HANDOFF
+p52: requirements, and applicable split constraints.
+p52: the Multi-Model Training module.
+p52: 7.9 MULTI-MODEL TRAINING
+p52: The Multi-Model Training module evaluates multiple machine learning algorithms using a
+p53: 7.10 PERFORMANCE RESULTS
+p53: Model Impact Analysis connects changes in dataset quality with changes in downstream
+p53: experiments performed using different dataset versions and generated variants.
+p53: SCM and DSI provide information about how the dataset changed, while MLRS and LRS
+p53: 7.11 REPRODUCIBILITY ENGINEERING
+p53: and model settings produced a particular experimental result.
+p54: 7.12 AI-ASSISTED INSIGHTS
+p54: 7.13 STUDY SUMMARY AND LIFECYCLE OUTPUT
+p55: CHAPTER 8
+p55: CONCLUSION
+p55: 8.1 CONCLUSION
+p55: This project developed an intelligent data -centric MLOps framework integrating dataset
+p55: SCM and DSI measure semantic and distributional changes between dataset versions.
+p55: generated and ranked using VRS without replacing the original dataset.
+p55: The Pre -training Handoff verifies the dataset, target, features, preprocessing recipe,
+p55: 8.2 FUTURE WORK
+p56: work for dataset versioning, semantic -change analy-
+p56: LRS, VRS, model evaluation metrics, dataset im-
+p56: provement results, and reproducibility evidence gen-
+p56: vant to the project’s objectives?
+p56: bles traceable dataset management and reproducible
+p57: CHAPTER 9
+p57: APPENDIX 1
+p57: decisions made during development, and reproduce previously obtained results.
+p58: analytical diagnosis and controlled dataset improvement.
+p58: APPENDIX 2
+p58: 1. DREAMER: A Computational Framework to Evaluate Readiness of Datasets for Machine
+p58: design of dataset profiling and the Machine Learning Readiness Risk Score.
+p58: 2. Automated Provenance-Based Screening of ML Data Preparation Pipelines
+p59: dataset lineage.
+p59: 3. Testing the Use of a Large Language Model for Performing Data Quality Assessment
+p59: 4. Machine Learning Operations: Overview, Definition, and Architecture
+p59: 5. An Abstract Interpretation-Based Data Leakage Static Analysis
+p59: 6. Mission Reproducibility: An Investigation on Reproducibility Issues in Machine Learning
+p60: software environments and experiment artefacts.
+p60: 7. Data-Centric Artificial Intelligence
+p60: 8. Standardised Versioning of Datasets: A FAIR-Compliant Proposal
+p60: 9. A Survey on Dataset Quality in Machine Learning
+p60: 10. Capturing End-to-End Provenance for Machine Learning Pipelines
+p60: 2025. The paper introduced a W3C PROV -compliant provenance model and the MLflow2PROV
+p61: APPENDIX 3
+p78: POST /studies/{study_id}/datasets Uploads and registers dataset evidence for the study
+p78: GET /studies/{study_id}/versions Retrieves registered dataset versions and lineage
+p78: GET /versions/{version_id} Returns metadata and evidence for a dataset version
+p79: Returns dataset profiling statistics and quality observations
+p79: Generates reproducible dataset variants from selected
+p79: Retrieves generated variants and their VRS results
+p80: APPENDIX 4
+p82: CHAPTER 10
+p82: REFERENCES
+p82: Kolachalama, “DREAMER: A Computational Framework to Evaluate Readiness of Datasets for
+p83: Software, Elsevier, 2024.

@@ -1,0 +1,95 @@
+============================================================
+  KURAL EVALUATION REPORT
+  Dataset : test.csv  (7171 samples)
+  Model   : kural-roberta
+  Device  : cpu
+============================================================
+
+── 7D REGRESSION QUALITY ──
+  Dimension                     RMSE      MAE       R²  Status
+  ----------------------------------------------------------------
+  Stress                      0.1904   0.1461  -0.1830  ❌ High
+  Anxiety                     0.1610   0.1248  -0.3783  ⚠️  OK
+  Depressive Affect           0.1453   0.1092  -0.5208  ⚠️  OK
+  Positive Affect             0.2207   0.1765  -0.2139  ❌ High
+  Cognitive Clarity           0.1450   0.1092  -1.4977  ⚠️  OK
+  Social Connectedness        0.1133   0.0902  -0.0957  ✅ Good
+  Motivation                  0.1912   0.1521  -0.5930  ❌ High
+  Overall                     0.1700   0.1297  -0.3813
+
+── 7D AGREEMENT METRICS ──
+  Mean Agreement Score (1 - MAE) : 87.0%
+  Within ±0.20 Agreement      : 78.3%
+  Variance-weighted R²            : -0.3813
+  Note: Agreement is not classification accuracy; it measures distance from the target 7D vector.
+
+── EMOTION LABEL ACCURACY ──
+  Overall Accuracy : 2952/7171 = 41.2%
+  Macro F1         : 0.2790
+  Weighted F1      : 0.4190
+  Macro Precision  : 0.2790
+  Macro Recall     : 0.3245
+  (55–75% accuracy is expected — GoEmotions→simple mapping is lossy)
+
+── PER-CLASS BREAKDOWN ──
+              precision    recall  f1-score   support
+
+       anger       0.56      0.45      0.50      1323
+     anxiety       0.15      0.41      0.22       102
+   confusion       0.20      0.61      0.30       300
+         joy       0.76      0.65      0.70      2120
+  loneliness       0.00      0.00      0.00         0
+     neutral       0.23      0.11      0.15      1781
+    optimism       0.26      0.38      0.31      1304
+     sadness       0.34      0.32      0.33       241
+      stress       0.00      0.00      0.00         0
+
+    accuracy                           0.41      7171
+   macro avg       0.28      0.32      0.28      7171
+weighted avg       0.46      0.41      0.42      7171
+
+── BURNOUT LEVEL ACCURACY ──
+  Overall Accuracy : 4998/7171 = 69.7%
+  Burnout Score RMSE: 0.1116
+              precision    recall  f1-score   support
+
+         Low       0.95      0.68      0.79      6095
+      Medium       0.31      0.80      0.44      1076
+
+    accuracy                           0.70      7171
+   macro avg       0.63      0.74      0.62      7171
+weighted avg       0.85      0.70      0.74      7171
+
+── TOP 10 ERROR PATTERNS (true → predicted) ──
+  neutral      → optimism      685 times
+  joy          → optimism      396 times
+  optimism     → neutral       358 times
+  neutral      → confusion     298 times
+  neutral      → joy           244 times
+  anger        → optimism      202 times
+  neutral      → anger         193 times
+  optimism     → confusion     191 times
+  anger        → neutral       163 times
+  optimism     → anger         116 times
+
+── 5 SAMPLE MISCLASSIFIED TEXTS ──
+
+  Text      : *When.* When he wins.
+  True      : anger
+  Predicted : optimism
+
+  Text      : Your welcome. Feel free to share it to those who also need it. 👍
+  True      : neutral
+  Predicted : joy
+
+  Text      : The end was kinda meeeehhhh. Like Season 9 AMIRITE THX
+  True      : neutral
+  Predicted : optimism
+
+  Text      : I thought it would be neat to look back on predictions pre Fa and Draft.
+  True      : neutral
+  Predicted : joy
+
+  Text      : Is it you, Mr. [NAME]?
+  True      : neutral
+  Predicted : confusion

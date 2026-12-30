@@ -1,0 +1,35 @@
+ORGANIZER NOTE — OpenVerse '26 Final Round
+Project: KURAL — Emotionally Intelligent Academic Wellbeing Companion
+Team: ThinkInnov (Neela Rathnam K U, Nashifa N, Tharunmithran S K)
+
+What KURAL solves
+Students under academic pressure need more than a generic chatbot. KURAL converts natural-language conversations into multidimensional emotional indicators, tracks change over time, and offers explainable, non-clinical academic wellbeing support.
+
+Why it is innovative
+KURAL combines (1) fine-tuned RoBERTa-large seven-class emotion recognition, (2) seven-dimensional emotional profiling, (3) longitudinal analytics (TEDA, ESI, ABRE), and (4) transparent "Why this insight?" explanations. It is not single-label sentiment analysis and does not claim clinical diagnosis.
+
+How to access the demo
+1) Local full system: frontend http://localhost:5173  · backend http://localhost:8000/health
+2) Judge-friendly path (no account): http://localhost:5173/demo
+3) Public URL: [PENDING — not published until hosting approval]
+4) GitHub repository: [PENDING — remote creation requires team approval]
+
+Which scenario judges should try first
+Open /demo and run Scenario 1 (Examination Stress) for live RoBERTa inference, emotion probabilities, 7D radar, explainability, and supportive recommendations.
+Then run Scenario 2 (Progressive Academic Exhaustion) to see synthetic multi-session history powering TEDA drift, ESI stability, and ABRE burnout-risk factors. Synthetic history is clearly labeled.
+
+Relevant limitations
+- Non-clinical academic support only; not a mental-health diagnosis system.
+- RoBERTa-large is resource-heavy; free public hosts may not run full inference.
+- Explanations are rule-based pipeline attributions (not SHAP/LIME).
+- Previously reported research metrics are labeled as such; do not treat them as clinical validation.
+
+Attribution and new work
+Existing research contributions (model, 7D framework, TEDA/ESI/ABRE concepts, evaluation narrative) are preserved and attributed.
+OpenVerse edition enhancements: pipeline integration of TEDA/ESI/ABRE/safety/XRE, judge demo mode, premium landing + AI Transparency pages, health/inference transparency, documentation and submission packaging.
+AI-assisted development tools (including NexusCode/Cursor as applicable) were used; prior research is not concealed.
+
+Team contributions (proposed; update to match actual commits)
+- Neela Rathnam K U — AI/ML backend, model verification, TEDA/ESI/ABRE integration, explainability
+- Nashifa N — frontend/UI, dashboard/demo visualization, screenshots, report polish
+- Tharunmithran S K — testing, deployment notes, integration checks, technical documentation

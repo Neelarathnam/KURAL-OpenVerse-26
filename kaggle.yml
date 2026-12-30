@@ -1,0 +1,10 @@
+project: final-train
+kernel_slug: neelarathnam/final-train
+code_file: training\final_train.ipynb
+accelerator: none
+internet: false
+privacy: private
+datasets: []
+competitions: []
+outputs:
+  download_to: .kaggle-outputs/

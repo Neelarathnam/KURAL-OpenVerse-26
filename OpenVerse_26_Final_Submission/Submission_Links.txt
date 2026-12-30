@@ -1,0 +1,19 @@
+OpenVerse '26 — CampusCode / Organizer Submission Links
+Team: ThinkInnov
+Project: KURAL
+
+1) Google Drive folder URL:
+   [PENDING — create folder, upload report/video/screenshots, set "Anyone with the link can view"]
+
+2) GitHub repository URL:
+   [PENDING — create remote KURAL-OpenVerse-26 only after team approval]
+   Local working copy: D:\KURAL-OpenVerse-26
+
+3) Live demo URL:
+   Local judge demo: http://localhost:5173/demo
+   Backend health:   http://localhost:8000/health
+   Public URL:       [PENDING — request approval before external hosting accounts]
+
+Notes:
+- Demo video MP4 is not included until actually recorded (see docs/KURAL_Demo_Script.md).
+- Final report Markdown is available at docs/KURAL_Final_Report.md (PDF export pending local tool).

@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: kural-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install --index-url https://download.pytorch.org/whl/cpu torch && pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: SECRET_KEY
+        generateValue: true
+      - key: KURAL_USE_SUPABASE
+        value: "true"
+      - key: CORS_ORIGINS
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_KEY
+        sync: false
+      - key: KURAL_ROBERTA_MODEL_ID
+        sync: false
+      - key: HF_TOKEN
+        sync: false

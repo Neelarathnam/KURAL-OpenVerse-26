@@ -1,11 +1,11 @@
-# KURAL — OpenVerse '26 Hackathon Edition
+﻿# KURAL â€” OpenVerse '26 Hackathon Edition
 
 **Emotionally Intelligent Academic Wellbeing Companion**
 
 > Protecting mental wellbeing before distress becomes a crisis.
 
-**Team ThinkInnov** · OpenVerse '26 Final Demo  
-Neela Rathnam K U · Nashifa N · Tharunmithran S K
+**Team ThinkInnov** Â· OpenVerse '26 Final Demo  
+Neela Rathnam K U Â· Nashifa N Â· Tharunmithran S K
 
 **Core message:** Academic success should never come at the cost of mental wellbeing.
 
@@ -21,14 +21,14 @@ This repository is the **OpenVerse '26 hackathon edition** derived from the exis
 
 ## 2. Problem
 
-Students face exam stress, emotional exhaustion, anxiety, confusion, reduced motivation, and isolation. Common tools rely on generic chatbots, static questionnaires, single-label sentiment, or isolated mood checks — and often miss multidimensional emotional change across conversations.
+Students face exam stress, emotional exhaustion, anxiety, confusion, reduced motivation, and isolation. Common tools rely on generic chatbots, static questionnaires, single-label sentiment, or isolated mood checks â€” and often miss multidimensional emotional change across conversations.
 
 ## 3. Solution
 
 1. Fine-tuned **RoBERTa-large** 7-class emotion recognition  
 2. **Seven-dimensional** emotional profiling  
 3. Longitudinal analytics: **TEDA**, **ESI**, **ABRE**  
-4. Explainable insights (“Why this insight?”)  
+4. Explainable insights (â€œWhy this insight?â€)  
 5. Adaptive academic micro-interventions  
 
 KURAL is **not** a medical diagnosis system and does not replace professional mental healthcare.
@@ -44,29 +44,29 @@ KURAL is **not** a medical diagnosis system and does not replace professional me
 | Temporal intelligence | TEDA drift / improving-stable-worsening patterns |
 | Stability | ESI score and explanation |
 | Burnout risk estimation | ABRE factors + non-clinical disclaimer |
-| Explainability | Transparent “Why this insight?” (rule-based; not SHAP/LIME) |
+| Explainability | Transparent â€œWhy this insight?â€ (rule-based; not SHAP/LIME) |
 | Demo mode | One-click scenarios; synthetic history clearly labeled |
 
 ---
 
 ## 5. Seven-dimensional framework
 
-Stress · Anxiety · Depressive Affect · Positive Affect · Cognitive Clarity · Social Connectedness · Motivation
+Stress Â· Anxiety Â· Depressive Affect Â· Positive Affect Â· Cognitive Clarity Â· Social Connectedness Â· Motivation
 
 Emotion probabilities are projected onto this space using the preserved research mapping methodology.
 
-## 6. TEDA · ESI · ABRE
+## 6. TEDA Â· ESI Â· ABRE
 
-- **TEDA** — Temporal Emotion Drift Analysis (≥3 history points)  
-- **ESI** — Emotional Stability Index  
-- **ABRE** — Academic Burnout Risk Estimation (risk estimate, not diagnosis)
+- **TEDA** â€” Temporal Emotion Drift Analysis (â‰¥3 history points)  
+- **ESI** â€” Emotional Stability Index  
+- **ABRE** â€” Academic Burnout Risk Estimation (risk estimate, not diagnosis)
 
 ## 7. Architecture
 
 See [docs/architecture.md](docs/architecture.md).
 
 ```text
-Conversation → Safety → RoBERTa-large → 7D mapping → TEDA/ESI/ABRE → Explainable support → UI/Demo
+Conversation â†’ Safety â†’ RoBERTa-large â†’ 7D mapping â†’ TEDA/ESI/ABRE â†’ Explainable support â†’ UI/Demo
 ```
 
 ## 8. Technology stack
@@ -79,7 +79,7 @@ Conversation → Safety → RoBERTa-large → 7D mapping → TEDA/ESI/ABRE → E
 
 ## 9. Model methodology & previously reported results
 
-**Classifier:** RoBERTa-large · 7 emotion classes  
+**Classifier:** RoBERTa-large Â· 7 emotion classes  
 **Inference:** genuine local Transformers inference (no silent fake outputs)
 
 ### Emotion classification (previously reported research results)
@@ -90,15 +90,15 @@ Conversation → Safety → RoBERTa-large → 7D mapping → TEDA/ESI/ABRE → E
 | Macro F1 | 60.78% |
 | Weighted F1 | 65.31% |
 
-Per-class F1 (previously reported): Joy 0.8265 · Sadness 0.7885 · Anxiety 0.6417 · Neutral 0.4630 · Confusion 0.5094 · Anger 0.6349 · Optimism 0.3908
+Per-class F1 (previously reported): Joy 0.8265 Â· Sadness 0.7885 Â· Anxiety 0.6417 Â· Neutral 0.4630 Â· Confusion 0.5094 Â· Anger 0.6349 Â· Optimism 0.3908
 
 ### Seven-dimensional regression agreement (previously reported)
 
 | Metric | Value | Note |
 |---|---|---|
-| Tolerance accuracy (±0.15) | 89.18% | **Not** classification accuracy |
+| Tolerance accuracy (Â±0.15) | 89.18% | **Not** classification accuracy |
 | RMSE | 0.0944 | |
-| R² | 0.5098 | Substantial unexplained variance remains |
+| RÂ² | 0.5098 | Substantial unexplained variance remains |
 
 These figures are labeled as **previously reported research results**. Local eval artifacts may contain alternate evaluation runs; do not invent additional metrics.
 
@@ -122,10 +122,10 @@ Place captured UI screenshots in `docs/screenshots/` after local verification:
 
 - Python 3.10+  
 - Node.js 18+  
-- ~4–8 GB RAM recommended for RoBERTa-large CPU inference  
+- ~4â€“8 GB RAM recommended for RoBERTa-large CPU inference  
 - Model weights in `model/kural-roberta/` (`model.safetensors`, tokenizer, `config.json`)
 
-Large weight files are **not** committed to Git (see `.gitignore`). Obtain them from the research team’s secure model store.
+Large weight files are **not** committed to Git (see `.gitignore`). Obtain them from the research teamâ€™s secure model store.
 
 ### Backend
 
@@ -139,7 +139,7 @@ copy .env.example .env
 uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 ```
 
-Watch for: `[KURAL] RoBERTa loaded` and `/health` → `"pipeline_mode": "roberta"`.
+Watch for: `[KURAL] RoBERTa loaded` and `/health` â†’ `"pipeline_mode": "roberta"`.
 
 ### Frontend
 
@@ -206,14 +206,14 @@ Crisis resources (India-focused examples in safety module): iCall, Vandrevala Fo
 
 - RoBERTa-large is heavy for free hosting; full inference is validated locally.  
 - Weaker previously reported F1 on Optimism / Neutral.  
-- TEDA/ESI need ≥3 interactions (or synthetic demo history).  
+- TEDA/ESI need â‰¥3 interactions (or synthetic demo history).  
 - Explanations are rule-based pipeline attributions, not SHAP/LIME.  
 
 ---
 
 ## 17. Future scope
 
-Calibrated uncertainty UX, institutional counselor dashboards with stronger privacy controls, lighter deployment variants, and broader multilingual support — without claiming clinical validation.
+Calibrated uncertainty UX, institutional counselor dashboards with stronger privacy controls, lighter deployment variants, and broader multilingual support â€” without claiming clinical validation.
 
 ---
 
@@ -238,10 +238,11 @@ Development for this edition uses AI-assisted coding tools (including Cursor / N
 ## 21. Live demo
 
 Local: http://localhost:5173/demo  
-Public URL: `[PENDING — request approval before external hosting accounts]`
+Public URL: `https://github.com/Neelarathnam/KURAL-OpenVerse-26`
 
 ---
 
 ## License / use
 
 Hackathon demonstration and academic research continuity. Do not present KURAL as a clinical product.
+

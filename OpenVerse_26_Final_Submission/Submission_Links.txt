@@ -5,12 +5,12 @@ Team: ThinkInnov · Project: KURAL
    [PENDING — create folder, upload report/video/screenshots, Anyone with the link can view]
 
 2) GitHub repository URL:
-   Target: https://github.com/Neelarathnam/KURAL-OpenVerse-26
-   Status: PENDING — complete gh auth login as Neelarathnam, then publish
+   https://github.com/Neelarathnam/KURAL-OpenVerse-26
+   Collaborator invites sent (write): Mohammadnashifa, tharunmithran — pending acceptance
 
 3) Live demo URL:
    Local judge demo: http://localhost:5173/demo
    Backend health:   http://localhost:8000/health
-   Public URL:       [PENDING — approval + hosting]
+   Public URL:       [PENDING — hosting not published]
 
 4) Organizer note: docs/Organizer_Note.txt and OpenVerse_26_Final_Submission/Organizer_Note.txt

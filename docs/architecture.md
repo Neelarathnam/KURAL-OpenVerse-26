@@ -57,3 +57,19 @@ Student Conversation
 - “Why this insight?” is transparent rule-based attribution over pipeline outputs — **not** SHAP/LIME.
 - ABRE is academic burnout **risk estimation**, not a clinical diagnosis.
 - Demo Scenarios 2–3 include clearly labeled synthetic historical vectors so TEDA/ESI can be shown without real student data.
+# Architecture (Mermaid)
+
+```mermaid
+flowchart TD
+  A[Student Conversation] --> B[Input Validation + Safety]
+  B -->|crisis| S[Safety Response + Crisis Resources]
+  B --> C[RoBERTa-large 7-class]
+  C --> D[7D Emotional Mapping]
+  D --> E[TEDA]
+  D --> F[ESI]
+  D --> G[ABRE]
+  E --> H[Why this insight? + XRE Recommendations]
+  F --> H
+  G --> H
+  H --> I[Chat UI / Judge Demo Mode]
+```

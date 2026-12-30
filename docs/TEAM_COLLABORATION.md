@@ -1,98 +1,78 @@
-# Three-Member Collaboration Guide — KURAL-OpenVerse-26
+# Team Collaboration — ThinkInnov · KURAL-OpenVerse-26
 
-Team ThinkInnov:
+| Member | GitHub | Branch | Focus |
+|--------|--------|--------|-------|
+| Neela Rathnam K U | Neelarathnam | `feature/ai-backend` | AI/backend, model verification, explainability |
+| Nashifa N | Mohammadnashifa | `feature/frontend-ui` | Frontend, UI/UX, documentation |
+| Tharunmithran S K | tharunmithran | `feature/testing-deployment` | Testing, integration, deployment |
 
-- Neela Rathnam K U → `feature/ai-backend`
-- Nashifa N → `feature/frontend-ui`
-- Tharunmithran S K → `feature/testing-deployment`
-
-**Do not fabricate commits or identities.** Each member uses their own GitHub account.
-
-**Remote GitHub repository creation requires explicit team approval.** Commands below assume the remote will be named `KURAL-OpenVerse-26` under your org/user once approved.
-
----
-
-## 1. One-time: initialize local repo (already prepared on the lead machine)
-
-```bash
-cd D:\KURAL-OpenVerse-26
-git init
-git checkout -b main
-git add .
-git commit -m "Baseline import: KURAL OpenVerse '26 edition from existing research"
-```
-
-After approval to create the remote:
-
-```bash
-# Create empty GitHub repo named KURAL-OpenVerse-26 (via gh or web UI), then:
-git remote add origin https://github.com/<ORG_OR_USER>/KURAL-OpenVerse-26.git
-git push -u origin main
-```
-
-Invite the other two members as collaborators.
+Repository: https://github.com/Neelarathnam/KURAL-OpenVerse-26  
+Each member must use **their own** GitHub account. Do not fabricate commits.
 
 ---
 
-## 2. Each member: clone and branch
+## Clone (all members)
 
 ```bash
-git clone https://github.com/<ORG_OR_USER>/KURAL-OpenVerse-26.git
+git clone https://github.com/Neelarathnam/KURAL-OpenVerse-26.git
 cd KURAL-OpenVerse-26
 git checkout main
 git pull origin main
 ```
 
-Neela:
+Obtain RoBERTa weights securely (not in Git). Place under `model/kural-roberta/`. Copy `backend/.env.example` to `backend/.env`.
+
+---
+
+## Neelarathnam — feature/ai-backend
 
 ```bash
 git checkout -b feature/ai-backend
+# edit backend/app/* (pipeline, demo, health, explainability)
+git add backend/app
+git commit -m "Improve AI backend integration and explainability"
+git push -u origin feature/ai-backend
+gh pr create --base main --head feature/ai-backend --title "AI backend improvements" --body "RoBERTa verification, TEDA/ESI/ABRE, explainability."
 ```
 
-Nashifa:
+## Mohammadnashifa — feature/frontend-ui
 
 ```bash
 git checkout -b feature/frontend-ui
+# edit kural/src/pages/*, docs screenshots, README polish
+git add kural/src docs
+git commit -m "Polish frontend UI and demo visualizations"
+git push -u origin feature/frontend-ui
+gh pr create --base main --head feature/frontend-ui --title "Frontend UI polish" --body "Landing, demo mode, transparency, screenshots."
 ```
 
-Tharunmithran:
+## tharunmithran — feature/testing-deployment
 
 ```bash
 git checkout -b feature/testing-deployment
+# edit docs/Testing_Summary.md, docs/DEPLOYMENT_GUIDE.md, OpenVerse_26_Final_Submission
+git add docs OpenVerse_26_Final_Submission
+git commit -m "Add testing results and deployment documentation"
+git push -u origin feature/testing-deployment
+gh pr create --base main --head feature/testing-deployment --title "Testing and deployment docs" --body "Functional tests, deployment guide, submission pack."
 ```
 
 ---
 
-## 3. Daily workflow
+## Review and merge
 
 ```bash
-# before starting
-git checkout main
-git pull origin main
-git checkout feature/<your-branch>
-git merge main   # or: git rebase main  (only if the team agrees)
-
-# after work
-git status
-git add <files-you-changed>
-git commit -m "Meaningful message describing why the change exists"
-git push -u origin feature/<your-branch>
+gh pr checkout <PR_NUMBER>
+# review
+gh pr merge <PR_NUMBER> --merge
 ```
 
-Then open a Pull Request into `main`. Review before merge.
+Only merge after human review. Never rewrite history to misrepresent prior research as new hackathon work.
 
 ---
 
-## 4. Model weights
+## NexusCode notes
 
-Do **not** commit `*.safetensors`, `*.pt`, `*.bin` model weights. Share model artifacts securely outside Git. Configure:
-
-```env
-KURAL_ROBERTA_MODEL_PATH=model/kural-roberta
-```
-
----
-
-## 5. Attribution reminder
-
-This edition reuses existing KURAL research. New commits should reflect genuine OpenVerse enhancements and testing — not rewritten history that pretends prior research was created during the hackathon night.
+- Work in NexusCode for mandatory IDE evidence.
+- Save genuine screenshots under `docs/NexusCode_Development_Evidence/`.
+- Distinguish existing research (CapeStone) from OpenVerse enhancements.

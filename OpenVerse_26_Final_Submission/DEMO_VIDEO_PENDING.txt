@@ -1,3 +1,0 @@
-﻿Demo video not included yet.
-Record using docs/KURAL_Demo_Script.md then save as KURAL_Demo.mp4 in this folder.
-Do not create a fake placeholder video file.

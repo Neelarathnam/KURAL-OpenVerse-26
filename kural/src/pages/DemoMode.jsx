@@ -5,7 +5,7 @@ import {
 } from 'lucide-react'
 import {
   PolarAngleAxis, PolarGrid, PolarRadiusAxis, Radar, RadarChart, ResponsiveContainer,
-  Bar, BarChart, CartesianGrid, Cell, Tooltip, XAxis, YAxis,
+  Bar, BarChart, CartesianGrid, Cell, Legend, Line, LineChart, Tooltip, XAxis, YAxis,
 } from 'recharts'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
@@ -65,9 +65,18 @@ export default function DemoMode() {
     dim: dim.replace(' ', '\n'),
     value: Math.round(getVal(state, dim) * 100),
   }))
-  const probData = Object.entries(result?.emotion?.probabilities || {}).map(([name, value]) => ({
-    name,
-    value: Math.round(Number(value) * 100),
+  const probData = Object.entries(result?.emotion?.probabilities || {})
+    .map(([name, value]) => ({
+      name,
+      value: Math.round(Number(value) * 100),
+    }))
+    .sort((a, b) => b.value - a.value)
+  const journeyData = (result?.drift_timeline || []).map((pt, idx) => ({
+    step: pt.day || `T${idx + 1}`,
+    Stress: Math.round(getVal(pt, 'Stress') * 100),
+    Anxiety: Math.round(getVal(pt, 'Anxiety') * 100),
+    'Positive Affect': Math.round(getVal(pt, 'Positive Affect') * 100),
+    Motivation: Math.round(getVal(pt, 'Motivation') * 100),
   }))
   const why = result?.why_insight
   const abre = result?.abre
@@ -133,7 +142,8 @@ export default function DemoMode() {
 
         {loading && (
           <div className="rounded-2xl border border-[var(--kural-line)] bg-white p-10 text-center text-[var(--kural-muted)]">
-            Running scenario… loading RoBERTa inference and wellbeing analytics.
+            <div className="font-medium text-[var(--kural-navy)] mb-1">Running live RoBERTa-large inference…</div>
+            <div className="text-sm">CPU inference typically takes 10–35s. First request after idle may take slightly longer.</div>
           </div>
         )}
 
@@ -291,6 +301,34 @@ export default function DemoMode() {
                 )}
               </div>
             </div>
+
+            {journeyData.length >= 2 && (
+              <div className="rounded-2xl border border-[var(--kural-line)] bg-white p-5">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+                  <h2 className="font-semibold text-[var(--kural-navy)]">Emotional journey across sessions</h2>
+                  {result.synthetic && (
+                    <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-50 text-amber-700 border border-amber-200">
+                      Synthetic historical data + live final point
+                    </span>
+                  )}
+                </div>
+                <div className="h-72">
+                  <ResponsiveContainer width="100%" height="100%">
+                    <LineChart data={journeyData}>
+                      <CartesianGrid strokeDasharray="3 3" stroke="#e5ebf0" />
+                      <XAxis dataKey="step" tick={{ fill: '#5b6b7c', fontSize: 11 }} />
+                      <YAxis domain={[0, 100]} tick={{ fill: '#8a97a6', fontSize: 11 }} />
+                      <Tooltip />
+                      <Legend />
+                      <Line type="monotone" dataKey="Stress" stroke="#dc2626" strokeWidth={2.5} dot={{ r: 3 }} />
+                      <Line type="monotone" dataKey="Anxiety" stroke="#d97706" strokeWidth={2} dot={{ r: 3 }} />
+                      <Line type="monotone" dataKey="Positive Affect" stroke="#0f766e" strokeWidth={2.5} dot={{ r: 3 }} />
+                      <Line type="monotone" dataKey="Motivation" stroke="#1e3a5f" strokeWidth={2} dot={{ r: 3 }} />
+                    </LineChart>
+                  </ResponsiveContainer>
+                </div>
+              </div>
+            )}
 
             <div className="rounded-2xl border border-[var(--kural-line)] bg-white p-5">
               <h2 className="font-semibold text-[var(--kural-navy)] mb-4">Adaptive academic support</h2>

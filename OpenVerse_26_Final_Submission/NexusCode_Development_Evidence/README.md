@@ -22,7 +22,7 @@ This folder is reserved for **genuine** OpenVerse '26 development evidence.
 
 - Hackathon edition working copy: `D:\KURAL-OpenVerse-26`
 - Original research preserved at: `D:\CapeStone`
-- AI-assisted implementation used during productization (Cursor session continuing into NexusCode as required by organizers)
+- AI-assisted implementation used during productization (continuing in NexusCode as required by organizers)
 - Live functional tests executed against local backend (`/health` ok; demo scenarios 1/2/4 verified)
 
 Place actual NexusCode screenshots here when captured on the mandatory IDE.

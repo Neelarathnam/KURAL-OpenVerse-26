@@ -1,11 +1,11 @@
-﻿# KURAL â€” OpenVerse '26 Hackathon Edition
+﻿# KURAL — OpenVerse '26 Hackathon Edition
 
 **Emotionally Intelligent Academic Wellbeing Companion**
 
 > Protecting mental wellbeing before distress becomes a crisis.
 
-**Team ThinkInnov** Â· OpenVerse '26 Final Demo  
-Neela Rathnam K U Â· Nashifa N Â· Tharunmithran S K
+**Team ThinkInnov** · OpenVerse '26 Final Demo  
+Neela Rathnam K U (`Neelarathnam`) · Nashifa N (`Mohammadnashifa`) · Tharunmithran S K (`tharunmithran`)
 
 **Core message:** Academic success should never come at the cost of mental wellbeing.
 
@@ -15,72 +15,72 @@ Neela Rathnam K U Â· Nashifa N Â· Tharunmithran S K
 
 KURAL turns student conversations into interpretable emotional indicators, tracks change over time, and offers personalized, explainable, **non-clinical** academic wellbeing support.
 
-This repository is the **OpenVerse '26 hackathon edition** derived from the existing KURAL research project. Original research algorithms, model weights, and evaluation methodology are preserved. New work focuses on product readiness, demo reliability, explainability UX, and submission materials.
+This repository is the **OpenVerse '26 hackathon edition** derived from the existing KURAL research project. Original research algorithms, model weights, and evaluation methodology are preserved. New work focuses on product readiness, demo reliability, explainability UX, public deployment readiness, and submission materials.
 
 ---
 
 ## 2. Problem
 
-Students face exam stress, emotional exhaustion, anxiety, confusion, reduced motivation, and isolation. Common tools rely on generic chatbots, static questionnaires, single-label sentiment, or isolated mood checks â€” and often miss multidimensional emotional change across conversations.
+Students face exam stress, emotional exhaustion, anxiety, confusion, reduced motivation, and isolation. Common tools rely on generic chatbots, static questionnaires, single-label sentiment, or isolated mood checks — and often miss multidimensional emotional change across conversations.
 
 ## 3. Solution
 
 1. Fine-tuned **RoBERTa-large** 7-class emotion recognition  
 2. **Seven-dimensional** emotional profiling  
 3. Longitudinal analytics: **TEDA**, **ESI**, **ABRE**  
-4. Explainable insights (â€œWhy this insight?â€)  
+4. Explainable insights (“Why this insight?”)  
 5. Adaptive academic micro-interventions  
 
 KURAL is **not** a medical diagnosis system and does not replace professional mental healthcare.
 
 ---
 
-## 4. Innovation (why this is not a generic chatbot)
+## 4. Innovation
 
 | Capability | What judges see |
 |---|---|
 | Multidimensional emotion | 7 emotions + confidence + probability distribution |
 | 7D wellbeing profile | Interactive radar + dimension indicators |
-| Temporal intelligence | TEDA drift / improving-stable-worsening patterns |
+| Temporal intelligence | TEDA drift / improving-stable-worsening patterns + emotional journey chart |
 | Stability | ESI score and explanation |
 | Burnout risk estimation | ABRE factors + non-clinical disclaimer |
-| Explainability | Transparent â€œWhy this insight?â€ (rule-based; not SHAP/LIME) |
+| Explainability | Transparent “Why this insight?” (rule-based; not SHAP/LIME) |
 | Demo mode | One-click scenarios; synthetic history clearly labeled |
 
 ---
 
 ## 5. Seven-dimensional framework
 
-Stress Â· Anxiety Â· Depressive Affect Â· Positive Affect Â· Cognitive Clarity Â· Social Connectedness Â· Motivation
+Stress · Anxiety · Depressive Affect · Positive Affect · Cognitive Clarity · Social Connectedness · Motivation
 
 Emotion probabilities are projected onto this space using the preserved research mapping methodology.
 
-## 6. TEDA Â· ESI Â· ABRE
+## 6. TEDA · ESI · ABRE
 
-- **TEDA** â€” Temporal Emotion Drift Analysis (â‰¥3 history points)  
-- **ESI** â€” Emotional Stability Index  
-- **ABRE** â€” Academic Burnout Risk Estimation (risk estimate, not diagnosis)
+- **TEDA** — Temporal Emotion Drift Analysis (≥3 history points)  
+- **ESI** — Emotional Stability Index  
+- **ABRE** — Academic Burnout Risk Estimation (risk estimate, not diagnosis)
 
 ## 7. Architecture
 
-See [docs/architecture.md](docs/architecture.md).
+See [docs/architecture.md](docs/architecture.md) and `OpenVerse_26_Final_Submission/System_Architecture.png`.
 
 ```text
-Conversation â†’ Safety â†’ RoBERTa-large â†’ 7D mapping â†’ TEDA/ESI/ABRE â†’ Explainable support â†’ UI/Demo
+Conversation → Safety → RoBERTa-large → 7D mapping → TEDA/ESI/ABRE → Explainable support → UI/Demo
 ```
 
 ## 8. Technology stack
 
-- Frontend: React (Vite), Recharts, Tailwind  
-- Backend: FastAPI  
-- Model: Fine-tuned RoBERTa-large (`model/kural-roberta`)  
-- Optional reply LLM: Ollama  
-- Persistence: local file store (default) / optional Supabase  
+- **Frontend:** React (Vite), Recharts, Tailwind CSS (Vercel-ready)
+- **Backend:** FastAPI, Pydantic (Hugging Face Spaces Docker-ready)
+- **Model:** Fine-tuned RoBERTa-large (`model/kural-roberta`)
+- **Optional reply LLM:** Ollama (when running locally)
+- **Persistence:** Local file store (default) / optional Supabase
 
 ## 9. Model methodology & previously reported results
 
-**Classifier:** RoBERTa-large Â· 7 emotion classes  
-**Inference:** genuine local Transformers inference (no silent fake outputs)
+**Classifier:** RoBERTa-large · 7 emotion classes  
+**Inference:** genuine Transformers inference (no silent fake outputs)
 
 ### Emotion classification (previously reported research results)
 
@@ -90,58 +90,45 @@ Conversation â†’ Safety â†’ RoBERTa-large â†’ 7D mapping â†’
 | Macro F1 | 60.78% |
 | Weighted F1 | 65.31% |
 
-Per-class F1 (previously reported): Joy 0.8265 Â· Sadness 0.7885 Â· Anxiety 0.6417 Â· Neutral 0.4630 Â· Confusion 0.5094 Â· Anger 0.6349 Â· Optimism 0.3908
+Per-class F1 (previously reported): Joy 0.8265 · Sadness 0.7885 · Anxiety 0.6417 · Neutral 0.4630 · Confusion 0.5094 · Anger 0.6349 · Optimism 0.3908
 
 ### Seven-dimensional regression agreement (previously reported)
 
 | Metric | Value | Note |
 |---|---|---|
-| Tolerance accuracy (Â±0.15) | 89.18% | **Not** classification accuracy |
+| Tolerance accuracy (±0.15) | 89.18% | **Not** classification accuracy |
 | RMSE | 0.0944 | |
-| RÂ² | 0.5098 | Substantial unexplained variance remains |
+| R² | 0.5098 | Substantial unexplained variance remains |
 
-These figures are labeled as **previously reported research results**. Local eval artifacts may contain alternate evaluation runs; do not invent additional metrics.
-
----
-
-## 10. Screenshots
-
-Place captured UI screenshots in `docs/screenshots/` after local verification:
-
-- Landing  
-- Demo Scenario 1  
-- Seven-dimensional radar + probabilities  
-- Why this insight / TEDA-ESI-ABRE  
-- AI Transparency  
+These figures are labeled as **previously reported research results**. Local evaluation artifacts may contain alternate runs; no additional metrics are fabricated.
 
 ---
 
-## 11. Installation & startup
+## 10. Installation & startup
 
 ### Prerequisites
 
 - Python 3.10+  
 - Node.js 18+  
-- ~4â€“8 GB RAM recommended for RoBERTa-large CPU inference  
+- ~4–8 GB RAM recommended for RoBERTa-large CPU inference  
 - Model weights in `model/kural-roberta/` (`model.safetensors`, tokenizer, `config.json`)
 
-Large weight files are **not** committed to Git (see `.gitignore`). Obtain them from the research teamâ€™s secure model store.
+Large weight files are excluded from Git (see `.gitignore`).
 
-### Backend
+### Backend (local)
 
 ```bash
 cd backend
 python -m venv .venv
-# Windows:
 .venv\Scripts\activate
 pip install -r requirements.txt
 copy .env.example .env
 uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 ```
 
-Watch for: `[KURAL] RoBERTa loaded` and `/health` â†’ `"pipeline_mode": "roberta"`.
+Watch for `[KURAL] RoBERTa loaded` and `/health` → `"pipeline_mode": "roberta"`.
 
-### Frontend
+### Frontend (local)
 
 ```bash
 cd kural
@@ -149,29 +136,16 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173  
-Judge demo (no account): http://localhost:5173/demo
+Open `http://localhost:5173` (Judge demo without login: `http://localhost:5173/demo`).
 
-### Demo login (full app)
+### Production deployment
 
-- `student@kural.ai` / `student123`
-
----
-
-## 12. Environment
-
-See `backend/.env.example`.
-
-Critical variables:
-
-- `KURAL_ROBERTA_MODEL_PATH=model/kural-roberta`  
-- `KURAL_USE_SUPABASE=0` for local demo  
-
-Never commit real API keys.
+- **Backend (Hugging Face Spaces, Docker SDK, free CPU Basic 16 GB RAM):** see `hf_space/` and `scripts/deploy_hf_space.py`.
+- **Frontend (Vercel):** connect GitHub repo with Root Directory `kural`, Build Command `npm run build`, Output Directory `dist`, and environment variable `VITE_API_URL=https://<your-hf-space>.hf.space/api`.
 
 ---
 
-## 13. Demo scenarios
+## 11. Demo scenarios
 
 | ID | Purpose | Inference |
 |---|---|---|
@@ -184,65 +158,34 @@ Synthetic histories are **explicitly labeled** in the UI and API (`synthetic: tr
 
 ---
 
-## 14. Testing
+## 12. Responsible AI & known limitations
 
-See [docs/Testing_Summary.md](docs/Testing_Summary.md) for executed cases and pass/fail status.
-
----
-
-## 15. Responsible AI
-
-- Non-clinical disclaimer  
-- Dedicated crisis safety pathway (does not rely on emotion scores alone)  
-- Uncertainty communication  
-- Privacy-conscious default local storage  
-- No real student conversations in public demos  
-
-Crisis resources (India-focused examples in safety module): iCall, Vandrevala Foundation, IASP directory.
+- Non-clinical disclaimer; not a diagnostic system.
+- Dedicated crisis safety pathway independent of emotion scores.
+- Uncertainty communication and transparent rule-based explainability (not SHAP/LIME).
+- No real student conversations in public demos.
+- RoBERTa-large CPU latency is ~10–35s per request.
+- Weaker previously reported F1 on Optimism and Neutral.
+- TEDA/ESI require ≥3 interactions (or labeled synthetic demo history).
 
 ---
 
-## 16. Known limitations
+## 13. Team ThinkInnov
 
-- RoBERTa-large is heavy for free hosting; full inference is validated locally.  
-- Weaker previously reported F1 on Optimism / Neutral.  
-- TEDA/ESI need â‰¥3 interactions (or synthetic demo history).  
-- Explanations are rule-based pipeline attributions, not SHAP/LIME.  
+| Member | GitHub | Focus branch |
+|---|---|---|
+| Neela Rathnam K U | `@Neelarathnam` | `feature/ai-backend` |
+| Nashifa N | `@Mohammadnashifa` | `feature/frontend-ui` |
+| Tharunmithran S K | `@tharunmithran` | `feature/testing-deployment` |
 
----
+Only genuine, individually authored commits represent each member's contributions.
 
-## 17. Future scope
+## 14. Research attribution & disclosure
 
-Calibrated uncertainty UX, institutional counselor dashboards with stronger privacy controls, lighter deployment variants, and broader multilingual support â€” without claiming clinical validation.
-
----
-
-## 18. Team ThinkInnov
-
-| Member | Focus branch (proposed) |
-|---|---|
-| Neela Rathnam K U | `feature/ai-backend` |
-| Nashifa N | `feature/frontend-ui` |
-| Tharunmithran S K | `feature/testing-deployment` |
-
-Update contribution notes to match **actual** commits.
-
-## 19. Research attribution
-
-Built on the existing KURAL research codebase (RoBERTa emotion recognition, 7D framework, TEDA/ESI/ABRE, explainability concepts). OpenVerse edition adds productization, demo mode, transparency UX, and submission packaging.
-
-## 20. Tooling note
-
-Development for this edition uses AI-assisted coding tools (including Cursor / NexusCode as required by organizers). Do not conceal prior research or AI assistance.
-
-## 21. Live demo
-
-Local: http://localhost:5173/demo  
-Public URL: `https://github.com/Neelarathnam/KURAL-OpenVerse-26`
+Built on the existing KURAL research codebase (RoBERTa-large emotion recognition, 7D framework, TEDA/ESI/ABRE, explainability concepts). OpenVerse '26 edition adds productization, judge demo mode, AI transparency UX, deployment packaging, and submission documentation. AI-assisted development tools (including NexusCode as required by hackathon rules) were used transparently without concealing prior research.
 
 ---
 
 ## License / use
 
 Hackathon demonstration and academic research continuity. Do not present KURAL as a clinical product.
-

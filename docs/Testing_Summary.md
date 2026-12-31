@@ -13,4 +13,5 @@ Retest date: 30 Dec 2026. Backend http://127.0.0.1:8000 · Frontend http://127.0
 | Safety unit | Crisis pathway | want to die -> is_crisis | PASS | |
 
 ## Limitations
-RoBERTa-large CPU latency 10-35s. Public hosting and GitHub remote pending auth/publish. Screenshots/PDF/video pending capture/recording.
+| T-08 | Frontend prod build | Clean `dist/`, zero localhost | `vite build` passed (8.79s) | PASS |
+| T-09 | Public cloud deploy | HF Space + Vercel live | Pending Hugging Face & Vercel auth | BLOCKED |

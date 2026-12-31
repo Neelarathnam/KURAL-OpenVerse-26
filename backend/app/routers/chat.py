@@ -22,7 +22,7 @@ router = APIRouter(prefix="/chat", tags=["Chat"])
 
 
 @router.post("", response_model=ChatResponse)
-async def chat(
+def chat(
     payload: ChatMessageInput,
     user: UserResponse = Depends(get_current_user),
 ) -> ChatResponse:

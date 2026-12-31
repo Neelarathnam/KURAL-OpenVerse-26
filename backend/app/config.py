@@ -44,6 +44,10 @@ class Settings(BaseSettings):
 
     # ── CORS ─────────────────────────────────────────────────────────────
     cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173,http://localhost:3000"
+    cors_origin_regex: str = Field(
+        default=r"^https://.*\.vercel\.app$",
+        validation_alias="CORS_ORIGIN_REGEX",
+    )
 
     @property
     def cors_origin_list(self) -> List[str]:

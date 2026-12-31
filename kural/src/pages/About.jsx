@@ -1,26 +1,26 @@
+import { Link } from 'react-router-dom'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
-import { Brain, Target, Cpu, Database, Rocket, Users, BookOpen, Zap } from 'lucide-react'
+import { Brain, Target, Cpu, Rocket, Users, BookOpen, Zap, Shield } from 'lucide-react'
 
 const team = [
-  { name: 'Alex Johnson', role: 'Lead AI Researcher', avatar: 'AJ', color: 'from-indigo-500 to-violet-500' },
-  { name: 'Priya Sharma', role: 'NLP Engineer', avatar: 'PS', color: 'from-violet-500 to-purple-500' },
-  { name: 'Marcus Chen', role: 'Full Stack Developer', avatar: 'MC', color: 'from-cyan-500 to-blue-500' },
-  { name: 'Sara Williams', role: 'UX Designer', avatar: 'SW', color: 'from-pink-500 to-rose-500' },
+  { name: 'Neela Rathnam K U', handle: 'Neelarathnam', role: 'AI/ML Backend & Pipeline Integration', avatar: 'NR', color: 'from-teal-600 to-cyan-600' },
+  { name: 'Nashifa N', handle: 'Mohammadnashifa', role: 'Frontend UI & Data Visualization', avatar: 'NN', color: 'from-slate-700 to-teal-700' },
+  { name: 'Tharunmithran S K', handle: 'tharunmithran', role: 'Testing, Deployment & Documentation', avatar: 'TS', color: 'from-cyan-700 to-blue-800' },
 ]
 
 const techStack = [
-  { label: 'Emotion Model', value: 'kural_roberta_7d (Fine-tuned)', color: '#6366f1' },
-  { label: 'Burnout Prediction', value: '7D Vector + Drift Ensemble', color: '#8b5cf6' },
-  { label: 'Explainability', value: 'XAI Slope + Confidence', color: '#06b6d4' },
-  { label: 'Drift Detection', value: 'Linear Regression Slopes', color: '#22c55e' },
-  { label: 'Backend', value: 'FastAPI + Python 3.13', color: '#f97316' },
-  { label: 'Frontend', value: 'React + Tailwind CSS', color: '#3b82f6' },
+  { label: 'Emotion Model', value: 'RoBERTa-large (7-class fine-tuned)', color: '#0f766e' },
+  { label: '7D Profiling', value: 'Probability → 7D Wellbeing Space', color: '#1e3a5f' },
+  { label: 'Drift Analysis', value: 'TEDA (Linear Regression Slopes)', color: '#0284c7' },
+  { label: 'Stability & Risk', value: 'ESI + ABRE (Non-clinical)', color: '#0d9488' },
+  { label: 'Explainability', value: 'Rule-based XRE Attributions', color: '#d97706' },
+  { label: 'Stack', value: 'FastAPI + React (Vite) + Recharts', color: '#334155' },
 ]
 
 export default function About() {
   return (
-    <div className="min-h-screen bg-white dark:bg-gray-950">
+    <div className="min-h-screen bg-[var(--kural-bg)] text-[var(--kural-ink)]">
       <Navbar />
 
       <div className="max-w-5xl mx-auto px-6 pt-32 pb-16 space-y-20">
@@ -29,27 +29,27 @@ export default function About() {
           <div className="w-20 h-20 rounded-2xl gradient-bg flex items-center justify-center mx-auto mb-6">
             <Brain size={40} className="text-white" />
           </div>
-          <h1 className="text-5xl font-black text-gray-900 dark:text-white mb-4">
+          <h1 className="text-5xl font-display font-bold text-[var(--kural-navy)] mb-4">
             About <span className="gradient-text">KURAL</span>
           </h1>
-          <p className="text-xl text-gray-500 dark:text-gray-400 max-w-2xl mx-auto leading-relaxed">
-            An Explainable AI platform designed to understand student emotions, predict burnout, and empower wellness through intelligent conversation.
+          <p className="text-xl text-[var(--kural-muted)] max-w-2xl mx-auto leading-relaxed">
+            An Emotionally Intelligent Academic Wellbeing Companion designed by Team ThinkInnov for OpenVerse &apos;26.
           </p>
         </div>
 
         {/* Mission */}
-        <div className="glass-card p-8 relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/5 to-violet-500/5" />
-          <div className="relative flex items-start gap-6">
+        <div className="rounded-2xl border border-[var(--kural-line)] bg-white p-8">
+          <div className="flex items-start gap-6">
             <div className="w-14 h-14 rounded-2xl gradient-bg flex items-center justify-center flex-shrink-0">
               <Target size={28} className="text-white" />
             </div>
             <div>
-              <h2 className="text-2xl font-black text-gray-900 dark:text-white mb-3">Our Mission</h2>
-              <p className="text-gray-600 dark:text-gray-400 leading-relaxed text-lg">
-                KURAL aims to bridge the gap between mental health awareness and technology in academic environments. 
-                By leveraging state-of-the-art NLP and explainable AI, we provide students with actionable insights 
-                into their emotional wellbeing, helping institutions proactively address burnout before it becomes critical.
+              <h2 className="text-2xl font-display text-[var(--kural-navy)] mb-3">Our Mission</h2>
+              <p className="text-[var(--kural-muted)] leading-relaxed text-lg">
+                KURAL protects student mental wellbeing before distress becomes a crisis.
+                By combining transformer-based emotion recognition, seven-dimensional wellbeing profiling,
+                longitudinal drift analysis, and transparent explanations, KURAL offers early, non-clinical
+                academic support without claiming medical diagnosis.
               </p>
             </div>
           </div>
@@ -58,21 +58,21 @@ export default function About() {
         {/* Research */}
         <div>
           <div className="flex items-center gap-3 mb-6">
-            <div className="w-10 h-10 rounded-xl bg-violet-500/10 flex items-center justify-center">
-              <BookOpen size={20} className="text-violet-500" />
+            <div className="w-10 h-10 rounded-xl bg-teal-500/10 flex items-center justify-center">
+              <BookOpen size={20} className="text-[var(--kural-teal)]" />
             </div>
-            <h2 className="text-2xl font-black text-gray-900 dark:text-white">Research Foundation</h2>
+            <h2 className="text-2xl font-display text-[var(--kural-navy)]">Research Foundation</h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {[
-              { title: 'GoEmotions Dataset', desc: 'Fine-tuned on Google\'s GoEmotions dataset with 58,000+ Reddit comments labeled across 27 emotion categories.' },
-              { title: 'Temporal Drift Analysis', desc: 'Novel approach using cosine distance between weekly emotional embedding vectors to quantify emotional drift.' },
-              { title: 'Burnout Prediction Model', desc: 'Ensemble model combining Random Forest and LSTM trained on longitudinal student conversation data.' },
-              { title: 'SHAP Explainability', desc: 'Every prediction is explained using SHAP values, ensuring transparency and trust in AI decisions.' },
+              { title: 'RoBERTa-large Emotion Recognition', desc: 'Fine-tuned on emotion classification data across seven classes: joy, neutral, anger, optimism, confusion, sadness, and anxiety.' },
+              { title: 'Seven-Dimensional Profiling', desc: 'Projects emotion probabilities onto Stress, Anxiety, Depressive Affect, Positive Affect, Cognitive Clarity, Social Connectedness, and Motivation.' },
+              { title: 'TEDA, ESI & ABRE Analytics', desc: 'Tracks temporal emotion drift (TEDA), emotional stability (ESI), and academic burnout risk estimation (ABRE) across sessions.' },
+              { title: 'Transparent Explainability', desc: '“Why this insight?” surfaces rule-based pipeline attributions, uncertainty, and non-clinical limits — never falsely claiming SHAP or LIME.' },
             ].map(r => (
-              <div key={r.title} className="glass-card p-5 hover:scale-[1.02] transition-all">
-                <h3 className="font-bold text-gray-900 dark:text-white mb-2">{r.title}</h3>
-                <p className="text-sm text-gray-500 dark:text-gray-400 leading-relaxed">{r.desc}</p>
+              <div key={r.title} className="rounded-2xl border border-[var(--kural-line)] bg-white p-5 hover:border-[var(--kural-teal)] transition-all">
+                <h3 className="font-bold text-[var(--kural-navy)] mb-2">{r.title}</h3>
+                <p className="text-sm text-[var(--kural-muted)] leading-relaxed">{r.desc}</p>
               </div>
             ))}
           </div>
@@ -82,43 +82,51 @@ export default function About() {
         <div>
           <div className="flex items-center gap-3 mb-6">
             <div className="w-10 h-10 rounded-xl bg-cyan-500/10 flex items-center justify-center">
-              <Cpu size={20} className="text-cyan-500" />
+              <Cpu size={20} className="text-cyan-700" />
             </div>
-            <h2 className="text-2xl font-black text-gray-900 dark:text-white">Technology Stack</h2>
+            <h2 className="text-2xl font-display text-[var(--kural-navy)]">Technology Stack</h2>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
             {techStack.map(t => (
-              <div key={t.label} className="glass-card p-4 flex items-center gap-3">
+              <div key={t.label} className="rounded-2xl border border-[var(--kural-line)] bg-white p-4 flex items-center gap-3">
                 <div className="w-3 h-3 rounded-full flex-shrink-0" style={{ background: t.color }} />
                 <div>
-                  <div className="text-xs text-gray-500 dark:text-gray-400">{t.label}</div>
-                  <div className="text-sm font-semibold text-gray-900 dark:text-white">{t.value}</div>
+                  <div className="text-xs text-[var(--kural-muted)]">{t.label}</div>
+                  <div className="text-sm font-semibold text-[var(--kural-navy)]">{t.value}</div>
                 </div>
               </div>
             ))}
           </div>
         </div>
 
+        {/* Responsible AI note */}
+        <div className="rounded-2xl border border-[var(--kural-line)] bg-white p-6 flex items-start gap-4">
+          <Shield size={24} className="text-[var(--kural-teal)] flex-shrink-0 mt-0.5" />
+          <div className="text-sm text-[var(--kural-muted)] leading-relaxed">
+            <strong className="text-[var(--kural-navy)]">Non-clinical boundary:</strong> KURAL is an academic wellbeing companion, not a clinical diagnostic tool.
+            Crisis phrases trigger a dedicated safety pathway with support helplines. See{' '}
+            <Link to="/ai-transparency" className="text-[var(--kural-teal)] underline">AI Transparency</Link> for verified metrics and limitations.
+          </div>
+        </div>
+
         {/* Future Scope */}
-        <div className="glass-card p-8 relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/5 to-indigo-500/5" />
-          <div className="relative flex items-start gap-6">
-            <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-cyan-500 to-blue-500 flex items-center justify-center flex-shrink-0">
+        <div className="rounded-2xl border border-[var(--kural-line)] bg-white p-8">
+          <div className="flex items-start gap-6">
+            <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-teal-600 to-slate-800 flex items-center justify-center flex-shrink-0">
               <Rocket size={28} className="text-white" />
             </div>
             <div>
-              <h2 className="text-2xl font-black text-gray-900 dark:text-white mb-3">Future Scope</h2>
-              <ul className="space-y-2 text-gray-600 dark:text-gray-400">
+              <h2 className="text-2xl font-display text-[var(--kural-navy)] mb-3">Future Scope</h2>
+              <ul className="space-y-2 text-[var(--kural-muted)]">
                 {[
-                  'Voice emotion analysis using speech prosody features',
-                  'Multimodal emotion detection (text + voice + facial)',
-                  'Integration with Learning Management Systems (LMS)',
-                  'Real-time counselor alert system for high-risk students',
-                  'Federated learning for privacy-preserving model training',
-                  'Mobile application with offline emotion tracking',
+                  'Lightweight distilled models for faster, lower-cost public inference',
+                  'Multimodal emotion cues (text paired with optional voice prosody)',
+                  'Privacy-preserving counselor dashboards with explicit student consent',
+                  'Multilingual support for regional academic communities',
+                  'Calibrated uncertainty UX and stronger minority-class F1',
                 ].map(f => (
                   <li key={f} className="flex items-center gap-2 text-sm">
-                    <Zap size={14} className="text-cyan-500 flex-shrink-0" />
+                    <Zap size={14} className="text-[var(--kural-teal)] flex-shrink-0" />
                     {f}
                   </li>
                 ))}
@@ -127,22 +135,23 @@ export default function About() {
           </div>
         </div>
 
-        {/* Team */}
+        {/* Team ThinkInnov */}
         <div>
           <div className="flex items-center gap-3 mb-6">
-            <div className="w-10 h-10 rounded-xl bg-pink-500/10 flex items-center justify-center">
-              <Users size={20} className="text-pink-500" />
+            <div className="w-10 h-10 rounded-xl bg-teal-500/10 flex items-center justify-center">
+              <Users size={20} className="text-[var(--kural-teal)]" />
             </div>
-            <h2 className="text-2xl font-black text-gray-900 dark:text-white">Our Team</h2>
+            <h2 className="text-2xl font-display text-[var(--kural-navy)]">Team ThinkInnov</h2>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {team.map(m => (
-              <div key={m.name} className="glass-card p-6 text-center hover:scale-105 transition-all">
+              <div key={m.name} className="rounded-2xl border border-[var(--kural-line)] bg-white p-6 text-center hover:border-[var(--kural-teal)] transition-all">
                 <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${m.color} flex items-center justify-center mx-auto mb-3`}>
                   <span className="text-white font-bold text-lg">{m.avatar}</span>
                 </div>
-                <div className="font-bold text-gray-900 dark:text-white text-sm">{m.name}</div>
-                <div className="text-xs text-gray-500 dark:text-gray-400 mt-1">{m.role}</div>
+                <div className="font-bold text-[var(--kural-navy)]">{m.name}</div>
+                <div className="text-xs text-[var(--kural-teal)] mt-1">@{m.handle}</div>
+                <div className="text-xs text-[var(--kural-muted)] mt-2">{m.role}</div>
               </div>
             ))}
           </div>

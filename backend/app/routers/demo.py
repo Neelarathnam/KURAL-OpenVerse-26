@@ -176,7 +176,7 @@ async def list_scenarios() -> List[DemoScenario]:
 
 
 @router.post("/run", response_model=ChatResponse)
-async def run_demo(payload: DemoRunRequest) -> ChatResponse:
+def run_demo(payload: DemoRunRequest) -> ChatResponse:
     scenario = _scenario_map().get(payload.scenario_id)
     if not scenario:
         raise HTTPException(status_code=404, detail=f"Unknown scenario: {payload.scenario_id}")
